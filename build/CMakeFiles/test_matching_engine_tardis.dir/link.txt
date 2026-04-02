@@ -1,0 +1,1 @@
+/Library/Developer/CommandLineTools/usr/bin/c++  -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/test_matching_engine_tardis.dir/tests/test_matching_engine_tardis.cpp.o -o test_matching_engine_tardis  -Wl,-rpath,/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build libHedgeXCore.dylib 

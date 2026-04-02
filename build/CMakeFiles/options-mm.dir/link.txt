@@ -1,0 +1,1 @@
+/Library/Developer/CommandLineTools/usr/bin/c++  -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk -Wl,-search_paths_first -Wl,-headerpad_max_install_names "CMakeFiles/options-mm.dir/src/main.cpp.o" -o options-mm  -Wl,-rpath,/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build libHedgeXCore.dylib 

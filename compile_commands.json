@@ -1,0 +1,536 @@
+[
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/options-mm.dir/src/main.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/main.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/main.cpp",
+  "output": "CMakeFiles/options-mm.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/options-mm.dir/src/core/Types.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/Types.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/Types.cpp",
+  "output": "CMakeFiles/options-mm.dir/src/core/Types.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/options-mm.dir/src/core/Time.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/Time.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/Time.cpp",
+  "output": "CMakeFiles/options-mm.dir/src/core/Time.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/options-mm.dir/src/util/CSVWriter.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/CSVWriter.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/CSVWriter.cpp",
+  "output": "CMakeFiles/options-mm.dir/src/util/CSVWriter.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/options-mm.dir/src/util/Logger.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/Logger.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/Logger.cpp",
+  "output": "CMakeFiles/options-mm.dir/src/util/Logger.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/options-mm.dir/src/util/Random.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/Random.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/Random.cpp",
+  "output": "CMakeFiles/options-mm.dir/src/util/Random.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/options-mm.dir/src/pricing/OptionSpecification.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/OptionSpecification.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/OptionSpecification.cpp",
+  "output": "CMakeFiles/options-mm.dir/src/pricing/OptionSpecification.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/options-mm.dir/src/greeks/GreeksCalculator.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/greeks/GreeksCalculator.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/greeks/GreeksCalculator.cpp",
+  "output": "CMakeFiles/options-mm.dir/src/greeks/GreeksCalculator.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/options-mm.dir/src/market/UnderlyingSimulator.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/UnderlyingSimulator.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/UnderlyingSimulator.cpp",
+  "output": "CMakeFiles/options-mm.dir/src/market/UnderlyingSimulator.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/options-mm.dir/src/market/BookBuilder.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/BookBuilder.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/BookBuilder.cpp",
+  "output": "CMakeFiles/options-mm.dir/src/market/BookBuilder.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/options-mm.dir/src/events/EventDispatcher.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/EventDispatcher.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/EventDispatcher.cpp",
+  "output": "CMakeFiles/options-mm.dir/src/events/EventDispatcher.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/options-mm.dir/src/events/FeedAdapter.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/FeedAdapter.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/FeedAdapter.cpp",
+  "output": "CMakeFiles/options-mm.dir/src/events/FeedAdapter.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/options-mm.dir/src/execution/Order.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/Order.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/Order.cpp",
+  "output": "CMakeFiles/options-mm.dir/src/execution/Order.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/options-mm.dir/src/execution/ExecutionEngine.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/ExecutionEngine.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/ExecutionEngine.cpp",
+  "output": "CMakeFiles/options-mm.dir/src/execution/ExecutionEngine.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/options-mm.dir/src/hedging/DeltaHedger.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/DeltaHedger.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/DeltaHedger.cpp",
+  "output": "CMakeFiles/options-mm.dir/src/hedging/DeltaHedger.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/options-mm.dir/src/mm/MarketMaker.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/MarketMaker.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/MarketMaker.cpp",
+  "output": "CMakeFiles/options-mm.dir/src/mm/MarketMaker.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/options-mm.dir/src/sim/Simulator.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/sim/Simulator.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/sim/Simulator.cpp",
+  "output": "CMakeFiles/options-mm.dir/src/sim/Simulator.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/options-mm.dir/src/portfolio/Portfolio.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/portfolio/Portfolio.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/portfolio/Portfolio.cpp",
+  "output": "CMakeFiles/options-mm.dir/src/portfolio/Portfolio.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/stress_run.dir/tools/stress_run.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tools/stress_run.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tools/stress_run.cpp",
+  "output": "CMakeFiles/stress_run.dir/tools/stress_run.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/stress_run.dir/src/core/MathUtils.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/MathUtils.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/MathUtils.cpp",
+  "output": "CMakeFiles/stress_run.dir/src/core/MathUtils.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/stress_run.dir/src/core/Time.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/Time.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/Time.cpp",
+  "output": "CMakeFiles/stress_run.dir/src/core/Time.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/stress_run.dir/src/core/Types.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/Types.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/Types.cpp",
+  "output": "CMakeFiles/stress_run.dir/src/core/Types.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/stress_run.dir/src/events/EventDispatcher.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/EventDispatcher.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/EventDispatcher.cpp",
+  "output": "CMakeFiles/stress_run.dir/src/events/EventDispatcher.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/stress_run.dir/src/events/FeedAdapter.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/FeedAdapter.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/FeedAdapter.cpp",
+  "output": "CMakeFiles/stress_run.dir/src/events/FeedAdapter.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/stress_run.dir/src/execution/ExecutionEngine.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/ExecutionEngine.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/ExecutionEngine.cpp",
+  "output": "CMakeFiles/stress_run.dir/src/execution/ExecutionEngine.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/stress_run.dir/src/execution/Order.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/Order.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/Order.cpp",
+  "output": "CMakeFiles/stress_run.dir/src/execution/Order.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/stress_run.dir/src/execution/TransactionCostModel.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/TransactionCostModel.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/TransactionCostModel.cpp",
+  "output": "CMakeFiles/stress_run.dir/src/execution/TransactionCostModel.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/stress_run.dir/src/greeks/GreeksCalculator.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/greeks/GreeksCalculator.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/greeks/GreeksCalculator.cpp",
+  "output": "CMakeFiles/stress_run.dir/src/greeks/GreeksCalculator.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/stress_run.dir/src/hedging/DeltaHedger.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/DeltaHedger.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/DeltaHedger.cpp",
+  "output": "CMakeFiles/stress_run.dir/src/hedging/DeltaHedger.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/stress_run.dir/src/hedging/HedgingStrategy.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/HedgingStrategy.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/HedgingStrategy.cpp",
+  "output": "CMakeFiles/stress_run.dir/src/hedging/HedgingStrategy.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/stress_run.dir/src/hedging/ThresholdHedging.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/ThresholdHedging.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/ThresholdHedging.cpp",
+  "output": "CMakeFiles/stress_run.dir/src/hedging/ThresholdHedging.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/stress_run.dir/src/market/BookBuilder.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/BookBuilder.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/BookBuilder.cpp",
+  "output": "CMakeFiles/stress_run.dir/src/market/BookBuilder.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/stress_run.dir/src/market/MarketDataFeed.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/MarketDataFeed.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/MarketDataFeed.cpp",
+  "output": "CMakeFiles/stress_run.dir/src/market/MarketDataFeed.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/stress_run.dir/src/market/PricePath.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/PricePath.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/PricePath.cpp",
+  "output": "CMakeFiles/stress_run.dir/src/market/PricePath.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/stress_run.dir/src/market/UnderlyingSimulator.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/UnderlyingSimulator.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/UnderlyingSimulator.cpp",
+  "output": "CMakeFiles/stress_run.dir/src/market/UnderlyingSimulator.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/stress_run.dir/src/mm/InventoryManager.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/InventoryManager.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/InventoryManager.cpp",
+  "output": "CMakeFiles/stress_run.dir/src/mm/InventoryManager.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/stress_run.dir/src/mm/MarketMaker.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/MarketMaker.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/MarketMaker.cpp",
+  "output": "CMakeFiles/stress_run.dir/src/mm/MarketMaker.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/stress_run.dir/src/mm/QuoteGenerator.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/QuoteGenerator.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/QuoteGenerator.cpp",
+  "output": "CMakeFiles/stress_run.dir/src/mm/QuoteGenerator.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/stress_run.dir/src/portfolio/Portfolio.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/portfolio/Portfolio.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/portfolio/Portfolio.cpp",
+  "output": "CMakeFiles/stress_run.dir/src/portfolio/Portfolio.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/stress_run.dir/src/pricing/BinomialTree.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/BinomialTree.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/BinomialTree.cpp",
+  "output": "CMakeFiles/stress_run.dir/src/pricing/BinomialTree.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/stress_run.dir/src/pricing/BlackScholes.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/BlackScholes.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/BlackScholes.cpp",
+  "output": "CMakeFiles/stress_run.dir/src/pricing/BlackScholes.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/stress_run.dir/src/pricing/OptionSpecification.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/OptionSpecification.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/OptionSpecification.cpp",
+  "output": "CMakeFiles/stress_run.dir/src/pricing/OptionSpecification.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/stress_run.dir/src/sim/SimulationConfig.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/sim/SimulationConfig.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/sim/SimulationConfig.cpp",
+  "output": "CMakeFiles/stress_run.dir/src/sim/SimulationConfig.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/stress_run.dir/src/sim/Simulator.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/sim/Simulator.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/sim/Simulator.cpp",
+  "output": "CMakeFiles/stress_run.dir/src/sim/Simulator.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/stress_run.dir/src/util/CSVWriter.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/CSVWriter.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/CSVWriter.cpp",
+  "output": "CMakeFiles/stress_run.dir/src/util/CSVWriter.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/stress_run.dir/src/util/Logger.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/Logger.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/Logger.cpp",
+  "output": "CMakeFiles/stress_run.dir/src/util/Logger.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/stress_run.dir/src/util/Random.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/Random.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/Random.cpp",
+  "output": "CMakeFiles/stress_run.dir/src/util/Random.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/standalone_event_test.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/standalone_event_test.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/standalone_event_test.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/standalone_event_test.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/test_binomial_tree.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_binomial_tree.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_binomial_tree.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/test_binomial_tree.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/test_book_builder.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_book_builder.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_book_builder.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/test_book_builder.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/test_delta_hedger.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_delta_hedger.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_delta_hedger.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/test_delta_hedger.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/test_event_dispatcher.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_event_dispatcher.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_event_dispatcher.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/test_event_dispatcher.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/test_execution.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_execution.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_execution.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/test_execution.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/test_hedging_strategy.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_hedging_strategy.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_hedging_strategy.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/test_hedging_strategy.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/test_simulator.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_simulator.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_simulator.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/test_simulator.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/test_stress_simulator.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_stress_simulator.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_stress_simulator.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/test_stress_simulator.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/test_tardis_api_usage.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_tardis_api_usage.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_tardis_api_usage.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/test_tardis_api_usage.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/__/src/core/MathUtils.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/MathUtils.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/MathUtils.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/__/src/core/MathUtils.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/__/src/core/Time.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/Time.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/Time.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/__/src/core/Time.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/__/src/core/Types.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/Types.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/Types.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/__/src/core/Types.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/__/src/events/EventDispatcher.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/EventDispatcher.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/EventDispatcher.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/__/src/events/EventDispatcher.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/FeedAdapter.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/FeedAdapter.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/__/src/execution/ExecutionEngine.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/ExecutionEngine.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/ExecutionEngine.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/__/src/execution/ExecutionEngine.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/__/src/execution/Order.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/Order.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/Order.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/__/src/execution/Order.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/__/src/execution/TransactionCostModel.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/TransactionCostModel.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/TransactionCostModel.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/__/src/execution/TransactionCostModel.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/__/src/greeks/GreeksCalculator.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/greeks/GreeksCalculator.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/greeks/GreeksCalculator.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/__/src/greeks/GreeksCalculator.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/__/src/hedging/DeltaHedger.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/DeltaHedger.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/DeltaHedger.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/__/src/hedging/DeltaHedger.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/__/src/hedging/HedgingStrategy.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/HedgingStrategy.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/HedgingStrategy.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/__/src/hedging/HedgingStrategy.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/__/src/hedging/ThresholdHedging.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/ThresholdHedging.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/ThresholdHedging.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/__/src/hedging/ThresholdHedging.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/__/src/market/BookBuilder.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/BookBuilder.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/BookBuilder.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/__/src/market/BookBuilder.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/__/src/market/MarketDataFeed.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/MarketDataFeed.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/MarketDataFeed.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/__/src/market/MarketDataFeed.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/__/src/market/PricePath.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/PricePath.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/PricePath.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/__/src/market/PricePath.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/__/src/market/UnderlyingSimulator.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/UnderlyingSimulator.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/UnderlyingSimulator.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/__/src/market/UnderlyingSimulator.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/__/src/mm/InventoryManager.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/InventoryManager.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/InventoryManager.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/__/src/mm/InventoryManager.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/__/src/mm/MarketMaker.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/MarketMaker.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/MarketMaker.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/__/src/mm/MarketMaker.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/__/src/mm/QuoteGenerator.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/QuoteGenerator.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/QuoteGenerator.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/__/src/mm/QuoteGenerator.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/__/src/portfolio/Portfolio.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/portfolio/Portfolio.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/portfolio/Portfolio.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/__/src/portfolio/Portfolio.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/__/src/pricing/BinomialTree.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/BinomialTree.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/BinomialTree.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/__/src/pricing/BinomialTree.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/__/src/pricing/BlackScholes.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/BlackScholes.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/BlackScholes.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/__/src/pricing/BlackScholes.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/__/src/pricing/OptionSpecification.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/OptionSpecification.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/OptionSpecification.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/__/src/pricing/OptionSpecification.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/__/src/sim/SimulationConfig.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/sim/SimulationConfig.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/sim/SimulationConfig.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/__/src/sim/SimulationConfig.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/__/src/sim/Simulator.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/sim/Simulator.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/sim/Simulator.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/__/src/sim/Simulator.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/__/src/util/CSVWriter.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/CSVWriter.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/CSVWriter.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/__/src/util/CSVWriter.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/__/src/util/Logger.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/Logger.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/Logger.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/__/src/util/Logger.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/unit_tests.dir/__/src/util/Random.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/Random.cpp",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/Random.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/__/src/util/Random.cpp.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-build/googlemock",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googlemock/include -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googlemock -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk  -DGTEST_HAS_PTHREAD=1   -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/gmock.dir/src/gmock-all.cc.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googlemock/src/gmock-all.cc",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googlemock/src/gmock-all.cc",
+  "output": "_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-build/googlemock",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googlemock/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googlemock -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk  -DGTEST_HAS_PTHREAD=1   -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/gmock_main.dir/src/gmock_main.cc.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googlemock/src/gmock_main.cc",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googlemock/src/gmock_main.cc",
+  "output": "_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-build/googletest",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk  -DGTEST_HAS_PTHREAD=1   -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/gtest.dir/src/gtest-all.cc.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/src/gtest-all.cc",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/src/gtest-all.cc",
+  "output": "_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o"
+},
+{
+  "directory": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-build/googletest",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk  -DGTEST_HAS_PTHREAD=1   -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/gtest_main.dir/src/gtest_main.cc.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/src/gtest_main.cc",
+  "file": "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/src/gtest_main.cc",
+  "output": "_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o"
+}
+]
