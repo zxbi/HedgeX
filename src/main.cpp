@@ -1,0 +1,48 @@
+#include <iostream>
+#include "sim/Simulator.hpp"
+#include "pricing/OptionSpecification.hpp"
+#include "util/Logger.hpp"
+
+/*
+ * Main: constructs a simple simulation config and runs one simulation.
+ *
+ * This file shows how to hook up components. For production you'd parse JSON
+ * configs and wire together many more options.
+ */
+
+using namespace std;
+using namespace sim;
+using namespace pricing;
+using namespace util;
+
+int main() {
+    log_info("Options Market Maker - Starter Simulation");
+
+    SimConfig cfg;
+    cfg.S0 = 100.0;
+    cfg.mu = 0.0;
+    cfg.sigma = 0.2;
+    cfg.r = 0.01;
+    cfg.current_time = 0.0;
+    cfg.end_time = 0.5;
+    cfg.dt = 0.5 / 100.0;
+    cfg.option_notional = 100.0; // each option contract = 100 shares (if desired)
+    cfg.hedger_threshold = 0.5; // hedge when difference > 0.5 shares
+    cfg.tx_fixed = 0.0;
+    cfg.tx_pct = 0.00025;
+    cfg.seed = 12345;
+    
+    // Event-driven backtest settings
+    cfg.exchange = "deribit";
+    cfg.symbols = {}; // Empty means all symbols
+    cfg.start_time_iso = "2025-06-01T00:00:00.000Z";
+    cfg.historical_data_file = ""; // Use API stream directly if empty
+
+    Simulator simulator(cfg);
+
+    OptionSpecification opt(core::OptionType::Call, 100.0, 0.5, 0.2);
+
+    simulator.run(opt, "results/simulation_output.csv");
+
+    log_info("Done.");
+}
