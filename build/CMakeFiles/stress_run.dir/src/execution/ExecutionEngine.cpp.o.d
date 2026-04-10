@@ -1,7 +1,7 @@
 CMakeFiles/stress_run.dir/src/execution/ExecutionEngine.cpp.o: \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/ExecutionEngine.cpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/execution/ExecutionEngine.hpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/execution/Order.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/src/execution/ExecutionEngine.cpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/execution/ExecutionEngine.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/execution/Order.hpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/string \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__algorithm/max.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__algorithm/comp.h \

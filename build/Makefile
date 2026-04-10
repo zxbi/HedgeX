@@ -57,10 +57,10 @@ RM = /usr/local/Cellar/cmake/3.26.4/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX
+CMAKE_SOURCE_DIR = /Users/alex/Desktop/OMM/HedgeX
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build
+CMAKE_BINARY_DIR = /Users/alex/Desktop/OMM/HedgeX/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -132,9 +132,9 @@ install/strip/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build//CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles /Users/alex/Desktop/OMM/HedgeX/build//CMakeFiles/progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -212,6 +212,19 @@ test_matching_engine_tardis: cmake_check_build_system
 test_matching_engine_tardis/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_matching_engine_tardis.dir/build.make CMakeFiles/test_matching_engine_tardis.dir/build
 .PHONY : test_matching_engine_tardis/fast
+
+#=============================================================================
+# Target rules for targets named global_monitor
+
+# Build rule for target.
+global_monitor: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 global_monitor
+.PHONY : global_monitor
+
+# fast build rule for target.
+global_monitor/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/global_monitor.dir/build.make CMakeFiles/global_monitor.dir/build
+.PHONY : global_monitor/fast
 
 #=============================================================================
 # Target rules for targets named stress_run
@@ -1044,6 +1057,30 @@ src/sim/Simulator.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/stress_run.dir/build.make CMakeFiles/stress_run.dir/src/sim/Simulator.cpp.s
 .PHONY : src/sim/Simulator.cpp.s
 
+src/tools/global_monitor.o: src/tools/global_monitor.cpp.o
+.PHONY : src/tools/global_monitor.o
+
+# target to build an object file
+src/tools/global_monitor.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/global_monitor.dir/build.make CMakeFiles/global_monitor.dir/src/tools/global_monitor.cpp.o
+.PHONY : src/tools/global_monitor.cpp.o
+
+src/tools/global_monitor.i: src/tools/global_monitor.cpp.i
+.PHONY : src/tools/global_monitor.i
+
+# target to preprocess a source file
+src/tools/global_monitor.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/global_monitor.dir/build.make CMakeFiles/global_monitor.dir/src/tools/global_monitor.cpp.i
+.PHONY : src/tools/global_monitor.cpp.i
+
+src/tools/global_monitor.s: src/tools/global_monitor.cpp.s
+.PHONY : src/tools/global_monitor.s
+
+# target to generate assembly for a file
+src/tools/global_monitor.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/global_monitor.dir/build.make CMakeFiles/global_monitor.dir/src/tools/global_monitor.cpp.s
+.PHONY : src/tools/global_monitor.cpp.s
+
 src/util/CSVWriter.o: src/util/CSVWriter.cpp.o
 .PHONY : src/util/CSVWriter.o
 
@@ -1237,6 +1274,7 @@ help:
 	@echo "... list_install_components"
 	@echo "... rebuild_cache"
 	@echo "... HedgeXCore"
+	@echo "... global_monitor"
 	@echo "... gmock"
 	@echo "... gmock_main"
 	@echo "... gtest"
@@ -1330,6 +1368,9 @@ help:
 	@echo "... src/sim/Simulator.o"
 	@echo "... src/sim/Simulator.i"
 	@echo "... src/sim/Simulator.s"
+	@echo "... src/tools/global_monitor.o"
+	@echo "... src/tools/global_monitor.i"
+	@echo "... src/tools/global_monitor.s"
 	@echo "... src/util/CSVWriter.o"
 	@echo "... src/util/CSVWriter.i"
 	@echo "... src/util/CSVWriter.s"

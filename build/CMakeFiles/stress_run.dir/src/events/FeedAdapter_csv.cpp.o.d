@@ -1,7 +1,7 @@
 CMakeFiles/stress_run.dir/src/events/FeedAdapter_csv.cpp.o: \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/FeedAdapter_csv.cpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/events/FeedAdapter_csv.hpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/events/EventDispatcher.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/src/events/FeedAdapter_csv.cpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/events/FeedAdapter_csv.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/events/EventDispatcher.hpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/vector \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__algorithm/copy.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__algorithm/copy_move_common.h \
@@ -902,13 +902,13 @@ CMakeFiles/stress_run.dir/src/events/FeedAdapter_csv.cpp.o: \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__functional/perfect_forward.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__functional/bind_back.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__functional/bind_front.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/events/EventListener.hpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/events/Event.hpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/pricing/MarketData.hpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/execution/Order.hpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/sim/SimulationConfig.hpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/market/BookBuilder.hpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/market/OrderBook.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/events/EventListener.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/events/Event.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/pricing/MarketData.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/execution/Order.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/sim/SimulationConfig.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/market/BookBuilder.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/market/OrderBook.hpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/map \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__tree \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/fstream \
@@ -961,7 +961,7 @@ CMakeFiles/stress_run.dir/src/events/FeedAdapter_csv.cpp.o: \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__filesystem/path_iterator.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__filesystem/recursive_directory_iterator.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__filesystem/u8path.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/util/Logger.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/util/Logger.hpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/iostream \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/chrono \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__chrono/calendar.h \

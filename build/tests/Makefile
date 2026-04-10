@@ -57,10 +57,10 @@ RM = /usr/local/Cellar/cmake/3.26.4/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX
+CMAKE_SOURCE_DIR = /Users/alex/Desktop/OMM/HedgeX
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build
+CMAKE_BINARY_DIR = /Users/alex/Desktop/OMM/HedgeX/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -132,14 +132,14 @@ install/strip/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(CMAKE_COMMAND) -E cmake_progress_start /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests//CMakeFiles/progress.marks
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles 0
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(CMAKE_COMMAND) -E cmake_progress_start /Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles /Users/alex/Desktop/OMM/HedgeX/build/tests//CMakeFiles/progress.marks
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
 clean:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/clean
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/clean
 .PHONY : clean
 
 # The main clean target
@@ -148,22 +148,22 @@ clean/fast: clean
 
 # Prepare targets for installation.
 preinstall: all
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/preinstall
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/preinstall
 .PHONY : preinstall
 
 # Prepare targets for installation.
 preinstall/fast:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/preinstall
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/preinstall
 .PHONY : preinstall/fast
 
 # clear depends
 depend:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
 # Convenience name for target.
 tests/CMakeFiles/unit_tests.dir/rule:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/unit_tests.dir/rule
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/unit_tests.dir/rule
 .PHONY : tests/CMakeFiles/unit_tests.dir/rule
 
 # Convenience name for target.
@@ -172,7 +172,7 @@ unit_tests: tests/CMakeFiles/unit_tests.dir/rule
 
 # fast build rule for target.
 unit_tests/fast:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/build
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/build
 .PHONY : unit_tests/fast
 
 __/src/core/MathUtils.o: __/src/core/MathUtils.cpp.o
@@ -180,7 +180,7 @@ __/src/core/MathUtils.o: __/src/core/MathUtils.cpp.o
 
 # target to build an object file
 __/src/core/MathUtils.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/core/MathUtils.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/core/MathUtils.cpp.o
 .PHONY : __/src/core/MathUtils.cpp.o
 
 __/src/core/MathUtils.i: __/src/core/MathUtils.cpp.i
@@ -188,7 +188,7 @@ __/src/core/MathUtils.i: __/src/core/MathUtils.cpp.i
 
 # target to preprocess a source file
 __/src/core/MathUtils.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/core/MathUtils.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/core/MathUtils.cpp.i
 .PHONY : __/src/core/MathUtils.cpp.i
 
 __/src/core/MathUtils.s: __/src/core/MathUtils.cpp.s
@@ -196,7 +196,7 @@ __/src/core/MathUtils.s: __/src/core/MathUtils.cpp.s
 
 # target to generate assembly for a file
 __/src/core/MathUtils.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/core/MathUtils.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/core/MathUtils.cpp.s
 .PHONY : __/src/core/MathUtils.cpp.s
 
 __/src/core/Time.o: __/src/core/Time.cpp.o
@@ -204,7 +204,7 @@ __/src/core/Time.o: __/src/core/Time.cpp.o
 
 # target to build an object file
 __/src/core/Time.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/core/Time.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/core/Time.cpp.o
 .PHONY : __/src/core/Time.cpp.o
 
 __/src/core/Time.i: __/src/core/Time.cpp.i
@@ -212,7 +212,7 @@ __/src/core/Time.i: __/src/core/Time.cpp.i
 
 # target to preprocess a source file
 __/src/core/Time.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/core/Time.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/core/Time.cpp.i
 .PHONY : __/src/core/Time.cpp.i
 
 __/src/core/Time.s: __/src/core/Time.cpp.s
@@ -220,7 +220,7 @@ __/src/core/Time.s: __/src/core/Time.cpp.s
 
 # target to generate assembly for a file
 __/src/core/Time.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/core/Time.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/core/Time.cpp.s
 .PHONY : __/src/core/Time.cpp.s
 
 __/src/core/Types.o: __/src/core/Types.cpp.o
@@ -228,7 +228,7 @@ __/src/core/Types.o: __/src/core/Types.cpp.o
 
 # target to build an object file
 __/src/core/Types.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/core/Types.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/core/Types.cpp.o
 .PHONY : __/src/core/Types.cpp.o
 
 __/src/core/Types.i: __/src/core/Types.cpp.i
@@ -236,7 +236,7 @@ __/src/core/Types.i: __/src/core/Types.cpp.i
 
 # target to preprocess a source file
 __/src/core/Types.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/core/Types.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/core/Types.cpp.i
 .PHONY : __/src/core/Types.cpp.i
 
 __/src/core/Types.s: __/src/core/Types.cpp.s
@@ -244,7 +244,7 @@ __/src/core/Types.s: __/src/core/Types.cpp.s
 
 # target to generate assembly for a file
 __/src/core/Types.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/core/Types.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/core/Types.cpp.s
 .PHONY : __/src/core/Types.cpp.s
 
 __/src/events/EventDispatcher.o: __/src/events/EventDispatcher.cpp.o
@@ -252,7 +252,7 @@ __/src/events/EventDispatcher.o: __/src/events/EventDispatcher.cpp.o
 
 # target to build an object file
 __/src/events/EventDispatcher.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/events/EventDispatcher.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/events/EventDispatcher.cpp.o
 .PHONY : __/src/events/EventDispatcher.cpp.o
 
 __/src/events/EventDispatcher.i: __/src/events/EventDispatcher.cpp.i
@@ -260,7 +260,7 @@ __/src/events/EventDispatcher.i: __/src/events/EventDispatcher.cpp.i
 
 # target to preprocess a source file
 __/src/events/EventDispatcher.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/events/EventDispatcher.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/events/EventDispatcher.cpp.i
 .PHONY : __/src/events/EventDispatcher.cpp.i
 
 __/src/events/EventDispatcher.s: __/src/events/EventDispatcher.cpp.s
@@ -268,7 +268,7 @@ __/src/events/EventDispatcher.s: __/src/events/EventDispatcher.cpp.s
 
 # target to generate assembly for a file
 __/src/events/EventDispatcher.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/events/EventDispatcher.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/events/EventDispatcher.cpp.s
 .PHONY : __/src/events/EventDispatcher.cpp.s
 
 __/src/events/FeedAdapter.o: __/src/events/FeedAdapter.cpp.o
@@ -276,7 +276,7 @@ __/src/events/FeedAdapter.o: __/src/events/FeedAdapter.cpp.o
 
 # target to build an object file
 __/src/events/FeedAdapter.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter.cpp.o
 .PHONY : __/src/events/FeedAdapter.cpp.o
 
 __/src/events/FeedAdapter.i: __/src/events/FeedAdapter.cpp.i
@@ -284,7 +284,7 @@ __/src/events/FeedAdapter.i: __/src/events/FeedAdapter.cpp.i
 
 # target to preprocess a source file
 __/src/events/FeedAdapter.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter.cpp.i
 .PHONY : __/src/events/FeedAdapter.cpp.i
 
 __/src/events/FeedAdapter.s: __/src/events/FeedAdapter.cpp.s
@@ -292,7 +292,7 @@ __/src/events/FeedAdapter.s: __/src/events/FeedAdapter.cpp.s
 
 # target to generate assembly for a file
 __/src/events/FeedAdapter.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter.cpp.s
 .PHONY : __/src/events/FeedAdapter.cpp.s
 
 __/src/events/FeedAdapter_csv.o: __/src/events/FeedAdapter_csv.cpp.o
@@ -300,7 +300,7 @@ __/src/events/FeedAdapter_csv.o: __/src/events/FeedAdapter_csv.cpp.o
 
 # target to build an object file
 __/src/events/FeedAdapter_csv.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter_csv.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter_csv.cpp.o
 .PHONY : __/src/events/FeedAdapter_csv.cpp.o
 
 __/src/events/FeedAdapter_csv.i: __/src/events/FeedAdapter_csv.cpp.i
@@ -308,7 +308,7 @@ __/src/events/FeedAdapter_csv.i: __/src/events/FeedAdapter_csv.cpp.i
 
 # target to preprocess a source file
 __/src/events/FeedAdapter_csv.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter_csv.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter_csv.cpp.i
 .PHONY : __/src/events/FeedAdapter_csv.cpp.i
 
 __/src/events/FeedAdapter_csv.s: __/src/events/FeedAdapter_csv.cpp.s
@@ -316,7 +316,7 @@ __/src/events/FeedAdapter_csv.s: __/src/events/FeedAdapter_csv.cpp.s
 
 # target to generate assembly for a file
 __/src/events/FeedAdapter_csv.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter_csv.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter_csv.cpp.s
 .PHONY : __/src/events/FeedAdapter_csv.cpp.s
 
 __/src/execution/ExecutionEngine.o: __/src/execution/ExecutionEngine.cpp.o
@@ -324,7 +324,7 @@ __/src/execution/ExecutionEngine.o: __/src/execution/ExecutionEngine.cpp.o
 
 # target to build an object file
 __/src/execution/ExecutionEngine.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/execution/ExecutionEngine.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/execution/ExecutionEngine.cpp.o
 .PHONY : __/src/execution/ExecutionEngine.cpp.o
 
 __/src/execution/ExecutionEngine.i: __/src/execution/ExecutionEngine.cpp.i
@@ -332,7 +332,7 @@ __/src/execution/ExecutionEngine.i: __/src/execution/ExecutionEngine.cpp.i
 
 # target to preprocess a source file
 __/src/execution/ExecutionEngine.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/execution/ExecutionEngine.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/execution/ExecutionEngine.cpp.i
 .PHONY : __/src/execution/ExecutionEngine.cpp.i
 
 __/src/execution/ExecutionEngine.s: __/src/execution/ExecutionEngine.cpp.s
@@ -340,7 +340,7 @@ __/src/execution/ExecutionEngine.s: __/src/execution/ExecutionEngine.cpp.s
 
 # target to generate assembly for a file
 __/src/execution/ExecutionEngine.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/execution/ExecutionEngine.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/execution/ExecutionEngine.cpp.s
 .PHONY : __/src/execution/ExecutionEngine.cpp.s
 
 __/src/execution/MatchingEngine.o: __/src/execution/MatchingEngine.cpp.o
@@ -348,7 +348,7 @@ __/src/execution/MatchingEngine.o: __/src/execution/MatchingEngine.cpp.o
 
 # target to build an object file
 __/src/execution/MatchingEngine.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/execution/MatchingEngine.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/execution/MatchingEngine.cpp.o
 .PHONY : __/src/execution/MatchingEngine.cpp.o
 
 __/src/execution/MatchingEngine.i: __/src/execution/MatchingEngine.cpp.i
@@ -356,7 +356,7 @@ __/src/execution/MatchingEngine.i: __/src/execution/MatchingEngine.cpp.i
 
 # target to preprocess a source file
 __/src/execution/MatchingEngine.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/execution/MatchingEngine.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/execution/MatchingEngine.cpp.i
 .PHONY : __/src/execution/MatchingEngine.cpp.i
 
 __/src/execution/MatchingEngine.s: __/src/execution/MatchingEngine.cpp.s
@@ -364,7 +364,7 @@ __/src/execution/MatchingEngine.s: __/src/execution/MatchingEngine.cpp.s
 
 # target to generate assembly for a file
 __/src/execution/MatchingEngine.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/execution/MatchingEngine.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/execution/MatchingEngine.cpp.s
 .PHONY : __/src/execution/MatchingEngine.cpp.s
 
 __/src/execution/Order.o: __/src/execution/Order.cpp.o
@@ -372,7 +372,7 @@ __/src/execution/Order.o: __/src/execution/Order.cpp.o
 
 # target to build an object file
 __/src/execution/Order.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/execution/Order.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/execution/Order.cpp.o
 .PHONY : __/src/execution/Order.cpp.o
 
 __/src/execution/Order.i: __/src/execution/Order.cpp.i
@@ -380,7 +380,7 @@ __/src/execution/Order.i: __/src/execution/Order.cpp.i
 
 # target to preprocess a source file
 __/src/execution/Order.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/execution/Order.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/execution/Order.cpp.i
 .PHONY : __/src/execution/Order.cpp.i
 
 __/src/execution/Order.s: __/src/execution/Order.cpp.s
@@ -388,7 +388,7 @@ __/src/execution/Order.s: __/src/execution/Order.cpp.s
 
 # target to generate assembly for a file
 __/src/execution/Order.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/execution/Order.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/execution/Order.cpp.s
 .PHONY : __/src/execution/Order.cpp.s
 
 __/src/execution/TransactionCostModel.o: __/src/execution/TransactionCostModel.cpp.o
@@ -396,7 +396,7 @@ __/src/execution/TransactionCostModel.o: __/src/execution/TransactionCostModel.c
 
 # target to build an object file
 __/src/execution/TransactionCostModel.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/execution/TransactionCostModel.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/execution/TransactionCostModel.cpp.o
 .PHONY : __/src/execution/TransactionCostModel.cpp.o
 
 __/src/execution/TransactionCostModel.i: __/src/execution/TransactionCostModel.cpp.i
@@ -404,7 +404,7 @@ __/src/execution/TransactionCostModel.i: __/src/execution/TransactionCostModel.c
 
 # target to preprocess a source file
 __/src/execution/TransactionCostModel.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/execution/TransactionCostModel.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/execution/TransactionCostModel.cpp.i
 .PHONY : __/src/execution/TransactionCostModel.cpp.i
 
 __/src/execution/TransactionCostModel.s: __/src/execution/TransactionCostModel.cpp.s
@@ -412,7 +412,7 @@ __/src/execution/TransactionCostModel.s: __/src/execution/TransactionCostModel.c
 
 # target to generate assembly for a file
 __/src/execution/TransactionCostModel.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/execution/TransactionCostModel.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/execution/TransactionCostModel.cpp.s
 .PHONY : __/src/execution/TransactionCostModel.cpp.s
 
 __/src/greeks/GreeksCalculator.o: __/src/greeks/GreeksCalculator.cpp.o
@@ -420,7 +420,7 @@ __/src/greeks/GreeksCalculator.o: __/src/greeks/GreeksCalculator.cpp.o
 
 # target to build an object file
 __/src/greeks/GreeksCalculator.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/greeks/GreeksCalculator.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/greeks/GreeksCalculator.cpp.o
 .PHONY : __/src/greeks/GreeksCalculator.cpp.o
 
 __/src/greeks/GreeksCalculator.i: __/src/greeks/GreeksCalculator.cpp.i
@@ -428,7 +428,7 @@ __/src/greeks/GreeksCalculator.i: __/src/greeks/GreeksCalculator.cpp.i
 
 # target to preprocess a source file
 __/src/greeks/GreeksCalculator.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/greeks/GreeksCalculator.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/greeks/GreeksCalculator.cpp.i
 .PHONY : __/src/greeks/GreeksCalculator.cpp.i
 
 __/src/greeks/GreeksCalculator.s: __/src/greeks/GreeksCalculator.cpp.s
@@ -436,7 +436,7 @@ __/src/greeks/GreeksCalculator.s: __/src/greeks/GreeksCalculator.cpp.s
 
 # target to generate assembly for a file
 __/src/greeks/GreeksCalculator.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/greeks/GreeksCalculator.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/greeks/GreeksCalculator.cpp.s
 .PHONY : __/src/greeks/GreeksCalculator.cpp.s
 
 __/src/hedging/DeltaHedger.o: __/src/hedging/DeltaHedger.cpp.o
@@ -444,7 +444,7 @@ __/src/hedging/DeltaHedger.o: __/src/hedging/DeltaHedger.cpp.o
 
 # target to build an object file
 __/src/hedging/DeltaHedger.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/hedging/DeltaHedger.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/hedging/DeltaHedger.cpp.o
 .PHONY : __/src/hedging/DeltaHedger.cpp.o
 
 __/src/hedging/DeltaHedger.i: __/src/hedging/DeltaHedger.cpp.i
@@ -452,7 +452,7 @@ __/src/hedging/DeltaHedger.i: __/src/hedging/DeltaHedger.cpp.i
 
 # target to preprocess a source file
 __/src/hedging/DeltaHedger.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/hedging/DeltaHedger.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/hedging/DeltaHedger.cpp.i
 .PHONY : __/src/hedging/DeltaHedger.cpp.i
 
 __/src/hedging/DeltaHedger.s: __/src/hedging/DeltaHedger.cpp.s
@@ -460,7 +460,7 @@ __/src/hedging/DeltaHedger.s: __/src/hedging/DeltaHedger.cpp.s
 
 # target to generate assembly for a file
 __/src/hedging/DeltaHedger.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/hedging/DeltaHedger.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/hedging/DeltaHedger.cpp.s
 .PHONY : __/src/hedging/DeltaHedger.cpp.s
 
 __/src/hedging/HedgingStrategy.o: __/src/hedging/HedgingStrategy.cpp.o
@@ -468,7 +468,7 @@ __/src/hedging/HedgingStrategy.o: __/src/hedging/HedgingStrategy.cpp.o
 
 # target to build an object file
 __/src/hedging/HedgingStrategy.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/hedging/HedgingStrategy.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/hedging/HedgingStrategy.cpp.o
 .PHONY : __/src/hedging/HedgingStrategy.cpp.o
 
 __/src/hedging/HedgingStrategy.i: __/src/hedging/HedgingStrategy.cpp.i
@@ -476,7 +476,7 @@ __/src/hedging/HedgingStrategy.i: __/src/hedging/HedgingStrategy.cpp.i
 
 # target to preprocess a source file
 __/src/hedging/HedgingStrategy.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/hedging/HedgingStrategy.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/hedging/HedgingStrategy.cpp.i
 .PHONY : __/src/hedging/HedgingStrategy.cpp.i
 
 __/src/hedging/HedgingStrategy.s: __/src/hedging/HedgingStrategy.cpp.s
@@ -484,7 +484,7 @@ __/src/hedging/HedgingStrategy.s: __/src/hedging/HedgingStrategy.cpp.s
 
 # target to generate assembly for a file
 __/src/hedging/HedgingStrategy.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/hedging/HedgingStrategy.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/hedging/HedgingStrategy.cpp.s
 .PHONY : __/src/hedging/HedgingStrategy.cpp.s
 
 __/src/hedging/ThresholdHedging.o: __/src/hedging/ThresholdHedging.cpp.o
@@ -492,7 +492,7 @@ __/src/hedging/ThresholdHedging.o: __/src/hedging/ThresholdHedging.cpp.o
 
 # target to build an object file
 __/src/hedging/ThresholdHedging.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/hedging/ThresholdHedging.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/hedging/ThresholdHedging.cpp.o
 .PHONY : __/src/hedging/ThresholdHedging.cpp.o
 
 __/src/hedging/ThresholdHedging.i: __/src/hedging/ThresholdHedging.cpp.i
@@ -500,7 +500,7 @@ __/src/hedging/ThresholdHedging.i: __/src/hedging/ThresholdHedging.cpp.i
 
 # target to preprocess a source file
 __/src/hedging/ThresholdHedging.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/hedging/ThresholdHedging.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/hedging/ThresholdHedging.cpp.i
 .PHONY : __/src/hedging/ThresholdHedging.cpp.i
 
 __/src/hedging/ThresholdHedging.s: __/src/hedging/ThresholdHedging.cpp.s
@@ -508,7 +508,7 @@ __/src/hedging/ThresholdHedging.s: __/src/hedging/ThresholdHedging.cpp.s
 
 # target to generate assembly for a file
 __/src/hedging/ThresholdHedging.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/hedging/ThresholdHedging.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/hedging/ThresholdHedging.cpp.s
 .PHONY : __/src/hedging/ThresholdHedging.cpp.s
 
 __/src/market/BookBuilder.o: __/src/market/BookBuilder.cpp.o
@@ -516,7 +516,7 @@ __/src/market/BookBuilder.o: __/src/market/BookBuilder.cpp.o
 
 # target to build an object file
 __/src/market/BookBuilder.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/market/BookBuilder.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/market/BookBuilder.cpp.o
 .PHONY : __/src/market/BookBuilder.cpp.o
 
 __/src/market/BookBuilder.i: __/src/market/BookBuilder.cpp.i
@@ -524,7 +524,7 @@ __/src/market/BookBuilder.i: __/src/market/BookBuilder.cpp.i
 
 # target to preprocess a source file
 __/src/market/BookBuilder.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/market/BookBuilder.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/market/BookBuilder.cpp.i
 .PHONY : __/src/market/BookBuilder.cpp.i
 
 __/src/market/BookBuilder.s: __/src/market/BookBuilder.cpp.s
@@ -532,7 +532,7 @@ __/src/market/BookBuilder.s: __/src/market/BookBuilder.cpp.s
 
 # target to generate assembly for a file
 __/src/market/BookBuilder.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/market/BookBuilder.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/market/BookBuilder.cpp.s
 .PHONY : __/src/market/BookBuilder.cpp.s
 
 __/src/market/MarketDataFeed.o: __/src/market/MarketDataFeed.cpp.o
@@ -540,7 +540,7 @@ __/src/market/MarketDataFeed.o: __/src/market/MarketDataFeed.cpp.o
 
 # target to build an object file
 __/src/market/MarketDataFeed.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/market/MarketDataFeed.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/market/MarketDataFeed.cpp.o
 .PHONY : __/src/market/MarketDataFeed.cpp.o
 
 __/src/market/MarketDataFeed.i: __/src/market/MarketDataFeed.cpp.i
@@ -548,7 +548,7 @@ __/src/market/MarketDataFeed.i: __/src/market/MarketDataFeed.cpp.i
 
 # target to preprocess a source file
 __/src/market/MarketDataFeed.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/market/MarketDataFeed.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/market/MarketDataFeed.cpp.i
 .PHONY : __/src/market/MarketDataFeed.cpp.i
 
 __/src/market/MarketDataFeed.s: __/src/market/MarketDataFeed.cpp.s
@@ -556,7 +556,7 @@ __/src/market/MarketDataFeed.s: __/src/market/MarketDataFeed.cpp.s
 
 # target to generate assembly for a file
 __/src/market/MarketDataFeed.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/market/MarketDataFeed.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/market/MarketDataFeed.cpp.s
 .PHONY : __/src/market/MarketDataFeed.cpp.s
 
 __/src/market/PricePath.o: __/src/market/PricePath.cpp.o
@@ -564,7 +564,7 @@ __/src/market/PricePath.o: __/src/market/PricePath.cpp.o
 
 # target to build an object file
 __/src/market/PricePath.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/market/PricePath.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/market/PricePath.cpp.o
 .PHONY : __/src/market/PricePath.cpp.o
 
 __/src/market/PricePath.i: __/src/market/PricePath.cpp.i
@@ -572,7 +572,7 @@ __/src/market/PricePath.i: __/src/market/PricePath.cpp.i
 
 # target to preprocess a source file
 __/src/market/PricePath.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/market/PricePath.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/market/PricePath.cpp.i
 .PHONY : __/src/market/PricePath.cpp.i
 
 __/src/market/PricePath.s: __/src/market/PricePath.cpp.s
@@ -580,7 +580,7 @@ __/src/market/PricePath.s: __/src/market/PricePath.cpp.s
 
 # target to generate assembly for a file
 __/src/market/PricePath.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/market/PricePath.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/market/PricePath.cpp.s
 .PHONY : __/src/market/PricePath.cpp.s
 
 __/src/market/UnderlyingSimulator.o: __/src/market/UnderlyingSimulator.cpp.o
@@ -588,7 +588,7 @@ __/src/market/UnderlyingSimulator.o: __/src/market/UnderlyingSimulator.cpp.o
 
 # target to build an object file
 __/src/market/UnderlyingSimulator.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/market/UnderlyingSimulator.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/market/UnderlyingSimulator.cpp.o
 .PHONY : __/src/market/UnderlyingSimulator.cpp.o
 
 __/src/market/UnderlyingSimulator.i: __/src/market/UnderlyingSimulator.cpp.i
@@ -596,7 +596,7 @@ __/src/market/UnderlyingSimulator.i: __/src/market/UnderlyingSimulator.cpp.i
 
 # target to preprocess a source file
 __/src/market/UnderlyingSimulator.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/market/UnderlyingSimulator.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/market/UnderlyingSimulator.cpp.i
 .PHONY : __/src/market/UnderlyingSimulator.cpp.i
 
 __/src/market/UnderlyingSimulator.s: __/src/market/UnderlyingSimulator.cpp.s
@@ -604,7 +604,7 @@ __/src/market/UnderlyingSimulator.s: __/src/market/UnderlyingSimulator.cpp.s
 
 # target to generate assembly for a file
 __/src/market/UnderlyingSimulator.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/market/UnderlyingSimulator.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/market/UnderlyingSimulator.cpp.s
 .PHONY : __/src/market/UnderlyingSimulator.cpp.s
 
 __/src/mm/InventoryManager.o: __/src/mm/InventoryManager.cpp.o
@@ -612,7 +612,7 @@ __/src/mm/InventoryManager.o: __/src/mm/InventoryManager.cpp.o
 
 # target to build an object file
 __/src/mm/InventoryManager.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/mm/InventoryManager.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/mm/InventoryManager.cpp.o
 .PHONY : __/src/mm/InventoryManager.cpp.o
 
 __/src/mm/InventoryManager.i: __/src/mm/InventoryManager.cpp.i
@@ -620,7 +620,7 @@ __/src/mm/InventoryManager.i: __/src/mm/InventoryManager.cpp.i
 
 # target to preprocess a source file
 __/src/mm/InventoryManager.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/mm/InventoryManager.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/mm/InventoryManager.cpp.i
 .PHONY : __/src/mm/InventoryManager.cpp.i
 
 __/src/mm/InventoryManager.s: __/src/mm/InventoryManager.cpp.s
@@ -628,7 +628,7 @@ __/src/mm/InventoryManager.s: __/src/mm/InventoryManager.cpp.s
 
 # target to generate assembly for a file
 __/src/mm/InventoryManager.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/mm/InventoryManager.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/mm/InventoryManager.cpp.s
 .PHONY : __/src/mm/InventoryManager.cpp.s
 
 __/src/mm/MarketMaker.o: __/src/mm/MarketMaker.cpp.o
@@ -636,7 +636,7 @@ __/src/mm/MarketMaker.o: __/src/mm/MarketMaker.cpp.o
 
 # target to build an object file
 __/src/mm/MarketMaker.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/mm/MarketMaker.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/mm/MarketMaker.cpp.o
 .PHONY : __/src/mm/MarketMaker.cpp.o
 
 __/src/mm/MarketMaker.i: __/src/mm/MarketMaker.cpp.i
@@ -644,7 +644,7 @@ __/src/mm/MarketMaker.i: __/src/mm/MarketMaker.cpp.i
 
 # target to preprocess a source file
 __/src/mm/MarketMaker.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/mm/MarketMaker.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/mm/MarketMaker.cpp.i
 .PHONY : __/src/mm/MarketMaker.cpp.i
 
 __/src/mm/MarketMaker.s: __/src/mm/MarketMaker.cpp.s
@@ -652,7 +652,7 @@ __/src/mm/MarketMaker.s: __/src/mm/MarketMaker.cpp.s
 
 # target to generate assembly for a file
 __/src/mm/MarketMaker.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/mm/MarketMaker.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/mm/MarketMaker.cpp.s
 .PHONY : __/src/mm/MarketMaker.cpp.s
 
 __/src/mm/QuoteGenerator.o: __/src/mm/QuoteGenerator.cpp.o
@@ -660,7 +660,7 @@ __/src/mm/QuoteGenerator.o: __/src/mm/QuoteGenerator.cpp.o
 
 # target to build an object file
 __/src/mm/QuoteGenerator.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/mm/QuoteGenerator.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/mm/QuoteGenerator.cpp.o
 .PHONY : __/src/mm/QuoteGenerator.cpp.o
 
 __/src/mm/QuoteGenerator.i: __/src/mm/QuoteGenerator.cpp.i
@@ -668,7 +668,7 @@ __/src/mm/QuoteGenerator.i: __/src/mm/QuoteGenerator.cpp.i
 
 # target to preprocess a source file
 __/src/mm/QuoteGenerator.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/mm/QuoteGenerator.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/mm/QuoteGenerator.cpp.i
 .PHONY : __/src/mm/QuoteGenerator.cpp.i
 
 __/src/mm/QuoteGenerator.s: __/src/mm/QuoteGenerator.cpp.s
@@ -676,7 +676,7 @@ __/src/mm/QuoteGenerator.s: __/src/mm/QuoteGenerator.cpp.s
 
 # target to generate assembly for a file
 __/src/mm/QuoteGenerator.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/mm/QuoteGenerator.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/mm/QuoteGenerator.cpp.s
 .PHONY : __/src/mm/QuoteGenerator.cpp.s
 
 __/src/portfolio/Portfolio.o: __/src/portfolio/Portfolio.cpp.o
@@ -684,7 +684,7 @@ __/src/portfolio/Portfolio.o: __/src/portfolio/Portfolio.cpp.o
 
 # target to build an object file
 __/src/portfolio/Portfolio.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/portfolio/Portfolio.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/portfolio/Portfolio.cpp.o
 .PHONY : __/src/portfolio/Portfolio.cpp.o
 
 __/src/portfolio/Portfolio.i: __/src/portfolio/Portfolio.cpp.i
@@ -692,7 +692,7 @@ __/src/portfolio/Portfolio.i: __/src/portfolio/Portfolio.cpp.i
 
 # target to preprocess a source file
 __/src/portfolio/Portfolio.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/portfolio/Portfolio.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/portfolio/Portfolio.cpp.i
 .PHONY : __/src/portfolio/Portfolio.cpp.i
 
 __/src/portfolio/Portfolio.s: __/src/portfolio/Portfolio.cpp.s
@@ -700,7 +700,7 @@ __/src/portfolio/Portfolio.s: __/src/portfolio/Portfolio.cpp.s
 
 # target to generate assembly for a file
 __/src/portfolio/Portfolio.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/portfolio/Portfolio.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/portfolio/Portfolio.cpp.s
 .PHONY : __/src/portfolio/Portfolio.cpp.s
 
 __/src/pricing/BinomialTree.o: __/src/pricing/BinomialTree.cpp.o
@@ -708,7 +708,7 @@ __/src/pricing/BinomialTree.o: __/src/pricing/BinomialTree.cpp.o
 
 # target to build an object file
 __/src/pricing/BinomialTree.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/pricing/BinomialTree.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/pricing/BinomialTree.cpp.o
 .PHONY : __/src/pricing/BinomialTree.cpp.o
 
 __/src/pricing/BinomialTree.i: __/src/pricing/BinomialTree.cpp.i
@@ -716,7 +716,7 @@ __/src/pricing/BinomialTree.i: __/src/pricing/BinomialTree.cpp.i
 
 # target to preprocess a source file
 __/src/pricing/BinomialTree.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/pricing/BinomialTree.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/pricing/BinomialTree.cpp.i
 .PHONY : __/src/pricing/BinomialTree.cpp.i
 
 __/src/pricing/BinomialTree.s: __/src/pricing/BinomialTree.cpp.s
@@ -724,7 +724,7 @@ __/src/pricing/BinomialTree.s: __/src/pricing/BinomialTree.cpp.s
 
 # target to generate assembly for a file
 __/src/pricing/BinomialTree.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/pricing/BinomialTree.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/pricing/BinomialTree.cpp.s
 .PHONY : __/src/pricing/BinomialTree.cpp.s
 
 __/src/pricing/BlackScholes.o: __/src/pricing/BlackScholes.cpp.o
@@ -732,7 +732,7 @@ __/src/pricing/BlackScholes.o: __/src/pricing/BlackScholes.cpp.o
 
 # target to build an object file
 __/src/pricing/BlackScholes.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/pricing/BlackScholes.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/pricing/BlackScholes.cpp.o
 .PHONY : __/src/pricing/BlackScholes.cpp.o
 
 __/src/pricing/BlackScholes.i: __/src/pricing/BlackScholes.cpp.i
@@ -740,7 +740,7 @@ __/src/pricing/BlackScholes.i: __/src/pricing/BlackScholes.cpp.i
 
 # target to preprocess a source file
 __/src/pricing/BlackScholes.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/pricing/BlackScholes.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/pricing/BlackScholes.cpp.i
 .PHONY : __/src/pricing/BlackScholes.cpp.i
 
 __/src/pricing/BlackScholes.s: __/src/pricing/BlackScholes.cpp.s
@@ -748,7 +748,7 @@ __/src/pricing/BlackScholes.s: __/src/pricing/BlackScholes.cpp.s
 
 # target to generate assembly for a file
 __/src/pricing/BlackScholes.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/pricing/BlackScholes.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/pricing/BlackScholes.cpp.s
 .PHONY : __/src/pricing/BlackScholes.cpp.s
 
 __/src/pricing/OptionSpecification.o: __/src/pricing/OptionSpecification.cpp.o
@@ -756,7 +756,7 @@ __/src/pricing/OptionSpecification.o: __/src/pricing/OptionSpecification.cpp.o
 
 # target to build an object file
 __/src/pricing/OptionSpecification.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/pricing/OptionSpecification.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/pricing/OptionSpecification.cpp.o
 .PHONY : __/src/pricing/OptionSpecification.cpp.o
 
 __/src/pricing/OptionSpecification.i: __/src/pricing/OptionSpecification.cpp.i
@@ -764,7 +764,7 @@ __/src/pricing/OptionSpecification.i: __/src/pricing/OptionSpecification.cpp.i
 
 # target to preprocess a source file
 __/src/pricing/OptionSpecification.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/pricing/OptionSpecification.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/pricing/OptionSpecification.cpp.i
 .PHONY : __/src/pricing/OptionSpecification.cpp.i
 
 __/src/pricing/OptionSpecification.s: __/src/pricing/OptionSpecification.cpp.s
@@ -772,7 +772,7 @@ __/src/pricing/OptionSpecification.s: __/src/pricing/OptionSpecification.cpp.s
 
 # target to generate assembly for a file
 __/src/pricing/OptionSpecification.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/pricing/OptionSpecification.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/pricing/OptionSpecification.cpp.s
 .PHONY : __/src/pricing/OptionSpecification.cpp.s
 
 __/src/sim/SimulationConfig.o: __/src/sim/SimulationConfig.cpp.o
@@ -780,7 +780,7 @@ __/src/sim/SimulationConfig.o: __/src/sim/SimulationConfig.cpp.o
 
 # target to build an object file
 __/src/sim/SimulationConfig.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/sim/SimulationConfig.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/sim/SimulationConfig.cpp.o
 .PHONY : __/src/sim/SimulationConfig.cpp.o
 
 __/src/sim/SimulationConfig.i: __/src/sim/SimulationConfig.cpp.i
@@ -788,7 +788,7 @@ __/src/sim/SimulationConfig.i: __/src/sim/SimulationConfig.cpp.i
 
 # target to preprocess a source file
 __/src/sim/SimulationConfig.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/sim/SimulationConfig.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/sim/SimulationConfig.cpp.i
 .PHONY : __/src/sim/SimulationConfig.cpp.i
 
 __/src/sim/SimulationConfig.s: __/src/sim/SimulationConfig.cpp.s
@@ -796,7 +796,7 @@ __/src/sim/SimulationConfig.s: __/src/sim/SimulationConfig.cpp.s
 
 # target to generate assembly for a file
 __/src/sim/SimulationConfig.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/sim/SimulationConfig.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/sim/SimulationConfig.cpp.s
 .PHONY : __/src/sim/SimulationConfig.cpp.s
 
 __/src/sim/Simulator.o: __/src/sim/Simulator.cpp.o
@@ -804,7 +804,7 @@ __/src/sim/Simulator.o: __/src/sim/Simulator.cpp.o
 
 # target to build an object file
 __/src/sim/Simulator.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/sim/Simulator.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/sim/Simulator.cpp.o
 .PHONY : __/src/sim/Simulator.cpp.o
 
 __/src/sim/Simulator.i: __/src/sim/Simulator.cpp.i
@@ -812,7 +812,7 @@ __/src/sim/Simulator.i: __/src/sim/Simulator.cpp.i
 
 # target to preprocess a source file
 __/src/sim/Simulator.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/sim/Simulator.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/sim/Simulator.cpp.i
 .PHONY : __/src/sim/Simulator.cpp.i
 
 __/src/sim/Simulator.s: __/src/sim/Simulator.cpp.s
@@ -820,7 +820,7 @@ __/src/sim/Simulator.s: __/src/sim/Simulator.cpp.s
 
 # target to generate assembly for a file
 __/src/sim/Simulator.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/sim/Simulator.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/sim/Simulator.cpp.s
 .PHONY : __/src/sim/Simulator.cpp.s
 
 __/src/util/CSVWriter.o: __/src/util/CSVWriter.cpp.o
@@ -828,7 +828,7 @@ __/src/util/CSVWriter.o: __/src/util/CSVWriter.cpp.o
 
 # target to build an object file
 __/src/util/CSVWriter.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/util/CSVWriter.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/util/CSVWriter.cpp.o
 .PHONY : __/src/util/CSVWriter.cpp.o
 
 __/src/util/CSVWriter.i: __/src/util/CSVWriter.cpp.i
@@ -836,7 +836,7 @@ __/src/util/CSVWriter.i: __/src/util/CSVWriter.cpp.i
 
 # target to preprocess a source file
 __/src/util/CSVWriter.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/util/CSVWriter.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/util/CSVWriter.cpp.i
 .PHONY : __/src/util/CSVWriter.cpp.i
 
 __/src/util/CSVWriter.s: __/src/util/CSVWriter.cpp.s
@@ -844,7 +844,7 @@ __/src/util/CSVWriter.s: __/src/util/CSVWriter.cpp.s
 
 # target to generate assembly for a file
 __/src/util/CSVWriter.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/util/CSVWriter.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/util/CSVWriter.cpp.s
 .PHONY : __/src/util/CSVWriter.cpp.s
 
 __/src/util/Logger.o: __/src/util/Logger.cpp.o
@@ -852,7 +852,7 @@ __/src/util/Logger.o: __/src/util/Logger.cpp.o
 
 # target to build an object file
 __/src/util/Logger.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/util/Logger.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/util/Logger.cpp.o
 .PHONY : __/src/util/Logger.cpp.o
 
 __/src/util/Logger.i: __/src/util/Logger.cpp.i
@@ -860,7 +860,7 @@ __/src/util/Logger.i: __/src/util/Logger.cpp.i
 
 # target to preprocess a source file
 __/src/util/Logger.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/util/Logger.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/util/Logger.cpp.i
 .PHONY : __/src/util/Logger.cpp.i
 
 __/src/util/Logger.s: __/src/util/Logger.cpp.s
@@ -868,7 +868,7 @@ __/src/util/Logger.s: __/src/util/Logger.cpp.s
 
 # target to generate assembly for a file
 __/src/util/Logger.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/util/Logger.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/util/Logger.cpp.s
 .PHONY : __/src/util/Logger.cpp.s
 
 __/src/util/Random.o: __/src/util/Random.cpp.o
@@ -876,7 +876,7 @@ __/src/util/Random.o: __/src/util/Random.cpp.o
 
 # target to build an object file
 __/src/util/Random.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/util/Random.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/util/Random.cpp.o
 .PHONY : __/src/util/Random.cpp.o
 
 __/src/util/Random.i: __/src/util/Random.cpp.i
@@ -884,7 +884,7 @@ __/src/util/Random.i: __/src/util/Random.cpp.i
 
 # target to preprocess a source file
 __/src/util/Random.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/util/Random.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/util/Random.cpp.i
 .PHONY : __/src/util/Random.cpp.i
 
 __/src/util/Random.s: __/src/util/Random.cpp.s
@@ -892,7 +892,7 @@ __/src/util/Random.s: __/src/util/Random.cpp.s
 
 # target to generate assembly for a file
 __/src/util/Random.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/util/Random.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/util/Random.cpp.s
 .PHONY : __/src/util/Random.cpp.s
 
 __/src/util/SystemLogger.o: __/src/util/SystemLogger.cpp.o
@@ -900,7 +900,7 @@ __/src/util/SystemLogger.o: __/src/util/SystemLogger.cpp.o
 
 # target to build an object file
 __/src/util/SystemLogger.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/util/SystemLogger.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/util/SystemLogger.cpp.o
 .PHONY : __/src/util/SystemLogger.cpp.o
 
 __/src/util/SystemLogger.i: __/src/util/SystemLogger.cpp.i
@@ -908,7 +908,7 @@ __/src/util/SystemLogger.i: __/src/util/SystemLogger.cpp.i
 
 # target to preprocess a source file
 __/src/util/SystemLogger.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/util/SystemLogger.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/util/SystemLogger.cpp.i
 .PHONY : __/src/util/SystemLogger.cpp.i
 
 __/src/util/SystemLogger.s: __/src/util/SystemLogger.cpp.s
@@ -916,7 +916,7 @@ __/src/util/SystemLogger.s: __/src/util/SystemLogger.cpp.s
 
 # target to generate assembly for a file
 __/src/util/SystemLogger.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/util/SystemLogger.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/__/src/util/SystemLogger.cpp.s
 .PHONY : __/src/util/SystemLogger.cpp.s
 
 test_binomial_tree.o: test_binomial_tree.cpp.o
@@ -924,7 +924,7 @@ test_binomial_tree.o: test_binomial_tree.cpp.o
 
 # target to build an object file
 test_binomial_tree.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_binomial_tree.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_binomial_tree.cpp.o
 .PHONY : test_binomial_tree.cpp.o
 
 test_binomial_tree.i: test_binomial_tree.cpp.i
@@ -932,7 +932,7 @@ test_binomial_tree.i: test_binomial_tree.cpp.i
 
 # target to preprocess a source file
 test_binomial_tree.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_binomial_tree.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_binomial_tree.cpp.i
 .PHONY : test_binomial_tree.cpp.i
 
 test_binomial_tree.s: test_binomial_tree.cpp.s
@@ -940,7 +940,7 @@ test_binomial_tree.s: test_binomial_tree.cpp.s
 
 # target to generate assembly for a file
 test_binomial_tree.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_binomial_tree.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_binomial_tree.cpp.s
 .PHONY : test_binomial_tree.cpp.s
 
 test_book_builder.o: test_book_builder.cpp.o
@@ -948,7 +948,7 @@ test_book_builder.o: test_book_builder.cpp.o
 
 # target to build an object file
 test_book_builder.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_book_builder.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_book_builder.cpp.o
 .PHONY : test_book_builder.cpp.o
 
 test_book_builder.i: test_book_builder.cpp.i
@@ -956,7 +956,7 @@ test_book_builder.i: test_book_builder.cpp.i
 
 # target to preprocess a source file
 test_book_builder.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_book_builder.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_book_builder.cpp.i
 .PHONY : test_book_builder.cpp.i
 
 test_book_builder.s: test_book_builder.cpp.s
@@ -964,7 +964,7 @@ test_book_builder.s: test_book_builder.cpp.s
 
 # target to generate assembly for a file
 test_book_builder.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_book_builder.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_book_builder.cpp.s
 .PHONY : test_book_builder.cpp.s
 
 test_delta_hedger.o: test_delta_hedger.cpp.o
@@ -972,7 +972,7 @@ test_delta_hedger.o: test_delta_hedger.cpp.o
 
 # target to build an object file
 test_delta_hedger.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_delta_hedger.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_delta_hedger.cpp.o
 .PHONY : test_delta_hedger.cpp.o
 
 test_delta_hedger.i: test_delta_hedger.cpp.i
@@ -980,7 +980,7 @@ test_delta_hedger.i: test_delta_hedger.cpp.i
 
 # target to preprocess a source file
 test_delta_hedger.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_delta_hedger.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_delta_hedger.cpp.i
 .PHONY : test_delta_hedger.cpp.i
 
 test_delta_hedger.s: test_delta_hedger.cpp.s
@@ -988,7 +988,7 @@ test_delta_hedger.s: test_delta_hedger.cpp.s
 
 # target to generate assembly for a file
 test_delta_hedger.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_delta_hedger.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_delta_hedger.cpp.s
 .PHONY : test_delta_hedger.cpp.s
 
 test_event_dispatcher.o: test_event_dispatcher.cpp.o
@@ -996,7 +996,7 @@ test_event_dispatcher.o: test_event_dispatcher.cpp.o
 
 # target to build an object file
 test_event_dispatcher.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_event_dispatcher.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_event_dispatcher.cpp.o
 .PHONY : test_event_dispatcher.cpp.o
 
 test_event_dispatcher.i: test_event_dispatcher.cpp.i
@@ -1004,7 +1004,7 @@ test_event_dispatcher.i: test_event_dispatcher.cpp.i
 
 # target to preprocess a source file
 test_event_dispatcher.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_event_dispatcher.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_event_dispatcher.cpp.i
 .PHONY : test_event_dispatcher.cpp.i
 
 test_event_dispatcher.s: test_event_dispatcher.cpp.s
@@ -1012,7 +1012,7 @@ test_event_dispatcher.s: test_event_dispatcher.cpp.s
 
 # target to generate assembly for a file
 test_event_dispatcher.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_event_dispatcher.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_event_dispatcher.cpp.s
 .PHONY : test_event_dispatcher.cpp.s
 
 test_execution.o: test_execution.cpp.o
@@ -1020,7 +1020,7 @@ test_execution.o: test_execution.cpp.o
 
 # target to build an object file
 test_execution.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_execution.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_execution.cpp.o
 .PHONY : test_execution.cpp.o
 
 test_execution.i: test_execution.cpp.i
@@ -1028,7 +1028,7 @@ test_execution.i: test_execution.cpp.i
 
 # target to preprocess a source file
 test_execution.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_execution.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_execution.cpp.i
 .PHONY : test_execution.cpp.i
 
 test_execution.s: test_execution.cpp.s
@@ -1036,7 +1036,7 @@ test_execution.s: test_execution.cpp.s
 
 # target to generate assembly for a file
 test_execution.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_execution.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_execution.cpp.s
 .PHONY : test_execution.cpp.s
 
 test_hedging_strategy.o: test_hedging_strategy.cpp.o
@@ -1044,7 +1044,7 @@ test_hedging_strategy.o: test_hedging_strategy.cpp.o
 
 # target to build an object file
 test_hedging_strategy.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_hedging_strategy.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_hedging_strategy.cpp.o
 .PHONY : test_hedging_strategy.cpp.o
 
 test_hedging_strategy.i: test_hedging_strategy.cpp.i
@@ -1052,7 +1052,7 @@ test_hedging_strategy.i: test_hedging_strategy.cpp.i
 
 # target to preprocess a source file
 test_hedging_strategy.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_hedging_strategy.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_hedging_strategy.cpp.i
 .PHONY : test_hedging_strategy.cpp.i
 
 test_hedging_strategy.s: test_hedging_strategy.cpp.s
@@ -1060,7 +1060,7 @@ test_hedging_strategy.s: test_hedging_strategy.cpp.s
 
 # target to generate assembly for a file
 test_hedging_strategy.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_hedging_strategy.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_hedging_strategy.cpp.s
 .PHONY : test_hedging_strategy.cpp.s
 
 test_market_maker.o: test_market_maker.cpp.o
@@ -1068,7 +1068,7 @@ test_market_maker.o: test_market_maker.cpp.o
 
 # target to build an object file
 test_market_maker.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_market_maker.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_market_maker.cpp.o
 .PHONY : test_market_maker.cpp.o
 
 test_market_maker.i: test_market_maker.cpp.i
@@ -1076,7 +1076,7 @@ test_market_maker.i: test_market_maker.cpp.i
 
 # target to preprocess a source file
 test_market_maker.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_market_maker.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_market_maker.cpp.i
 .PHONY : test_market_maker.cpp.i
 
 test_market_maker.s: test_market_maker.cpp.s
@@ -1084,7 +1084,7 @@ test_market_maker.s: test_market_maker.cpp.s
 
 # target to generate assembly for a file
 test_market_maker.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_market_maker.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_market_maker.cpp.s
 .PHONY : test_market_maker.cpp.s
 
 test_simulator.o: test_simulator.cpp.o
@@ -1092,7 +1092,7 @@ test_simulator.o: test_simulator.cpp.o
 
 # target to build an object file
 test_simulator.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_simulator.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_simulator.cpp.o
 .PHONY : test_simulator.cpp.o
 
 test_simulator.i: test_simulator.cpp.i
@@ -1100,7 +1100,7 @@ test_simulator.i: test_simulator.cpp.i
 
 # target to preprocess a source file
 test_simulator.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_simulator.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_simulator.cpp.i
 .PHONY : test_simulator.cpp.i
 
 test_simulator.s: test_simulator.cpp.s
@@ -1108,7 +1108,7 @@ test_simulator.s: test_simulator.cpp.s
 
 # target to generate assembly for a file
 test_simulator.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_simulator.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_simulator.cpp.s
 .PHONY : test_simulator.cpp.s
 
 test_stress_simulator.o: test_stress_simulator.cpp.o
@@ -1116,7 +1116,7 @@ test_stress_simulator.o: test_stress_simulator.cpp.o
 
 # target to build an object file
 test_stress_simulator.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_stress_simulator.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_stress_simulator.cpp.o
 .PHONY : test_stress_simulator.cpp.o
 
 test_stress_simulator.i: test_stress_simulator.cpp.i
@@ -1124,7 +1124,7 @@ test_stress_simulator.i: test_stress_simulator.cpp.i
 
 # target to preprocess a source file
 test_stress_simulator.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_stress_simulator.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_stress_simulator.cpp.i
 .PHONY : test_stress_simulator.cpp.i
 
 test_stress_simulator.s: test_stress_simulator.cpp.s
@@ -1132,7 +1132,7 @@ test_stress_simulator.s: test_stress_simulator.cpp.s
 
 # target to generate assembly for a file
 test_stress_simulator.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_stress_simulator.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_stress_simulator.cpp.s
 .PHONY : test_stress_simulator.cpp.s
 
 test_system_1hour.o: test_system_1hour.cpp.o
@@ -1140,7 +1140,7 @@ test_system_1hour.o: test_system_1hour.cpp.o
 
 # target to build an object file
 test_system_1hour.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_system_1hour.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_system_1hour.cpp.o
 .PHONY : test_system_1hour.cpp.o
 
 test_system_1hour.i: test_system_1hour.cpp.i
@@ -1148,7 +1148,7 @@ test_system_1hour.i: test_system_1hour.cpp.i
 
 # target to preprocess a source file
 test_system_1hour.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_system_1hour.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_system_1hour.cpp.i
 .PHONY : test_system_1hour.cpp.i
 
 test_system_1hour.s: test_system_1hour.cpp.s
@@ -1156,7 +1156,7 @@ test_system_1hour.s: test_system_1hour.cpp.s
 
 # target to generate assembly for a file
 test_system_1hour.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_system_1hour.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_system_1hour.cpp.s
 .PHONY : test_system_1hour.cpp.s
 
 test_system_1hour_csv.o: test_system_1hour_csv.cpp.o
@@ -1164,7 +1164,7 @@ test_system_1hour_csv.o: test_system_1hour_csv.cpp.o
 
 # target to build an object file
 test_system_1hour_csv.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_system_1hour_csv.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_system_1hour_csv.cpp.o
 .PHONY : test_system_1hour_csv.cpp.o
 
 test_system_1hour_csv.i: test_system_1hour_csv.cpp.i
@@ -1172,7 +1172,7 @@ test_system_1hour_csv.i: test_system_1hour_csv.cpp.i
 
 # target to preprocess a source file
 test_system_1hour_csv.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_system_1hour_csv.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_system_1hour_csv.cpp.i
 .PHONY : test_system_1hour_csv.cpp.i
 
 test_system_1hour_csv.s: test_system_1hour_csv.cpp.s
@@ -1180,7 +1180,7 @@ test_system_1hour_csv.s: test_system_1hour_csv.cpp.s
 
 # target to generate assembly for a file
 test_system_1hour_csv.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_system_1hour_csv.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_system_1hour_csv.cpp.s
 .PHONY : test_system_1hour_csv.cpp.s
 
 test_system_8hour_csv.o: test_system_8hour_csv.cpp.o
@@ -1188,7 +1188,7 @@ test_system_8hour_csv.o: test_system_8hour_csv.cpp.o
 
 # target to build an object file
 test_system_8hour_csv.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_system_8hour_csv.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_system_8hour_csv.cpp.o
 .PHONY : test_system_8hour_csv.cpp.o
 
 test_system_8hour_csv.i: test_system_8hour_csv.cpp.i
@@ -1196,7 +1196,7 @@ test_system_8hour_csv.i: test_system_8hour_csv.cpp.i
 
 # target to preprocess a source file
 test_system_8hour_csv.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_system_8hour_csv.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_system_8hour_csv.cpp.i
 .PHONY : test_system_8hour_csv.cpp.i
 
 test_system_8hour_csv.s: test_system_8hour_csv.cpp.s
@@ -1204,7 +1204,7 @@ test_system_8hour_csv.s: test_system_8hour_csv.cpp.s
 
 # target to generate assembly for a file
 test_system_8hour_csv.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_system_8hour_csv.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_system_8hour_csv.cpp.s
 .PHONY : test_system_8hour_csv.cpp.s
 
 test_tardis_api_usage.o: test_tardis_api_usage.cpp.o
@@ -1212,7 +1212,7 @@ test_tardis_api_usage.o: test_tardis_api_usage.cpp.o
 
 # target to build an object file
 test_tardis_api_usage.cpp.o:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_tardis_api_usage.cpp.o
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_tardis_api_usage.cpp.o
 .PHONY : test_tardis_api_usage.cpp.o
 
 test_tardis_api_usage.i: test_tardis_api_usage.cpp.i
@@ -1220,7 +1220,7 @@ test_tardis_api_usage.i: test_tardis_api_usage.cpp.i
 
 # target to preprocess a source file
 test_tardis_api_usage.cpp.i:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_tardis_api_usage.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_tardis_api_usage.cpp.i
 .PHONY : test_tardis_api_usage.cpp.i
 
 test_tardis_api_usage.s: test_tardis_api_usage.cpp.s
@@ -1228,7 +1228,7 @@ test_tardis_api_usage.s: test_tardis_api_usage.cpp.s
 
 # target to generate assembly for a file
 test_tardis_api_usage.cpp.s:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_tardis_api_usage.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/unit_tests.dir/build.make tests/CMakeFiles/unit_tests.dir/test_tardis_api_usage.cpp.s
 .PHONY : test_tardis_api_usage.cpp.s
 
 # Help Target
@@ -1387,6 +1387,6 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 

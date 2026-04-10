@@ -1,6 +1,6 @@
 CMakeFiles/HedgeXCore.dir/src/core/Time.cpp.o: \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/Time.cpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/core/Time.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/src/core/Time.cpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/core/Time.hpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/chrono \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__config \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__config_site \

@@ -1,6 +1,6 @@
 CMakeFiles/stress_run.dir/src/pricing/BlackScholes.cpp.o: \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/BlackScholes.cpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/pricing/BlackScholes.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/src/pricing/BlackScholes.cpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/pricing/BlackScholes.hpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/cmath \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__config \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__config_site \
@@ -223,8 +223,8 @@ CMakeFiles/stress_run.dir/src/pricing/BlackScholes.cpp.o: \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/_abort.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/sys/_types/_dev_t.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/sys/_types/_mode_t.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/pricing/OptionSpecification.hpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/core/Types.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/pricing/OptionSpecification.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/core/Types.hpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/string \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__algorithm/max.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__algorithm/comp.h \

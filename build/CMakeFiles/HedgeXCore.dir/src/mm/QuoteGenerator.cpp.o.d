@@ -1,6 +1,6 @@
 CMakeFiles/HedgeXCore.dir/src/mm/QuoteGenerator.cpp.o: \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/QuoteGenerator.cpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/mm/QuoteGenerator.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/src/mm/QuoteGenerator.cpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/mm/QuoteGenerator.hpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/utility \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__config \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__config_site \
@@ -296,8 +296,8 @@ CMakeFiles/HedgeXCore.dir/src/mm/QuoteGenerator.cpp.o: \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__std_mbstate_t.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__mbstate_t.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/sys/_types/_mbstate_t.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/pricing/OptionSpecification.hpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/core/Types.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/pricing/OptionSpecification.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/core/Types.hpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/string \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__algorithm/max.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__algorithm/comp.h \
@@ -772,4 +772,4 @@ CMakeFiles/HedgeXCore.dir/src/mm/QuoteGenerator.cpp.o: \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__bit/bit_width.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__bit/endian.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__bit/has_single_bit.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/pricing/MarketData.hpp
+  /Users/alex/Desktop/OMM/HedgeX/include/pricing/MarketData.hpp

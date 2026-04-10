@@ -56,7 +56,7 @@ TEST(SystemTest, RunEightHourCSVBacktest) {
     sim::SimulationConfig config;
     // Set the path to the downloaded CSV file
     // Update the path to point to the new OKX incremental L2 file
-    config.historical_data_file = "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/data/okex-options_incremental_book_L2_2025-06-01_BTC.csv.gz";
+    config.historical_data_file = "/Users/alex/Desktop/OMM/HedgeX/data/okex-options_incremental_book_L2_2025-06-01_BTC.csv.gz";
     
     // 2. Setup Core Components
     EventDispatcher dispatcher;
@@ -67,7 +67,10 @@ TEST(SystemTest, RunEightHourCSVBacktest) {
     // 3. Setup Trading Logic
     std::string hedge_inst = "BTC-USD-SWAP";
     DeltaHedger hedger(portfolio, matching_engine, hedge_inst);
-    MarketMaker market_maker(portfolio, matching_engine, 0.01, 3.0);
+    mm::MarketMakerConfig mm_config;
+    mm_config.base_spread_edge = 0.01;
+    mm_config.stale_threshold_seconds = 3.0;
+    MarketMaker market_maker(portfolio, matching_engine, mm_config);
     MockUnderlyingFeed mock_feed(dispatcher, hedge_inst);
 
     // 4. Setup CSV Feed Adapter
@@ -82,14 +85,14 @@ TEST(SystemTest, RunEightHourCSVBacktest) {
     dispatcher.subscribe(&portfolio);
     dispatcher.subscribe(&logger);
 
-    std::cout << "Starting 8-Hour CSV Backtest Simulation..." << std::endl;
+    std::cout << "Starting 24-Hour CSV Backtest Simulation..." << std::endl;
     
     // 6. Run Simulation loop
     size_t msg_count = 0;
     long long event_count = 0;
     
-    // Eight hours is 8 * 3.6 billion microseconds
-    const double EIGHT_HOURS_US = 3600000000.0 * 8;
+    // Twenty-four hours is 24 * 3.6 billion microseconds
+    const double TWENTY_FOUR_HOURS_US = 3600000000.0 * 24;
     long long start_timestamp = 0;
     
     while (feed_adapter.process_next_message()) {
@@ -101,8 +104,8 @@ TEST(SystemTest, RunEightHourCSVBacktest) {
             if (event) {
                 if (start_timestamp == 0) {
                     start_timestamp = event->timestamp;
-                } else if (event->timestamp - start_timestamp > EIGHT_HOURS_US) {
-                    std::cout << "Reached 8 hours of simulated time. Stopping." << std::endl;
+                } else if (event->timestamp - start_timestamp > TWENTY_FOUR_HOURS_US) {
+                    std::cout << "Reached 24 hours of simulated time. Stopping." << std::endl;
                     goto simulation_end;
                 }
             }
@@ -113,7 +116,7 @@ TEST(SystemTest, RunEightHourCSVBacktest) {
             dispatcher.dispatch_next();
             event_count++;
             
-            if (event_count % 100000 == 0 && start_timestamp > 0) {
+            if (event_count % 1000000 == 0 && start_timestamp > 0) {
                 std::cout << "Processed " << event_count << " events. Simulated time elapsed: " 
                           << (current_timestamp - start_timestamp) / 1000000.0 << "s" << std::endl;
             }

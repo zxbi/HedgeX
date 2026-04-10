@@ -1,7 +1,7 @@
 CMakeFiles/stress_run.dir/src/market/UnderlyingSimulator.cpp.o: \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/UnderlyingSimulator.cpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/market/UnderlyingSimulator.hpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/util/Random.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/src/market/UnderlyingSimulator.cpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/market/UnderlyingSimulator.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/util/Random.hpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/random \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__config \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__config_site \

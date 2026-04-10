@@ -1,6 +1,6 @@
 tests/CMakeFiles/unit_tests.dir/__/src/core/MathUtils.cpp.o: \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/MathUtils.cpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/core/MathUtils.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/src/core/MathUtils.cpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/core/MathUtils.hpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/cmath \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__config \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__config_site \

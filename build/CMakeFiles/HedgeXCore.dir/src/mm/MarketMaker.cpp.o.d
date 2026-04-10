@@ -1,6 +1,6 @@
 CMakeFiles/HedgeXCore.dir/src/mm/MarketMaker.cpp.o: \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/MarketMaker.cpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/mm/MarketMaker.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/src/mm/MarketMaker.cpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/mm/MarketMaker.hpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/vector \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__algorithm/copy.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__algorithm/copy_move_common.h \
@@ -878,19 +878,8 @@ CMakeFiles/HedgeXCore.dir/src/mm/MarketMaker.cpp.o: \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__iterator/erase_if_container.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__iterator/ranges_iterator_traits.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__node_handle \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/portfolio/Portfolio.hpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/pricing/OptionSpecification.hpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/core/Types.hpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/pricing/MarketData.hpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/events/EventListener.hpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/events/Event.hpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/execution/Order.hpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/execution/MatchingEngine.hpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/events/EventDispatcher.hpp \
-  /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/queue \
-  /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__fwd/deque.h \
-  /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__fwd/queue.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/deque \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__fwd/deque.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/functional \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__functional/binary_negate.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__functional/bind.h \
@@ -909,4 +898,15 @@ CMakeFiles/HedgeXCore.dir/src/mm/MarketMaker.cpp.o: \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__functional/not_fn.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__functional/perfect_forward.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__functional/bind_back.h \
-  /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__functional/bind_front.h
+  /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__functional/bind_front.h \
+  /Users/alex/Desktop/OMM/HedgeX/include/portfolio/Portfolio.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/pricing/OptionSpecification.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/core/Types.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/pricing/MarketData.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/events/EventListener.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/events/Event.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/execution/Order.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/execution/MatchingEngine.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/events/EventDispatcher.hpp \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/queue \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__fwd/queue.h

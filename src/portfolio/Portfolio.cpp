@@ -49,6 +49,21 @@ namespace portfolio {
             update_market_data(md_event->instrument, md_event->data);
         } else if (event->type == events::EventType::INSTRUMENT_EXPIRED) {
             auto exp_event = static_cast<const events::InstrumentExpiredEvent*>(event);
+            
+            // Settle position if it exists
+            auto it_pos = positions_.find(exp_event->instrument);
+            if (it_pos != positions_.end()) {
+                double qty = it_pos->second.quantity;
+                if (std::abs(qty) > 1e-9) {
+                    double mark_price = 0.0;
+                    auto it_md = market_cache_.find(exp_event->instrument);
+                    if (it_md != market_cache_.end()) {
+                        mark_price = it_md->second.mark_price;
+                    }
+                    // Realize PnL by closing out the position at the last known mark price
+                    update_position(exp_event->instrument, it_pos->second.spec, -qty, mark_price);
+                }
+            }
             remove_instrument(exp_event->instrument);
         } else if (event->type == events::EventType::FILL) {
             auto fill_event = static_cast<const events::FillEvent*>(event);
@@ -162,7 +177,7 @@ namespace portfolio {
         }
     }
 
-    std::optional<OptionPosition> Portfolio::get_position(const std::string& instrument_name) const {
+    std::optional<portfolio::OptionPosition> Portfolio::get_position(const std::string& instrument_name) const {
         auto it = positions_.find(instrument_name);
         if (it != positions_.end()) {
             return it->second;

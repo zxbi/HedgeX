@@ -53,10 +53,10 @@ RM = /usr/local/Cellar/cmake/3.26.4/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX
+CMAKE_SOURCE_DIR = /Users/alex/Desktop/OMM/HedgeX
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build
+CMAKE_BINARY_DIR = /Users/alex/Desktop/OMM/HedgeX/build
 
 # Include any dependencies generated for this target.
 include tests/CMakeFiles/unit_tests.dir/depend.make
@@ -70,620 +70,620 @@ include tests/CMakeFiles/unit_tests.dir/progress.make
 include tests/CMakeFiles/unit_tests.dir/flags.make
 
 tests/CMakeFiles/unit_tests.dir/test_binomial_tree.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/test_binomial_tree.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_binomial_tree.cpp
+tests/CMakeFiles/unit_tests.dir/test_binomial_tree.cpp.o: /Users/alex/Desktop/OMM/HedgeX/tests/test_binomial_tree.cpp
 tests/CMakeFiles/unit_tests.dir/test_binomial_tree.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object tests/CMakeFiles/unit_tests.dir/test_binomial_tree.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/test_binomial_tree.cpp.o -MF CMakeFiles/unit_tests.dir/test_binomial_tree.cpp.o.d -o CMakeFiles/unit_tests.dir/test_binomial_tree.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_binomial_tree.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object tests/CMakeFiles/unit_tests.dir/test_binomial_tree.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/test_binomial_tree.cpp.o -MF CMakeFiles/unit_tests.dir/test_binomial_tree.cpp.o.d -o CMakeFiles/unit_tests.dir/test_binomial_tree.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/tests/test_binomial_tree.cpp
 
 tests/CMakeFiles/unit_tests.dir/test_binomial_tree.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/test_binomial_tree.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_binomial_tree.cpp > CMakeFiles/unit_tests.dir/test_binomial_tree.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/tests/test_binomial_tree.cpp > CMakeFiles/unit_tests.dir/test_binomial_tree.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/test_binomial_tree.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/test_binomial_tree.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_binomial_tree.cpp -o CMakeFiles/unit_tests.dir/test_binomial_tree.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/tests/test_binomial_tree.cpp -o CMakeFiles/unit_tests.dir/test_binomial_tree.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/test_book_builder.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/test_book_builder.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_book_builder.cpp
+tests/CMakeFiles/unit_tests.dir/test_book_builder.cpp.o: /Users/alex/Desktop/OMM/HedgeX/tests/test_book_builder.cpp
 tests/CMakeFiles/unit_tests.dir/test_book_builder.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object tests/CMakeFiles/unit_tests.dir/test_book_builder.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/test_book_builder.cpp.o -MF CMakeFiles/unit_tests.dir/test_book_builder.cpp.o.d -o CMakeFiles/unit_tests.dir/test_book_builder.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_book_builder.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object tests/CMakeFiles/unit_tests.dir/test_book_builder.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/test_book_builder.cpp.o -MF CMakeFiles/unit_tests.dir/test_book_builder.cpp.o.d -o CMakeFiles/unit_tests.dir/test_book_builder.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/tests/test_book_builder.cpp
 
 tests/CMakeFiles/unit_tests.dir/test_book_builder.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/test_book_builder.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_book_builder.cpp > CMakeFiles/unit_tests.dir/test_book_builder.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/tests/test_book_builder.cpp > CMakeFiles/unit_tests.dir/test_book_builder.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/test_book_builder.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/test_book_builder.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_book_builder.cpp -o CMakeFiles/unit_tests.dir/test_book_builder.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/tests/test_book_builder.cpp -o CMakeFiles/unit_tests.dir/test_book_builder.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/test_delta_hedger.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/test_delta_hedger.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_delta_hedger.cpp
+tests/CMakeFiles/unit_tests.dir/test_delta_hedger.cpp.o: /Users/alex/Desktop/OMM/HedgeX/tests/test_delta_hedger.cpp
 tests/CMakeFiles/unit_tests.dir/test_delta_hedger.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object tests/CMakeFiles/unit_tests.dir/test_delta_hedger.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/test_delta_hedger.cpp.o -MF CMakeFiles/unit_tests.dir/test_delta_hedger.cpp.o.d -o CMakeFiles/unit_tests.dir/test_delta_hedger.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_delta_hedger.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object tests/CMakeFiles/unit_tests.dir/test_delta_hedger.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/test_delta_hedger.cpp.o -MF CMakeFiles/unit_tests.dir/test_delta_hedger.cpp.o.d -o CMakeFiles/unit_tests.dir/test_delta_hedger.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/tests/test_delta_hedger.cpp
 
 tests/CMakeFiles/unit_tests.dir/test_delta_hedger.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/test_delta_hedger.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_delta_hedger.cpp > CMakeFiles/unit_tests.dir/test_delta_hedger.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/tests/test_delta_hedger.cpp > CMakeFiles/unit_tests.dir/test_delta_hedger.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/test_delta_hedger.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/test_delta_hedger.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_delta_hedger.cpp -o CMakeFiles/unit_tests.dir/test_delta_hedger.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/tests/test_delta_hedger.cpp -o CMakeFiles/unit_tests.dir/test_delta_hedger.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/test_event_dispatcher.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/test_event_dispatcher.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_event_dispatcher.cpp
+tests/CMakeFiles/unit_tests.dir/test_event_dispatcher.cpp.o: /Users/alex/Desktop/OMM/HedgeX/tests/test_event_dispatcher.cpp
 tests/CMakeFiles/unit_tests.dir/test_event_dispatcher.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object tests/CMakeFiles/unit_tests.dir/test_event_dispatcher.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/test_event_dispatcher.cpp.o -MF CMakeFiles/unit_tests.dir/test_event_dispatcher.cpp.o.d -o CMakeFiles/unit_tests.dir/test_event_dispatcher.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_event_dispatcher.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object tests/CMakeFiles/unit_tests.dir/test_event_dispatcher.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/test_event_dispatcher.cpp.o -MF CMakeFiles/unit_tests.dir/test_event_dispatcher.cpp.o.d -o CMakeFiles/unit_tests.dir/test_event_dispatcher.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/tests/test_event_dispatcher.cpp
 
 tests/CMakeFiles/unit_tests.dir/test_event_dispatcher.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/test_event_dispatcher.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_event_dispatcher.cpp > CMakeFiles/unit_tests.dir/test_event_dispatcher.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/tests/test_event_dispatcher.cpp > CMakeFiles/unit_tests.dir/test_event_dispatcher.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/test_event_dispatcher.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/test_event_dispatcher.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_event_dispatcher.cpp -o CMakeFiles/unit_tests.dir/test_event_dispatcher.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/tests/test_event_dispatcher.cpp -o CMakeFiles/unit_tests.dir/test_event_dispatcher.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/test_execution.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/test_execution.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_execution.cpp
+tests/CMakeFiles/unit_tests.dir/test_execution.cpp.o: /Users/alex/Desktop/OMM/HedgeX/tests/test_execution.cpp
 tests/CMakeFiles/unit_tests.dir/test_execution.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object tests/CMakeFiles/unit_tests.dir/test_execution.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/test_execution.cpp.o -MF CMakeFiles/unit_tests.dir/test_execution.cpp.o.d -o CMakeFiles/unit_tests.dir/test_execution.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_execution.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object tests/CMakeFiles/unit_tests.dir/test_execution.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/test_execution.cpp.o -MF CMakeFiles/unit_tests.dir/test_execution.cpp.o.d -o CMakeFiles/unit_tests.dir/test_execution.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/tests/test_execution.cpp
 
 tests/CMakeFiles/unit_tests.dir/test_execution.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/test_execution.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_execution.cpp > CMakeFiles/unit_tests.dir/test_execution.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/tests/test_execution.cpp > CMakeFiles/unit_tests.dir/test_execution.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/test_execution.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/test_execution.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_execution.cpp -o CMakeFiles/unit_tests.dir/test_execution.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/tests/test_execution.cpp -o CMakeFiles/unit_tests.dir/test_execution.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/test_hedging_strategy.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/test_hedging_strategy.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_hedging_strategy.cpp
+tests/CMakeFiles/unit_tests.dir/test_hedging_strategy.cpp.o: /Users/alex/Desktop/OMM/HedgeX/tests/test_hedging_strategy.cpp
 tests/CMakeFiles/unit_tests.dir/test_hedging_strategy.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object tests/CMakeFiles/unit_tests.dir/test_hedging_strategy.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/test_hedging_strategy.cpp.o -MF CMakeFiles/unit_tests.dir/test_hedging_strategy.cpp.o.d -o CMakeFiles/unit_tests.dir/test_hedging_strategy.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_hedging_strategy.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object tests/CMakeFiles/unit_tests.dir/test_hedging_strategy.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/test_hedging_strategy.cpp.o -MF CMakeFiles/unit_tests.dir/test_hedging_strategy.cpp.o.d -o CMakeFiles/unit_tests.dir/test_hedging_strategy.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/tests/test_hedging_strategy.cpp
 
 tests/CMakeFiles/unit_tests.dir/test_hedging_strategy.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/test_hedging_strategy.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_hedging_strategy.cpp > CMakeFiles/unit_tests.dir/test_hedging_strategy.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/tests/test_hedging_strategy.cpp > CMakeFiles/unit_tests.dir/test_hedging_strategy.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/test_hedging_strategy.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/test_hedging_strategy.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_hedging_strategy.cpp -o CMakeFiles/unit_tests.dir/test_hedging_strategy.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/tests/test_hedging_strategy.cpp -o CMakeFiles/unit_tests.dir/test_hedging_strategy.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/test_market_maker.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/test_market_maker.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_market_maker.cpp
+tests/CMakeFiles/unit_tests.dir/test_market_maker.cpp.o: /Users/alex/Desktop/OMM/HedgeX/tests/test_market_maker.cpp
 tests/CMakeFiles/unit_tests.dir/test_market_maker.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object tests/CMakeFiles/unit_tests.dir/test_market_maker.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/test_market_maker.cpp.o -MF CMakeFiles/unit_tests.dir/test_market_maker.cpp.o.d -o CMakeFiles/unit_tests.dir/test_market_maker.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_market_maker.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object tests/CMakeFiles/unit_tests.dir/test_market_maker.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/test_market_maker.cpp.o -MF CMakeFiles/unit_tests.dir/test_market_maker.cpp.o.d -o CMakeFiles/unit_tests.dir/test_market_maker.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/tests/test_market_maker.cpp
 
 tests/CMakeFiles/unit_tests.dir/test_market_maker.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/test_market_maker.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_market_maker.cpp > CMakeFiles/unit_tests.dir/test_market_maker.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/tests/test_market_maker.cpp > CMakeFiles/unit_tests.dir/test_market_maker.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/test_market_maker.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/test_market_maker.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_market_maker.cpp -o CMakeFiles/unit_tests.dir/test_market_maker.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/tests/test_market_maker.cpp -o CMakeFiles/unit_tests.dir/test_market_maker.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/test_simulator.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/test_simulator.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_simulator.cpp
+tests/CMakeFiles/unit_tests.dir/test_simulator.cpp.o: /Users/alex/Desktop/OMM/HedgeX/tests/test_simulator.cpp
 tests/CMakeFiles/unit_tests.dir/test_simulator.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object tests/CMakeFiles/unit_tests.dir/test_simulator.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/test_simulator.cpp.o -MF CMakeFiles/unit_tests.dir/test_simulator.cpp.o.d -o CMakeFiles/unit_tests.dir/test_simulator.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_simulator.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object tests/CMakeFiles/unit_tests.dir/test_simulator.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/test_simulator.cpp.o -MF CMakeFiles/unit_tests.dir/test_simulator.cpp.o.d -o CMakeFiles/unit_tests.dir/test_simulator.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/tests/test_simulator.cpp
 
 tests/CMakeFiles/unit_tests.dir/test_simulator.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/test_simulator.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_simulator.cpp > CMakeFiles/unit_tests.dir/test_simulator.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/tests/test_simulator.cpp > CMakeFiles/unit_tests.dir/test_simulator.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/test_simulator.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/test_simulator.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_simulator.cpp -o CMakeFiles/unit_tests.dir/test_simulator.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/tests/test_simulator.cpp -o CMakeFiles/unit_tests.dir/test_simulator.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/test_stress_simulator.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/test_stress_simulator.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_stress_simulator.cpp
+tests/CMakeFiles/unit_tests.dir/test_stress_simulator.cpp.o: /Users/alex/Desktop/OMM/HedgeX/tests/test_stress_simulator.cpp
 tests/CMakeFiles/unit_tests.dir/test_stress_simulator.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object tests/CMakeFiles/unit_tests.dir/test_stress_simulator.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/test_stress_simulator.cpp.o -MF CMakeFiles/unit_tests.dir/test_stress_simulator.cpp.o.d -o CMakeFiles/unit_tests.dir/test_stress_simulator.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_stress_simulator.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object tests/CMakeFiles/unit_tests.dir/test_stress_simulator.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/test_stress_simulator.cpp.o -MF CMakeFiles/unit_tests.dir/test_stress_simulator.cpp.o.d -o CMakeFiles/unit_tests.dir/test_stress_simulator.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/tests/test_stress_simulator.cpp
 
 tests/CMakeFiles/unit_tests.dir/test_stress_simulator.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/test_stress_simulator.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_stress_simulator.cpp > CMakeFiles/unit_tests.dir/test_stress_simulator.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/tests/test_stress_simulator.cpp > CMakeFiles/unit_tests.dir/test_stress_simulator.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/test_stress_simulator.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/test_stress_simulator.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_stress_simulator.cpp -o CMakeFiles/unit_tests.dir/test_stress_simulator.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/tests/test_stress_simulator.cpp -o CMakeFiles/unit_tests.dir/test_stress_simulator.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/test_system_1hour.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/test_system_1hour.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_system_1hour.cpp
+tests/CMakeFiles/unit_tests.dir/test_system_1hour.cpp.o: /Users/alex/Desktop/OMM/HedgeX/tests/test_system_1hour.cpp
 tests/CMakeFiles/unit_tests.dir/test_system_1hour.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object tests/CMakeFiles/unit_tests.dir/test_system_1hour.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/test_system_1hour.cpp.o -MF CMakeFiles/unit_tests.dir/test_system_1hour.cpp.o.d -o CMakeFiles/unit_tests.dir/test_system_1hour.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_system_1hour.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object tests/CMakeFiles/unit_tests.dir/test_system_1hour.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/test_system_1hour.cpp.o -MF CMakeFiles/unit_tests.dir/test_system_1hour.cpp.o.d -o CMakeFiles/unit_tests.dir/test_system_1hour.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/tests/test_system_1hour.cpp
 
 tests/CMakeFiles/unit_tests.dir/test_system_1hour.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/test_system_1hour.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_system_1hour.cpp > CMakeFiles/unit_tests.dir/test_system_1hour.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/tests/test_system_1hour.cpp > CMakeFiles/unit_tests.dir/test_system_1hour.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/test_system_1hour.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/test_system_1hour.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_system_1hour.cpp -o CMakeFiles/unit_tests.dir/test_system_1hour.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/tests/test_system_1hour.cpp -o CMakeFiles/unit_tests.dir/test_system_1hour.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/test_system_1hour_csv.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/test_system_1hour_csv.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_system_1hour_csv.cpp
+tests/CMakeFiles/unit_tests.dir/test_system_1hour_csv.cpp.o: /Users/alex/Desktop/OMM/HedgeX/tests/test_system_1hour_csv.cpp
 tests/CMakeFiles/unit_tests.dir/test_system_1hour_csv.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object tests/CMakeFiles/unit_tests.dir/test_system_1hour_csv.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/test_system_1hour_csv.cpp.o -MF CMakeFiles/unit_tests.dir/test_system_1hour_csv.cpp.o.d -o CMakeFiles/unit_tests.dir/test_system_1hour_csv.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_system_1hour_csv.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object tests/CMakeFiles/unit_tests.dir/test_system_1hour_csv.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/test_system_1hour_csv.cpp.o -MF CMakeFiles/unit_tests.dir/test_system_1hour_csv.cpp.o.d -o CMakeFiles/unit_tests.dir/test_system_1hour_csv.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/tests/test_system_1hour_csv.cpp
 
 tests/CMakeFiles/unit_tests.dir/test_system_1hour_csv.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/test_system_1hour_csv.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_system_1hour_csv.cpp > CMakeFiles/unit_tests.dir/test_system_1hour_csv.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/tests/test_system_1hour_csv.cpp > CMakeFiles/unit_tests.dir/test_system_1hour_csv.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/test_system_1hour_csv.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/test_system_1hour_csv.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_system_1hour_csv.cpp -o CMakeFiles/unit_tests.dir/test_system_1hour_csv.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/tests/test_system_1hour_csv.cpp -o CMakeFiles/unit_tests.dir/test_system_1hour_csv.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/test_system_8hour_csv.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/test_system_8hour_csv.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_system_8hour_csv.cpp
+tests/CMakeFiles/unit_tests.dir/test_system_8hour_csv.cpp.o: /Users/alex/Desktop/OMM/HedgeX/tests/test_system_8hour_csv.cpp
 tests/CMakeFiles/unit_tests.dir/test_system_8hour_csv.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object tests/CMakeFiles/unit_tests.dir/test_system_8hour_csv.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/test_system_8hour_csv.cpp.o -MF CMakeFiles/unit_tests.dir/test_system_8hour_csv.cpp.o.d -o CMakeFiles/unit_tests.dir/test_system_8hour_csv.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_system_8hour_csv.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object tests/CMakeFiles/unit_tests.dir/test_system_8hour_csv.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/test_system_8hour_csv.cpp.o -MF CMakeFiles/unit_tests.dir/test_system_8hour_csv.cpp.o.d -o CMakeFiles/unit_tests.dir/test_system_8hour_csv.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/tests/test_system_8hour_csv.cpp
 
 tests/CMakeFiles/unit_tests.dir/test_system_8hour_csv.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/test_system_8hour_csv.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_system_8hour_csv.cpp > CMakeFiles/unit_tests.dir/test_system_8hour_csv.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/tests/test_system_8hour_csv.cpp > CMakeFiles/unit_tests.dir/test_system_8hour_csv.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/test_system_8hour_csv.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/test_system_8hour_csv.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_system_8hour_csv.cpp -o CMakeFiles/unit_tests.dir/test_system_8hour_csv.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/tests/test_system_8hour_csv.cpp -o CMakeFiles/unit_tests.dir/test_system_8hour_csv.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/test_tardis_api_usage.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/test_tardis_api_usage.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_tardis_api_usage.cpp
+tests/CMakeFiles/unit_tests.dir/test_tardis_api_usage.cpp.o: /Users/alex/Desktop/OMM/HedgeX/tests/test_tardis_api_usage.cpp
 tests/CMakeFiles/unit_tests.dir/test_tardis_api_usage.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object tests/CMakeFiles/unit_tests.dir/test_tardis_api_usage.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/test_tardis_api_usage.cpp.o -MF CMakeFiles/unit_tests.dir/test_tardis_api_usage.cpp.o.d -o CMakeFiles/unit_tests.dir/test_tardis_api_usage.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_tardis_api_usage.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object tests/CMakeFiles/unit_tests.dir/test_tardis_api_usage.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/test_tardis_api_usage.cpp.o -MF CMakeFiles/unit_tests.dir/test_tardis_api_usage.cpp.o.d -o CMakeFiles/unit_tests.dir/test_tardis_api_usage.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/tests/test_tardis_api_usage.cpp
 
 tests/CMakeFiles/unit_tests.dir/test_tardis_api_usage.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/test_tardis_api_usage.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_tardis_api_usage.cpp > CMakeFiles/unit_tests.dir/test_tardis_api_usage.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/tests/test_tardis_api_usage.cpp > CMakeFiles/unit_tests.dir/test_tardis_api_usage.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/test_tardis_api_usage.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/test_tardis_api_usage.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests/test_tardis_api_usage.cpp -o CMakeFiles/unit_tests.dir/test_tardis_api_usage.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/tests/test_tardis_api_usage.cpp -o CMakeFiles/unit_tests.dir/test_tardis_api_usage.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/__/src/core/MathUtils.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/__/src/core/MathUtils.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/MathUtils.cpp
+tests/CMakeFiles/unit_tests.dir/__/src/core/MathUtils.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/core/MathUtils.cpp
 tests/CMakeFiles/unit_tests.dir/__/src/core/MathUtils.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/core/MathUtils.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/core/MathUtils.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/core/MathUtils.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/core/MathUtils.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/MathUtils.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/core/MathUtils.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/core/MathUtils.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/core/MathUtils.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/core/MathUtils.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/core/MathUtils.cpp
 
 tests/CMakeFiles/unit_tests.dir/__/src/core/MathUtils.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/__/src/core/MathUtils.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/MathUtils.cpp > CMakeFiles/unit_tests.dir/__/src/core/MathUtils.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/core/MathUtils.cpp > CMakeFiles/unit_tests.dir/__/src/core/MathUtils.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/__/src/core/MathUtils.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/__/src/core/MathUtils.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/MathUtils.cpp -o CMakeFiles/unit_tests.dir/__/src/core/MathUtils.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/core/MathUtils.cpp -o CMakeFiles/unit_tests.dir/__/src/core/MathUtils.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/__/src/core/Time.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/__/src/core/Time.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/Time.cpp
+tests/CMakeFiles/unit_tests.dir/__/src/core/Time.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/core/Time.cpp
 tests/CMakeFiles/unit_tests.dir/__/src/core/Time.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/core/Time.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/core/Time.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/core/Time.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/core/Time.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/Time.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/core/Time.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/core/Time.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/core/Time.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/core/Time.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/core/Time.cpp
 
 tests/CMakeFiles/unit_tests.dir/__/src/core/Time.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/__/src/core/Time.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/Time.cpp > CMakeFiles/unit_tests.dir/__/src/core/Time.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/core/Time.cpp > CMakeFiles/unit_tests.dir/__/src/core/Time.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/__/src/core/Time.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/__/src/core/Time.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/Time.cpp -o CMakeFiles/unit_tests.dir/__/src/core/Time.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/core/Time.cpp -o CMakeFiles/unit_tests.dir/__/src/core/Time.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/__/src/core/Types.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/__/src/core/Types.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/Types.cpp
+tests/CMakeFiles/unit_tests.dir/__/src/core/Types.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/core/Types.cpp
 tests/CMakeFiles/unit_tests.dir/__/src/core/Types.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/core/Types.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/core/Types.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/core/Types.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/core/Types.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/Types.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/core/Types.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/core/Types.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/core/Types.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/core/Types.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/core/Types.cpp
 
 tests/CMakeFiles/unit_tests.dir/__/src/core/Types.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/__/src/core/Types.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/Types.cpp > CMakeFiles/unit_tests.dir/__/src/core/Types.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/core/Types.cpp > CMakeFiles/unit_tests.dir/__/src/core/Types.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/__/src/core/Types.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/__/src/core/Types.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/Types.cpp -o CMakeFiles/unit_tests.dir/__/src/core/Types.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/core/Types.cpp -o CMakeFiles/unit_tests.dir/__/src/core/Types.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/__/src/events/EventDispatcher.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/__/src/events/EventDispatcher.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/EventDispatcher.cpp
+tests/CMakeFiles/unit_tests.dir/__/src/events/EventDispatcher.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/events/EventDispatcher.cpp
 tests/CMakeFiles/unit_tests.dir/__/src/events/EventDispatcher.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/events/EventDispatcher.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/events/EventDispatcher.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/events/EventDispatcher.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/events/EventDispatcher.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/EventDispatcher.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/events/EventDispatcher.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/events/EventDispatcher.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/events/EventDispatcher.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/events/EventDispatcher.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/events/EventDispatcher.cpp
 
 tests/CMakeFiles/unit_tests.dir/__/src/events/EventDispatcher.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/__/src/events/EventDispatcher.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/EventDispatcher.cpp > CMakeFiles/unit_tests.dir/__/src/events/EventDispatcher.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/events/EventDispatcher.cpp > CMakeFiles/unit_tests.dir/__/src/events/EventDispatcher.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/__/src/events/EventDispatcher.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/__/src/events/EventDispatcher.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/EventDispatcher.cpp -o CMakeFiles/unit_tests.dir/__/src/events/EventDispatcher.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/events/EventDispatcher.cpp -o CMakeFiles/unit_tests.dir/__/src/events/EventDispatcher.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/FeedAdapter.cpp
+tests/CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/events/FeedAdapter.cpp
 tests/CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/FeedAdapter.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/events/FeedAdapter.cpp
 
 tests/CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/FeedAdapter.cpp > CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/events/FeedAdapter.cpp > CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/FeedAdapter.cpp -o CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/events/FeedAdapter.cpp -o CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter_csv.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter_csv.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/FeedAdapter_csv.cpp
+tests/CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter_csv.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/events/FeedAdapter_csv.cpp
 tests/CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter_csv.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter_csv.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter_csv.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter_csv.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter_csv.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/FeedAdapter_csv.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter_csv.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter_csv.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter_csv.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter_csv.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/events/FeedAdapter_csv.cpp
 
 tests/CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter_csv.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter_csv.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/FeedAdapter_csv.cpp > CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter_csv.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/events/FeedAdapter_csv.cpp > CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter_csv.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter_csv.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter_csv.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/FeedAdapter_csv.cpp -o CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter_csv.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/events/FeedAdapter_csv.cpp -o CMakeFiles/unit_tests.dir/__/src/events/FeedAdapter_csv.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/__/src/execution/ExecutionEngine.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/__/src/execution/ExecutionEngine.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/ExecutionEngine.cpp
+tests/CMakeFiles/unit_tests.dir/__/src/execution/ExecutionEngine.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/execution/ExecutionEngine.cpp
 tests/CMakeFiles/unit_tests.dir/__/src/execution/ExecutionEngine.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/execution/ExecutionEngine.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/execution/ExecutionEngine.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/execution/ExecutionEngine.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/execution/ExecutionEngine.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/ExecutionEngine.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/execution/ExecutionEngine.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/execution/ExecutionEngine.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/execution/ExecutionEngine.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/execution/ExecutionEngine.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/execution/ExecutionEngine.cpp
 
 tests/CMakeFiles/unit_tests.dir/__/src/execution/ExecutionEngine.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/__/src/execution/ExecutionEngine.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/ExecutionEngine.cpp > CMakeFiles/unit_tests.dir/__/src/execution/ExecutionEngine.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/execution/ExecutionEngine.cpp > CMakeFiles/unit_tests.dir/__/src/execution/ExecutionEngine.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/__/src/execution/ExecutionEngine.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/__/src/execution/ExecutionEngine.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/ExecutionEngine.cpp -o CMakeFiles/unit_tests.dir/__/src/execution/ExecutionEngine.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/execution/ExecutionEngine.cpp -o CMakeFiles/unit_tests.dir/__/src/execution/ExecutionEngine.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/__/src/execution/MatchingEngine.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/__/src/execution/MatchingEngine.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/MatchingEngine.cpp
+tests/CMakeFiles/unit_tests.dir/__/src/execution/MatchingEngine.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/execution/MatchingEngine.cpp
 tests/CMakeFiles/unit_tests.dir/__/src/execution/MatchingEngine.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/execution/MatchingEngine.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/execution/MatchingEngine.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/execution/MatchingEngine.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/execution/MatchingEngine.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/MatchingEngine.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/execution/MatchingEngine.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/execution/MatchingEngine.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/execution/MatchingEngine.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/execution/MatchingEngine.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/execution/MatchingEngine.cpp
 
 tests/CMakeFiles/unit_tests.dir/__/src/execution/MatchingEngine.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/__/src/execution/MatchingEngine.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/MatchingEngine.cpp > CMakeFiles/unit_tests.dir/__/src/execution/MatchingEngine.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/execution/MatchingEngine.cpp > CMakeFiles/unit_tests.dir/__/src/execution/MatchingEngine.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/__/src/execution/MatchingEngine.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/__/src/execution/MatchingEngine.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/MatchingEngine.cpp -o CMakeFiles/unit_tests.dir/__/src/execution/MatchingEngine.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/execution/MatchingEngine.cpp -o CMakeFiles/unit_tests.dir/__/src/execution/MatchingEngine.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/__/src/execution/Order.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/__/src/execution/Order.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/Order.cpp
+tests/CMakeFiles/unit_tests.dir/__/src/execution/Order.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/execution/Order.cpp
 tests/CMakeFiles/unit_tests.dir/__/src/execution/Order.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/execution/Order.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/execution/Order.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/execution/Order.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/execution/Order.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/Order.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/execution/Order.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/execution/Order.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/execution/Order.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/execution/Order.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/execution/Order.cpp
 
 tests/CMakeFiles/unit_tests.dir/__/src/execution/Order.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/__/src/execution/Order.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/Order.cpp > CMakeFiles/unit_tests.dir/__/src/execution/Order.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/execution/Order.cpp > CMakeFiles/unit_tests.dir/__/src/execution/Order.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/__/src/execution/Order.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/__/src/execution/Order.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/Order.cpp -o CMakeFiles/unit_tests.dir/__/src/execution/Order.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/execution/Order.cpp -o CMakeFiles/unit_tests.dir/__/src/execution/Order.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/__/src/execution/TransactionCostModel.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/__/src/execution/TransactionCostModel.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/TransactionCostModel.cpp
+tests/CMakeFiles/unit_tests.dir/__/src/execution/TransactionCostModel.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/execution/TransactionCostModel.cpp
 tests/CMakeFiles/unit_tests.dir/__/src/execution/TransactionCostModel.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/execution/TransactionCostModel.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/execution/TransactionCostModel.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/execution/TransactionCostModel.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/execution/TransactionCostModel.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/TransactionCostModel.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/execution/TransactionCostModel.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/execution/TransactionCostModel.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/execution/TransactionCostModel.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/execution/TransactionCostModel.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/execution/TransactionCostModel.cpp
 
 tests/CMakeFiles/unit_tests.dir/__/src/execution/TransactionCostModel.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/__/src/execution/TransactionCostModel.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/TransactionCostModel.cpp > CMakeFiles/unit_tests.dir/__/src/execution/TransactionCostModel.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/execution/TransactionCostModel.cpp > CMakeFiles/unit_tests.dir/__/src/execution/TransactionCostModel.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/__/src/execution/TransactionCostModel.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/__/src/execution/TransactionCostModel.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/TransactionCostModel.cpp -o CMakeFiles/unit_tests.dir/__/src/execution/TransactionCostModel.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/execution/TransactionCostModel.cpp -o CMakeFiles/unit_tests.dir/__/src/execution/TransactionCostModel.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/__/src/greeks/GreeksCalculator.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/__/src/greeks/GreeksCalculator.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/greeks/GreeksCalculator.cpp
+tests/CMakeFiles/unit_tests.dir/__/src/greeks/GreeksCalculator.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/greeks/GreeksCalculator.cpp
 tests/CMakeFiles/unit_tests.dir/__/src/greeks/GreeksCalculator.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/greeks/GreeksCalculator.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/greeks/GreeksCalculator.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/greeks/GreeksCalculator.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/greeks/GreeksCalculator.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/greeks/GreeksCalculator.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/greeks/GreeksCalculator.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/greeks/GreeksCalculator.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/greeks/GreeksCalculator.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/greeks/GreeksCalculator.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/greeks/GreeksCalculator.cpp
 
 tests/CMakeFiles/unit_tests.dir/__/src/greeks/GreeksCalculator.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/__/src/greeks/GreeksCalculator.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/greeks/GreeksCalculator.cpp > CMakeFiles/unit_tests.dir/__/src/greeks/GreeksCalculator.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/greeks/GreeksCalculator.cpp > CMakeFiles/unit_tests.dir/__/src/greeks/GreeksCalculator.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/__/src/greeks/GreeksCalculator.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/__/src/greeks/GreeksCalculator.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/greeks/GreeksCalculator.cpp -o CMakeFiles/unit_tests.dir/__/src/greeks/GreeksCalculator.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/greeks/GreeksCalculator.cpp -o CMakeFiles/unit_tests.dir/__/src/greeks/GreeksCalculator.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/__/src/hedging/DeltaHedger.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/__/src/hedging/DeltaHedger.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/DeltaHedger.cpp
+tests/CMakeFiles/unit_tests.dir/__/src/hedging/DeltaHedger.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/hedging/DeltaHedger.cpp
 tests/CMakeFiles/unit_tests.dir/__/src/hedging/DeltaHedger.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/hedging/DeltaHedger.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/hedging/DeltaHedger.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/hedging/DeltaHedger.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/hedging/DeltaHedger.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/DeltaHedger.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/hedging/DeltaHedger.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/hedging/DeltaHedger.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/hedging/DeltaHedger.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/hedging/DeltaHedger.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/hedging/DeltaHedger.cpp
 
 tests/CMakeFiles/unit_tests.dir/__/src/hedging/DeltaHedger.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/__/src/hedging/DeltaHedger.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/DeltaHedger.cpp > CMakeFiles/unit_tests.dir/__/src/hedging/DeltaHedger.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/hedging/DeltaHedger.cpp > CMakeFiles/unit_tests.dir/__/src/hedging/DeltaHedger.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/__/src/hedging/DeltaHedger.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/__/src/hedging/DeltaHedger.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/DeltaHedger.cpp -o CMakeFiles/unit_tests.dir/__/src/hedging/DeltaHedger.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/hedging/DeltaHedger.cpp -o CMakeFiles/unit_tests.dir/__/src/hedging/DeltaHedger.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/__/src/hedging/HedgingStrategy.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/__/src/hedging/HedgingStrategy.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/HedgingStrategy.cpp
+tests/CMakeFiles/unit_tests.dir/__/src/hedging/HedgingStrategy.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/hedging/HedgingStrategy.cpp
 tests/CMakeFiles/unit_tests.dir/__/src/hedging/HedgingStrategy.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/hedging/HedgingStrategy.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/hedging/HedgingStrategy.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/hedging/HedgingStrategy.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/hedging/HedgingStrategy.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/HedgingStrategy.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/hedging/HedgingStrategy.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/hedging/HedgingStrategy.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/hedging/HedgingStrategy.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/hedging/HedgingStrategy.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/hedging/HedgingStrategy.cpp
 
 tests/CMakeFiles/unit_tests.dir/__/src/hedging/HedgingStrategy.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/__/src/hedging/HedgingStrategy.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/HedgingStrategy.cpp > CMakeFiles/unit_tests.dir/__/src/hedging/HedgingStrategy.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/hedging/HedgingStrategy.cpp > CMakeFiles/unit_tests.dir/__/src/hedging/HedgingStrategy.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/__/src/hedging/HedgingStrategy.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/__/src/hedging/HedgingStrategy.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/HedgingStrategy.cpp -o CMakeFiles/unit_tests.dir/__/src/hedging/HedgingStrategy.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/hedging/HedgingStrategy.cpp -o CMakeFiles/unit_tests.dir/__/src/hedging/HedgingStrategy.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/__/src/hedging/ThresholdHedging.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/__/src/hedging/ThresholdHedging.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/ThresholdHedging.cpp
+tests/CMakeFiles/unit_tests.dir/__/src/hedging/ThresholdHedging.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/hedging/ThresholdHedging.cpp
 tests/CMakeFiles/unit_tests.dir/__/src/hedging/ThresholdHedging.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/hedging/ThresholdHedging.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/hedging/ThresholdHedging.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/hedging/ThresholdHedging.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/hedging/ThresholdHedging.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/ThresholdHedging.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/hedging/ThresholdHedging.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/hedging/ThresholdHedging.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/hedging/ThresholdHedging.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/hedging/ThresholdHedging.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/hedging/ThresholdHedging.cpp
 
 tests/CMakeFiles/unit_tests.dir/__/src/hedging/ThresholdHedging.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/__/src/hedging/ThresholdHedging.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/ThresholdHedging.cpp > CMakeFiles/unit_tests.dir/__/src/hedging/ThresholdHedging.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/hedging/ThresholdHedging.cpp > CMakeFiles/unit_tests.dir/__/src/hedging/ThresholdHedging.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/__/src/hedging/ThresholdHedging.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/__/src/hedging/ThresholdHedging.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/ThresholdHedging.cpp -o CMakeFiles/unit_tests.dir/__/src/hedging/ThresholdHedging.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/hedging/ThresholdHedging.cpp -o CMakeFiles/unit_tests.dir/__/src/hedging/ThresholdHedging.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/__/src/market/BookBuilder.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/__/src/market/BookBuilder.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/BookBuilder.cpp
+tests/CMakeFiles/unit_tests.dir/__/src/market/BookBuilder.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/market/BookBuilder.cpp
 tests/CMakeFiles/unit_tests.dir/__/src/market/BookBuilder.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/market/BookBuilder.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/market/BookBuilder.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/market/BookBuilder.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/market/BookBuilder.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/BookBuilder.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/market/BookBuilder.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/market/BookBuilder.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/market/BookBuilder.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/market/BookBuilder.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/market/BookBuilder.cpp
 
 tests/CMakeFiles/unit_tests.dir/__/src/market/BookBuilder.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/__/src/market/BookBuilder.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/BookBuilder.cpp > CMakeFiles/unit_tests.dir/__/src/market/BookBuilder.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/market/BookBuilder.cpp > CMakeFiles/unit_tests.dir/__/src/market/BookBuilder.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/__/src/market/BookBuilder.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/__/src/market/BookBuilder.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/BookBuilder.cpp -o CMakeFiles/unit_tests.dir/__/src/market/BookBuilder.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/market/BookBuilder.cpp -o CMakeFiles/unit_tests.dir/__/src/market/BookBuilder.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/__/src/market/MarketDataFeed.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/__/src/market/MarketDataFeed.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/MarketDataFeed.cpp
+tests/CMakeFiles/unit_tests.dir/__/src/market/MarketDataFeed.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/market/MarketDataFeed.cpp
 tests/CMakeFiles/unit_tests.dir/__/src/market/MarketDataFeed.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/market/MarketDataFeed.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/market/MarketDataFeed.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/market/MarketDataFeed.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/market/MarketDataFeed.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/MarketDataFeed.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/market/MarketDataFeed.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/market/MarketDataFeed.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/market/MarketDataFeed.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/market/MarketDataFeed.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/market/MarketDataFeed.cpp
 
 tests/CMakeFiles/unit_tests.dir/__/src/market/MarketDataFeed.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/__/src/market/MarketDataFeed.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/MarketDataFeed.cpp > CMakeFiles/unit_tests.dir/__/src/market/MarketDataFeed.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/market/MarketDataFeed.cpp > CMakeFiles/unit_tests.dir/__/src/market/MarketDataFeed.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/__/src/market/MarketDataFeed.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/__/src/market/MarketDataFeed.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/MarketDataFeed.cpp -o CMakeFiles/unit_tests.dir/__/src/market/MarketDataFeed.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/market/MarketDataFeed.cpp -o CMakeFiles/unit_tests.dir/__/src/market/MarketDataFeed.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/__/src/market/PricePath.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/__/src/market/PricePath.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/PricePath.cpp
+tests/CMakeFiles/unit_tests.dir/__/src/market/PricePath.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/market/PricePath.cpp
 tests/CMakeFiles/unit_tests.dir/__/src/market/PricePath.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/market/PricePath.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/market/PricePath.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/market/PricePath.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/market/PricePath.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/PricePath.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/market/PricePath.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/market/PricePath.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/market/PricePath.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/market/PricePath.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/market/PricePath.cpp
 
 tests/CMakeFiles/unit_tests.dir/__/src/market/PricePath.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/__/src/market/PricePath.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/PricePath.cpp > CMakeFiles/unit_tests.dir/__/src/market/PricePath.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/market/PricePath.cpp > CMakeFiles/unit_tests.dir/__/src/market/PricePath.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/__/src/market/PricePath.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/__/src/market/PricePath.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/PricePath.cpp -o CMakeFiles/unit_tests.dir/__/src/market/PricePath.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/market/PricePath.cpp -o CMakeFiles/unit_tests.dir/__/src/market/PricePath.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/__/src/market/UnderlyingSimulator.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/__/src/market/UnderlyingSimulator.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/UnderlyingSimulator.cpp
+tests/CMakeFiles/unit_tests.dir/__/src/market/UnderlyingSimulator.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/market/UnderlyingSimulator.cpp
 tests/CMakeFiles/unit_tests.dir/__/src/market/UnderlyingSimulator.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/market/UnderlyingSimulator.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/market/UnderlyingSimulator.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/market/UnderlyingSimulator.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/market/UnderlyingSimulator.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/UnderlyingSimulator.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/market/UnderlyingSimulator.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/market/UnderlyingSimulator.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/market/UnderlyingSimulator.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/market/UnderlyingSimulator.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/market/UnderlyingSimulator.cpp
 
 tests/CMakeFiles/unit_tests.dir/__/src/market/UnderlyingSimulator.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/__/src/market/UnderlyingSimulator.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/UnderlyingSimulator.cpp > CMakeFiles/unit_tests.dir/__/src/market/UnderlyingSimulator.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/market/UnderlyingSimulator.cpp > CMakeFiles/unit_tests.dir/__/src/market/UnderlyingSimulator.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/__/src/market/UnderlyingSimulator.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/__/src/market/UnderlyingSimulator.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/UnderlyingSimulator.cpp -o CMakeFiles/unit_tests.dir/__/src/market/UnderlyingSimulator.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/market/UnderlyingSimulator.cpp -o CMakeFiles/unit_tests.dir/__/src/market/UnderlyingSimulator.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/__/src/mm/InventoryManager.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/__/src/mm/InventoryManager.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/InventoryManager.cpp
+tests/CMakeFiles/unit_tests.dir/__/src/mm/InventoryManager.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/mm/InventoryManager.cpp
 tests/CMakeFiles/unit_tests.dir/__/src/mm/InventoryManager.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/mm/InventoryManager.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/mm/InventoryManager.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/mm/InventoryManager.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/mm/InventoryManager.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/InventoryManager.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/mm/InventoryManager.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/mm/InventoryManager.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/mm/InventoryManager.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/mm/InventoryManager.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/mm/InventoryManager.cpp
 
 tests/CMakeFiles/unit_tests.dir/__/src/mm/InventoryManager.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/__/src/mm/InventoryManager.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/InventoryManager.cpp > CMakeFiles/unit_tests.dir/__/src/mm/InventoryManager.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/mm/InventoryManager.cpp > CMakeFiles/unit_tests.dir/__/src/mm/InventoryManager.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/__/src/mm/InventoryManager.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/__/src/mm/InventoryManager.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/InventoryManager.cpp -o CMakeFiles/unit_tests.dir/__/src/mm/InventoryManager.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/mm/InventoryManager.cpp -o CMakeFiles/unit_tests.dir/__/src/mm/InventoryManager.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/__/src/mm/MarketMaker.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/__/src/mm/MarketMaker.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/MarketMaker.cpp
+tests/CMakeFiles/unit_tests.dir/__/src/mm/MarketMaker.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/mm/MarketMaker.cpp
 tests/CMakeFiles/unit_tests.dir/__/src/mm/MarketMaker.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/mm/MarketMaker.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/mm/MarketMaker.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/mm/MarketMaker.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/mm/MarketMaker.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/MarketMaker.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/mm/MarketMaker.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/mm/MarketMaker.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/mm/MarketMaker.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/mm/MarketMaker.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/mm/MarketMaker.cpp
 
 tests/CMakeFiles/unit_tests.dir/__/src/mm/MarketMaker.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/__/src/mm/MarketMaker.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/MarketMaker.cpp > CMakeFiles/unit_tests.dir/__/src/mm/MarketMaker.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/mm/MarketMaker.cpp > CMakeFiles/unit_tests.dir/__/src/mm/MarketMaker.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/__/src/mm/MarketMaker.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/__/src/mm/MarketMaker.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/MarketMaker.cpp -o CMakeFiles/unit_tests.dir/__/src/mm/MarketMaker.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/mm/MarketMaker.cpp -o CMakeFiles/unit_tests.dir/__/src/mm/MarketMaker.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/__/src/mm/QuoteGenerator.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/__/src/mm/QuoteGenerator.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/QuoteGenerator.cpp
+tests/CMakeFiles/unit_tests.dir/__/src/mm/QuoteGenerator.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/mm/QuoteGenerator.cpp
 tests/CMakeFiles/unit_tests.dir/__/src/mm/QuoteGenerator.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_34) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/mm/QuoteGenerator.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/mm/QuoteGenerator.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/mm/QuoteGenerator.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/mm/QuoteGenerator.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/QuoteGenerator.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_34) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/mm/QuoteGenerator.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/mm/QuoteGenerator.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/mm/QuoteGenerator.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/mm/QuoteGenerator.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/mm/QuoteGenerator.cpp
 
 tests/CMakeFiles/unit_tests.dir/__/src/mm/QuoteGenerator.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/__/src/mm/QuoteGenerator.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/QuoteGenerator.cpp > CMakeFiles/unit_tests.dir/__/src/mm/QuoteGenerator.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/mm/QuoteGenerator.cpp > CMakeFiles/unit_tests.dir/__/src/mm/QuoteGenerator.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/__/src/mm/QuoteGenerator.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/__/src/mm/QuoteGenerator.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/QuoteGenerator.cpp -o CMakeFiles/unit_tests.dir/__/src/mm/QuoteGenerator.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/mm/QuoteGenerator.cpp -o CMakeFiles/unit_tests.dir/__/src/mm/QuoteGenerator.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/__/src/portfolio/Portfolio.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/__/src/portfolio/Portfolio.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/portfolio/Portfolio.cpp
+tests/CMakeFiles/unit_tests.dir/__/src/portfolio/Portfolio.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/portfolio/Portfolio.cpp
 tests/CMakeFiles/unit_tests.dir/__/src/portfolio/Portfolio.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_35) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/portfolio/Portfolio.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/portfolio/Portfolio.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/portfolio/Portfolio.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/portfolio/Portfolio.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/portfolio/Portfolio.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_35) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/portfolio/Portfolio.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/portfolio/Portfolio.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/portfolio/Portfolio.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/portfolio/Portfolio.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/portfolio/Portfolio.cpp
 
 tests/CMakeFiles/unit_tests.dir/__/src/portfolio/Portfolio.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/__/src/portfolio/Portfolio.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/portfolio/Portfolio.cpp > CMakeFiles/unit_tests.dir/__/src/portfolio/Portfolio.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/portfolio/Portfolio.cpp > CMakeFiles/unit_tests.dir/__/src/portfolio/Portfolio.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/__/src/portfolio/Portfolio.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/__/src/portfolio/Portfolio.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/portfolio/Portfolio.cpp -o CMakeFiles/unit_tests.dir/__/src/portfolio/Portfolio.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/portfolio/Portfolio.cpp -o CMakeFiles/unit_tests.dir/__/src/portfolio/Portfolio.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/__/src/pricing/BinomialTree.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/__/src/pricing/BinomialTree.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/BinomialTree.cpp
+tests/CMakeFiles/unit_tests.dir/__/src/pricing/BinomialTree.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/pricing/BinomialTree.cpp
 tests/CMakeFiles/unit_tests.dir/__/src/pricing/BinomialTree.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_36) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/pricing/BinomialTree.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/pricing/BinomialTree.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/pricing/BinomialTree.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/pricing/BinomialTree.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/BinomialTree.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_36) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/pricing/BinomialTree.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/pricing/BinomialTree.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/pricing/BinomialTree.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/pricing/BinomialTree.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/pricing/BinomialTree.cpp
 
 tests/CMakeFiles/unit_tests.dir/__/src/pricing/BinomialTree.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/__/src/pricing/BinomialTree.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/BinomialTree.cpp > CMakeFiles/unit_tests.dir/__/src/pricing/BinomialTree.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/pricing/BinomialTree.cpp > CMakeFiles/unit_tests.dir/__/src/pricing/BinomialTree.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/__/src/pricing/BinomialTree.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/__/src/pricing/BinomialTree.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/BinomialTree.cpp -o CMakeFiles/unit_tests.dir/__/src/pricing/BinomialTree.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/pricing/BinomialTree.cpp -o CMakeFiles/unit_tests.dir/__/src/pricing/BinomialTree.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/__/src/pricing/BlackScholes.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/__/src/pricing/BlackScholes.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/BlackScholes.cpp
+tests/CMakeFiles/unit_tests.dir/__/src/pricing/BlackScholes.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/pricing/BlackScholes.cpp
 tests/CMakeFiles/unit_tests.dir/__/src/pricing/BlackScholes.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_37) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/pricing/BlackScholes.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/pricing/BlackScholes.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/pricing/BlackScholes.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/pricing/BlackScholes.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/BlackScholes.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_37) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/pricing/BlackScholes.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/pricing/BlackScholes.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/pricing/BlackScholes.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/pricing/BlackScholes.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/pricing/BlackScholes.cpp
 
 tests/CMakeFiles/unit_tests.dir/__/src/pricing/BlackScholes.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/__/src/pricing/BlackScholes.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/BlackScholes.cpp > CMakeFiles/unit_tests.dir/__/src/pricing/BlackScholes.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/pricing/BlackScholes.cpp > CMakeFiles/unit_tests.dir/__/src/pricing/BlackScholes.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/__/src/pricing/BlackScholes.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/__/src/pricing/BlackScholes.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/BlackScholes.cpp -o CMakeFiles/unit_tests.dir/__/src/pricing/BlackScholes.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/pricing/BlackScholes.cpp -o CMakeFiles/unit_tests.dir/__/src/pricing/BlackScholes.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/__/src/pricing/OptionSpecification.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/__/src/pricing/OptionSpecification.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/OptionSpecification.cpp
+tests/CMakeFiles/unit_tests.dir/__/src/pricing/OptionSpecification.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/pricing/OptionSpecification.cpp
 tests/CMakeFiles/unit_tests.dir/__/src/pricing/OptionSpecification.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_38) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/pricing/OptionSpecification.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/pricing/OptionSpecification.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/pricing/OptionSpecification.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/pricing/OptionSpecification.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/OptionSpecification.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_38) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/pricing/OptionSpecification.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/pricing/OptionSpecification.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/pricing/OptionSpecification.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/pricing/OptionSpecification.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/pricing/OptionSpecification.cpp
 
 tests/CMakeFiles/unit_tests.dir/__/src/pricing/OptionSpecification.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/__/src/pricing/OptionSpecification.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/OptionSpecification.cpp > CMakeFiles/unit_tests.dir/__/src/pricing/OptionSpecification.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/pricing/OptionSpecification.cpp > CMakeFiles/unit_tests.dir/__/src/pricing/OptionSpecification.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/__/src/pricing/OptionSpecification.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/__/src/pricing/OptionSpecification.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/OptionSpecification.cpp -o CMakeFiles/unit_tests.dir/__/src/pricing/OptionSpecification.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/pricing/OptionSpecification.cpp -o CMakeFiles/unit_tests.dir/__/src/pricing/OptionSpecification.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/__/src/sim/SimulationConfig.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/__/src/sim/SimulationConfig.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/sim/SimulationConfig.cpp
+tests/CMakeFiles/unit_tests.dir/__/src/sim/SimulationConfig.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/sim/SimulationConfig.cpp
 tests/CMakeFiles/unit_tests.dir/__/src/sim/SimulationConfig.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_39) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/sim/SimulationConfig.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/sim/SimulationConfig.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/sim/SimulationConfig.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/sim/SimulationConfig.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/sim/SimulationConfig.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_39) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/sim/SimulationConfig.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/sim/SimulationConfig.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/sim/SimulationConfig.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/sim/SimulationConfig.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/sim/SimulationConfig.cpp
 
 tests/CMakeFiles/unit_tests.dir/__/src/sim/SimulationConfig.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/__/src/sim/SimulationConfig.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/sim/SimulationConfig.cpp > CMakeFiles/unit_tests.dir/__/src/sim/SimulationConfig.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/sim/SimulationConfig.cpp > CMakeFiles/unit_tests.dir/__/src/sim/SimulationConfig.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/__/src/sim/SimulationConfig.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/__/src/sim/SimulationConfig.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/sim/SimulationConfig.cpp -o CMakeFiles/unit_tests.dir/__/src/sim/SimulationConfig.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/sim/SimulationConfig.cpp -o CMakeFiles/unit_tests.dir/__/src/sim/SimulationConfig.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/__/src/sim/Simulator.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/__/src/sim/Simulator.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/sim/Simulator.cpp
+tests/CMakeFiles/unit_tests.dir/__/src/sim/Simulator.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/sim/Simulator.cpp
 tests/CMakeFiles/unit_tests.dir/__/src/sim/Simulator.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_40) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/sim/Simulator.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/sim/Simulator.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/sim/Simulator.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/sim/Simulator.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/sim/Simulator.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_40) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/sim/Simulator.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/sim/Simulator.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/sim/Simulator.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/sim/Simulator.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/sim/Simulator.cpp
 
 tests/CMakeFiles/unit_tests.dir/__/src/sim/Simulator.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/__/src/sim/Simulator.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/sim/Simulator.cpp > CMakeFiles/unit_tests.dir/__/src/sim/Simulator.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/sim/Simulator.cpp > CMakeFiles/unit_tests.dir/__/src/sim/Simulator.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/__/src/sim/Simulator.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/__/src/sim/Simulator.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/sim/Simulator.cpp -o CMakeFiles/unit_tests.dir/__/src/sim/Simulator.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/sim/Simulator.cpp -o CMakeFiles/unit_tests.dir/__/src/sim/Simulator.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/__/src/util/CSVWriter.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/__/src/util/CSVWriter.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/CSVWriter.cpp
+tests/CMakeFiles/unit_tests.dir/__/src/util/CSVWriter.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/util/CSVWriter.cpp
 tests/CMakeFiles/unit_tests.dir/__/src/util/CSVWriter.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_41) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/util/CSVWriter.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/util/CSVWriter.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/util/CSVWriter.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/util/CSVWriter.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/CSVWriter.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_41) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/util/CSVWriter.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/util/CSVWriter.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/util/CSVWriter.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/util/CSVWriter.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/util/CSVWriter.cpp
 
 tests/CMakeFiles/unit_tests.dir/__/src/util/CSVWriter.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/__/src/util/CSVWriter.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/CSVWriter.cpp > CMakeFiles/unit_tests.dir/__/src/util/CSVWriter.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/util/CSVWriter.cpp > CMakeFiles/unit_tests.dir/__/src/util/CSVWriter.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/__/src/util/CSVWriter.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/__/src/util/CSVWriter.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/CSVWriter.cpp -o CMakeFiles/unit_tests.dir/__/src/util/CSVWriter.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/util/CSVWriter.cpp -o CMakeFiles/unit_tests.dir/__/src/util/CSVWriter.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/__/src/util/Logger.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/__/src/util/Logger.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/Logger.cpp
+tests/CMakeFiles/unit_tests.dir/__/src/util/Logger.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/util/Logger.cpp
 tests/CMakeFiles/unit_tests.dir/__/src/util/Logger.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_42) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/util/Logger.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/util/Logger.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/util/Logger.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/util/Logger.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/Logger.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_42) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/util/Logger.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/util/Logger.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/util/Logger.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/util/Logger.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/util/Logger.cpp
 
 tests/CMakeFiles/unit_tests.dir/__/src/util/Logger.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/__/src/util/Logger.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/Logger.cpp > CMakeFiles/unit_tests.dir/__/src/util/Logger.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/util/Logger.cpp > CMakeFiles/unit_tests.dir/__/src/util/Logger.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/__/src/util/Logger.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/__/src/util/Logger.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/Logger.cpp -o CMakeFiles/unit_tests.dir/__/src/util/Logger.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/util/Logger.cpp -o CMakeFiles/unit_tests.dir/__/src/util/Logger.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/__/src/util/Random.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/__/src/util/Random.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/Random.cpp
+tests/CMakeFiles/unit_tests.dir/__/src/util/Random.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/util/Random.cpp
 tests/CMakeFiles/unit_tests.dir/__/src/util/Random.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_43) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/util/Random.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/util/Random.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/util/Random.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/util/Random.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/Random.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_43) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/util/Random.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/util/Random.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/util/Random.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/util/Random.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/util/Random.cpp
 
 tests/CMakeFiles/unit_tests.dir/__/src/util/Random.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/__/src/util/Random.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/Random.cpp > CMakeFiles/unit_tests.dir/__/src/util/Random.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/util/Random.cpp > CMakeFiles/unit_tests.dir/__/src/util/Random.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/__/src/util/Random.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/__/src/util/Random.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/Random.cpp -o CMakeFiles/unit_tests.dir/__/src/util/Random.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/util/Random.cpp -o CMakeFiles/unit_tests.dir/__/src/util/Random.cpp.s
 
 tests/CMakeFiles/unit_tests.dir/__/src/util/SystemLogger.cpp.o: tests/CMakeFiles/unit_tests.dir/flags.make
-tests/CMakeFiles/unit_tests.dir/__/src/util/SystemLogger.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/SystemLogger.cpp
+tests/CMakeFiles/unit_tests.dir/__/src/util/SystemLogger.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/util/SystemLogger.cpp
 tests/CMakeFiles/unit_tests.dir/__/src/util/SystemLogger.cpp.o: tests/CMakeFiles/unit_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_44) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/util/SystemLogger.cpp.o"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/util/SystemLogger.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/util/SystemLogger.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/util/SystemLogger.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/SystemLogger.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_44) "Building CXX object tests/CMakeFiles/unit_tests.dir/__/src/util/SystemLogger.cpp.o"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT tests/CMakeFiles/unit_tests.dir/__/src/util/SystemLogger.cpp.o -MF CMakeFiles/unit_tests.dir/__/src/util/SystemLogger.cpp.o.d -o CMakeFiles/unit_tests.dir/__/src/util/SystemLogger.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/util/SystemLogger.cpp
 
 tests/CMakeFiles/unit_tests.dir/__/src/util/SystemLogger.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/unit_tests.dir/__/src/util/SystemLogger.cpp.i"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/SystemLogger.cpp > CMakeFiles/unit_tests.dir/__/src/util/SystemLogger.cpp.i
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/util/SystemLogger.cpp > CMakeFiles/unit_tests.dir/__/src/util/SystemLogger.cpp.i
 
 tests/CMakeFiles/unit_tests.dir/__/src/util/SystemLogger.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/unit_tests.dir/__/src/util/SystemLogger.cpp.s"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/SystemLogger.cpp -o CMakeFiles/unit_tests.dir/__/src/util/SystemLogger.cpp.s
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && /Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/util/SystemLogger.cpp -o CMakeFiles/unit_tests.dir/__/src/util/SystemLogger.cpp.s
 
 # Object files for target unit_tests
 unit_tests_OBJECTS = \
@@ -783,18 +783,18 @@ tests/unit_tests: tests/CMakeFiles/unit_tests.dir/build.make
 tests/unit_tests: lib/libgtest_main.a
 tests/unit_tests: lib/libgtest.a
 tests/unit_tests: tests/CMakeFiles/unit_tests.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_45) "Linking CXX executable unit_tests"
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/unit_tests.dir/link.txt --verbose=$(VERBOSE)
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_45) "Linking CXX executable unit_tests"
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/unit_tests.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
 tests/CMakeFiles/unit_tests.dir/build: tests/unit_tests
 .PHONY : tests/CMakeFiles/unit_tests.dir/build
 
 tests/CMakeFiles/unit_tests.dir/clean:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests && $(CMAKE_COMMAND) -P CMakeFiles/unit_tests.dir/cmake_clean.cmake
+	cd /Users/alex/Desktop/OMM/HedgeX/build/tests && $(CMAKE_COMMAND) -P CMakeFiles/unit_tests.dir/cmake_clean.cmake
 .PHONY : tests/CMakeFiles/unit_tests.dir/clean
 
 tests/CMakeFiles/unit_tests.dir/depend:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/tests/CMakeFiles/unit_tests.dir/DependInfo.cmake --color=$(COLOR)
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /Users/alex/Desktop/OMM/HedgeX /Users/alex/Desktop/OMM/HedgeX/tests /Users/alex/Desktop/OMM/HedgeX/build /Users/alex/Desktop/OMM/HedgeX/build/tests /Users/alex/Desktop/OMM/HedgeX/build/tests/CMakeFiles/unit_tests.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : tests/CMakeFiles/unit_tests.dir/depend
 

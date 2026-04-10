@@ -15,7 +15,7 @@ using namespace sim;
 using namespace pricing;
 using namespace util;
 
-int main() {
+int main(int argc, char** argv) {
     log_info("Options Market Maker - Starter Simulation");
 
     SimConfig cfg;
@@ -37,6 +37,25 @@ int main() {
     cfg.symbols = {}; // Empty means all symbols
     cfg.start_time_iso = "2025-06-01T00:00:00.000Z";
     cfg.historical_data_file = ""; // Use API stream directly if empty
+
+    // Parse basic CLI args
+    for (int i = 1; i < argc; ++i) {
+        string arg = argv[i];
+        if (arg.find("--tenor=") == 0) {
+            cfg.target_tenor = arg.substr(8);
+        } else if (arg.find("--hedge=") == 0) {
+            cfg.hedge_instrument = arg.substr(8);
+        } else if (arg.find("--shm_index=") == 0) {
+            cfg.shared_memory_index = stoi(arg.substr(12));
+        } else if (arg.find("--role=") == 0) {
+            // Ignored by maker, handled in launch script
+        }
+    }
+
+    if (!cfg.target_tenor.empty()) {
+        log_info("Running isolated for tenor: " + cfg.target_tenor);
+        log_info("Hedging with: " + cfg.hedge_instrument);
+    }
 
     Simulator simulator(cfg);
 

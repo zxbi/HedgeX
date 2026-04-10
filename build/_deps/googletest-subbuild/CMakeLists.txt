@@ -14,8 +14,8 @@ project(googletest-populate NONE)
 include(ExternalProject)
 ExternalProject_Add(googletest-populate
                      "UPDATE_DISCONNECTED" "False" "DOWNLOAD_EXTRACT_TIMESTAMP" "TRUE" "URL" "https://github.com/google/googletest/archive/refs/heads/main.zip"
-                    SOURCE_DIR          "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src"
-                    BINARY_DIR          "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-build"
+                    SOURCE_DIR          "/Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src"
+                    BINARY_DIR          "/Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-build"
                     CONFIGURE_COMMAND   ""
                     BUILD_COMMAND       ""
                     INSTALL_COMMAND     ""

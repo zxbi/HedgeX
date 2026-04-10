@@ -14,13 +14,21 @@ TEST(MarketMakerTest, SimpleQuotingLogic) {
     Portfolio portfolio;
     MatchingEngine matching_engine(dispatcher);
     
-    // Spread = 2% (0.02), Stale threshold = 3.0 seconds
-    MarketMaker market_maker(portfolio, matching_engine, 0.02, 3.0);
+    MarketMakerConfig config;
+    config.base_spread_edge = 0.01;
+    config.volatility_penalty = 0.0;
+    config.inventory_skew_factor = 0.0;
+    config.vega_skew_factor = 0.0;
+    config.tick_size = 0.005;
+    config.stale_threshold_seconds = 3.0;
+
+    MarketMaker market_maker(portfolio, matching_engine, config);
     dispatcher.subscribe(&market_maker);
 
     // Simulate MarketDataEvent
     pricing::MarketData md;
     md.mark_price = 100.0;
+    md.underlying_price = 1000.0;
     MarketDataEvent event1(1.0, "BTC-OPT", md);
     
     dispatcher.push_event(std::make_unique<MarketDataEvent>(event1));
@@ -42,13 +50,17 @@ TEST(MarketMakerTest, StaleOrderCancellation) {
     Portfolio portfolio;
     MatchingEngine matching_engine(dispatcher);
     
-    // Spread = 2% (0.02), Stale threshold = 3.0 seconds
-    MarketMaker market_maker(portfolio, matching_engine, 0.02, 3.0);
+    MarketMakerConfig config;
+    config.base_spread_edge = 0.01;
+    config.stale_threshold_seconds = 3.0;
+    
+    MarketMaker market_maker(portfolio, matching_engine, config);
     dispatcher.subscribe(&market_maker);
 
     // 1. Initial MarketDataEvent at T=1.0s
     pricing::MarketData md1;
     md1.mark_price = 100.0;
+    md1.underlying_price = 1000.0;
     dispatcher.push_event(std::make_unique<MarketDataEvent>(1.0, "BTC-OPT-1", md1));
     dispatcher.dispatch_all();
 

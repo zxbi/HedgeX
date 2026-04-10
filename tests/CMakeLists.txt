@@ -29,6 +29,7 @@ endif()
 # Collect project source files (all src/*.cpp), but exclude main.cpp to avoid duplicate main symbol.
 file(GLOB_RECURSE PROJECT_SRCS "${CMAKE_SOURCE_DIR}/src/*.cpp")
 list(FILTER PROJECT_SRCS EXCLUDE REGEX ".*/main\\.cpp$")
+list(FILTER PROJECT_SRCS EXCLUDE REGEX ".*/global_monitor\\.cpp$")
 
 # Create test executable target (including test_market_maker.cpp)
 add_executable(unit_tests ${TEST_SRCS} ${PROJECT_SRCS})

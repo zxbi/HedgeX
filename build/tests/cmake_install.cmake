@@ -1,4 +1,4 @@
-# Install script for directory: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/tests
+# Install script for directory: /Users/alex/Desktop/OMM/HedgeX/tests
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -39,6 +39,6 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-build/cmake_install.cmake")
+  include("/Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-build/cmake_install.cmake")
 endif()
 

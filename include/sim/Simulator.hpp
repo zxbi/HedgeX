@@ -9,11 +9,13 @@
 #include "../greeks/GreeksCalculator.hpp"
 #include "../hedging/DeltaHedger.hpp"
 #include "../execution/ExecutionEngine.hpp"
+#include "../execution/MatchingEngine.hpp"
 #include "../mm/MarketMaker.hpp"
 #include "../util/CSVWriter.hpp"
 #include "../portfolio/Portfolio.hpp"
 #include "../events/EventListener.hpp"
 #include "../events/Event.hpp"
+#include "../ipc/SharedRiskState.hpp"
 #include <string>
 #include <memory>
 using namespace std;
@@ -47,6 +49,11 @@ namespace sim {
         std::vector<std::string> symbols;
         std::string historical_data_file = ""; // Path to Tardis NDJSON
         std::string start_time_iso = ""; // ISO time for initial snapshot e.g., "2024-01-01T00:00:00.000Z"
+        
+        // IPC / Multi-process isolation
+        std::string target_tenor = "";             // e.g., "26DEC25"
+        std::string hedge_instrument = "BTC-PERP"; // e.g., "BTC-26DEC25-FUT"
+        int shared_memory_index = -1;              // -1 means do not publish to IPC
     };
 
     class Simulator : public events::EventListener {
@@ -61,7 +68,9 @@ namespace sim {
         SimConfig cfg_;
         
         // Trading state
+        std::unique_ptr<::execution::MatchingEngine> matching_engine_;
         std::unique_ptr<hedging::DeltaHedger> hedger_;
+        std::unique_ptr<mm::MarketMaker> market_maker_;
         portfolio::Portfolio portfolio_;
         std::unique_ptr<::execution::ExecutionEngine> exec_;
         std::unique_ptr<util::CSVWriter> csv_;
@@ -70,6 +79,11 @@ namespace sim {
         double cash_ = 0.0;
         double pnl_ = 0.0;
         double option_notional_ = 1.0;
+
+        // IPC
+        ipc::SharedGlobalInventory* shared_inventory_ = nullptr;
+        int shm_fd_ = -1;
+        bool running_ = true;
     };
 } 
 

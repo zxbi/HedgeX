@@ -1,6 +1,6 @@
 tests/CMakeFiles/unit_tests.dir/__/src/market/PricePath.cpp.o: \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/PricePath.cpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/market/PricePath.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/src/market/PricePath.cpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/market/PricePath.hpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/vector \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__algorithm/copy.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__algorithm/copy_move_common.h \

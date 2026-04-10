@@ -26,7 +26,10 @@ TEST(SystemTest, OneHourRealDataSimulation) {
     ::execution::MatchingEngine matching_engine(dispatcher);
     
     // Spread 2%, Stale threshold 3.0s
-    MarketMaker market_maker(portfolio, matching_engine, 0.02, 3.0);
+    mm::MarketMakerConfig config;
+    config.base_spread_edge = 0.02;
+    config.stale_threshold_seconds = 3.0;
+    MarketMaker market_maker(portfolio, matching_engine, config);
     
     // Hedger threshold 1.0 delta
     DeltaHedger hedger(portfolio, matching_engine, "BTC-PERP", 1.0);

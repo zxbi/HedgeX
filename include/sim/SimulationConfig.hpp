@@ -3,6 +3,7 @@
 
 #include <cstdint>
 #include <string>
+#include <vector>
 using namespace std;
 
 namespace sim {
@@ -29,7 +30,15 @@ namespace sim {
         uint64_t seed = 42;
         
         // Added for CSV Feed Adapter
+        std::string exchange = "deribit";
+        std::vector<std::string> symbols;
+        std::string start_time_iso;
         std::string historical_data_file = "";
+        
+        // Multi-process and tenor isolation
+        std::string target_tenor = "";
+        std::string hedge_instrument = "";
+        int shared_memory_index = -1;
 
         SimulationConfig() = default;
 

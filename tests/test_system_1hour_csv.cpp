@@ -12,6 +12,7 @@
 #include <iostream>
 #include <filesystem>
 #include <memory>
+#include <cstdlib>
 
 using namespace events;
 using namespace portfolio;
@@ -54,9 +55,17 @@ private:
 TEST(SystemTest, RunOneHourCSVBacktest) {
     // 1. Setup Configuration
     sim::SimulationConfig config;
-    // Set the path to the downloaded CSV file
-    // Update the path to point to the new OKX incremental L2 file
-    config.historical_data_file = "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/data/okex-options_incremental_book_L2_2025-06-01_BTC.csv.gz";
+    // Set the path to the merged CSV file
+    config.historical_data_file = "/Users/alex/Desktop/OMM/HedgeX/data/merged_L2_2025-06-01_BTC.csv.gz";
+    
+    // Read Target Tenor from environment, default to 250627
+    const char* env_tenor = std::getenv("TARGET_TENOR");
+    config.target_tenor = env_tenor ? env_tenor : "250627";
+    
+    // We expect the simulator to auto-construct "BTC-USD-<tenor>" as the hedge instrument
+    // but we can explicitly pass it here for the DeltaHedger construction
+    std::string hedge_inst = "BTC-USD-" + config.target_tenor;
+    config.hedge_instrument = hedge_inst;
     
     // 2. Setup Core Components
     EventDispatcher dispatcher;
@@ -65,9 +74,11 @@ TEST(SystemTest, RunOneHourCSVBacktest) {
     SystemLogger logger("test_logs", portfolio);
     
     // 3. Setup Trading Logic
-    std::string hedge_inst = "BTC-USD-SWAP";
     DeltaHedger hedger(portfolio, matching_engine, hedge_inst);
-    MarketMaker market_maker(portfolio, matching_engine, 0.01, 3.0);
+    mm::MarketMakerConfig mm_config;
+    mm_config.base_spread_edge = 0.01;
+    mm_config.stale_threshold_seconds = 3.0;
+    MarketMaker market_maker(portfolio, matching_engine, mm_config);
     MockUnderlyingFeed mock_feed(dispatcher, hedge_inst);
 
     // 4. Setup CSV Feed Adapter

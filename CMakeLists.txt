@@ -17,6 +17,7 @@ include_directories(${CMAKE_SOURCE_DIR}/include)
 file(GLOB_RECURSE PROJECT_SRCS "${CMAKE_SOURCE_DIR}/src/*.cpp")
 # Exclude main.cpp if present (so we don't get duplicate main)
 list(FILTER PROJECT_SRCS EXCLUDE REGEX ".*/main\\.cpp$")
+list(FILTER PROJECT_SRCS EXCLUDE REGEX ".*/global_monitor\\.cpp$")
 
 add_library(HedgeXCore SHARED ${PROJECT_SRCS})
 target_include_directories(HedgeXCore PUBLIC ${CMAKE_SOURCE_DIR}/include)
@@ -30,6 +31,11 @@ target_link_libraries(test_tardis_integration HedgeXCore)
 
 add_executable(test_matching_engine_tardis tests/test_matching_engine_tardis.cpp)
 target_link_libraries(test_matching_engine_tardis HedgeXCore)
+
+# Add global monitor
+add_executable(global_monitor src/tools/global_monitor.cpp)
+target_include_directories(global_monitor PRIVATE "${CMAKE_SOURCE_DIR}/include")
+set_target_properties(global_monitor PROPERTIES CXX_STANDARD 20 CXX_STANDARD_REQUIRED ON)
 
 # Create stress_run executable by compiling project sources plus the tool
 add_executable(stress_run tools/stress_run.cpp ${PROJECT_SRCS})

@@ -1,6 +1,6 @@
 CMakeFiles/stress_run.dir/src/execution/TransactionCostModel.cpp.o: \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/TransactionCostModel.cpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/execution/TransactionCostModel.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/src/execution/TransactionCostModel.cpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/execution/TransactionCostModel.hpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/cmath \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__config \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__config_site \

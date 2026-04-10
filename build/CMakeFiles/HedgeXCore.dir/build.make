@@ -53,10 +53,10 @@ RM = /usr/local/Cellar/cmake/3.26.4/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX
+CMAKE_SOURCE_DIR = /Users/alex/Desktop/OMM/HedgeX
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build
+CMAKE_BINARY_DIR = /Users/alex/Desktop/OMM/HedgeX/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/HedgeXCore.dir/depend.make
@@ -70,438 +70,438 @@ include CMakeFiles/HedgeXCore.dir/progress.make
 include CMakeFiles/HedgeXCore.dir/flags.make
 
 CMakeFiles/HedgeXCore.dir/src/core/MathUtils.cpp.o: CMakeFiles/HedgeXCore.dir/flags.make
-CMakeFiles/HedgeXCore.dir/src/core/MathUtils.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/MathUtils.cpp
+CMakeFiles/HedgeXCore.dir/src/core/MathUtils.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/core/MathUtils.cpp
 CMakeFiles/HedgeXCore.dir/src/core/MathUtils.cpp.o: CMakeFiles/HedgeXCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/HedgeXCore.dir/src/core/MathUtils.cpp.o"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/core/MathUtils.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/core/MathUtils.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/core/MathUtils.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/MathUtils.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/HedgeXCore.dir/src/core/MathUtils.cpp.o"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/core/MathUtils.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/core/MathUtils.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/core/MathUtils.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/core/MathUtils.cpp
 
 CMakeFiles/HedgeXCore.dir/src/core/MathUtils.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/HedgeXCore.dir/src/core/MathUtils.cpp.i"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/MathUtils.cpp > CMakeFiles/HedgeXCore.dir/src/core/MathUtils.cpp.i
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/core/MathUtils.cpp > CMakeFiles/HedgeXCore.dir/src/core/MathUtils.cpp.i
 
 CMakeFiles/HedgeXCore.dir/src/core/MathUtils.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/HedgeXCore.dir/src/core/MathUtils.cpp.s"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/MathUtils.cpp -o CMakeFiles/HedgeXCore.dir/src/core/MathUtils.cpp.s
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/core/MathUtils.cpp -o CMakeFiles/HedgeXCore.dir/src/core/MathUtils.cpp.s
 
 CMakeFiles/HedgeXCore.dir/src/core/Time.cpp.o: CMakeFiles/HedgeXCore.dir/flags.make
-CMakeFiles/HedgeXCore.dir/src/core/Time.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/Time.cpp
+CMakeFiles/HedgeXCore.dir/src/core/Time.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/core/Time.cpp
 CMakeFiles/HedgeXCore.dir/src/core/Time.cpp.o: CMakeFiles/HedgeXCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/HedgeXCore.dir/src/core/Time.cpp.o"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/core/Time.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/core/Time.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/core/Time.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/Time.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/HedgeXCore.dir/src/core/Time.cpp.o"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/core/Time.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/core/Time.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/core/Time.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/core/Time.cpp
 
 CMakeFiles/HedgeXCore.dir/src/core/Time.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/HedgeXCore.dir/src/core/Time.cpp.i"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/Time.cpp > CMakeFiles/HedgeXCore.dir/src/core/Time.cpp.i
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/core/Time.cpp > CMakeFiles/HedgeXCore.dir/src/core/Time.cpp.i
 
 CMakeFiles/HedgeXCore.dir/src/core/Time.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/HedgeXCore.dir/src/core/Time.cpp.s"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/Time.cpp -o CMakeFiles/HedgeXCore.dir/src/core/Time.cpp.s
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/core/Time.cpp -o CMakeFiles/HedgeXCore.dir/src/core/Time.cpp.s
 
 CMakeFiles/HedgeXCore.dir/src/core/Types.cpp.o: CMakeFiles/HedgeXCore.dir/flags.make
-CMakeFiles/HedgeXCore.dir/src/core/Types.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/Types.cpp
+CMakeFiles/HedgeXCore.dir/src/core/Types.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/core/Types.cpp
 CMakeFiles/HedgeXCore.dir/src/core/Types.cpp.o: CMakeFiles/HedgeXCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/HedgeXCore.dir/src/core/Types.cpp.o"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/core/Types.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/core/Types.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/core/Types.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/Types.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/HedgeXCore.dir/src/core/Types.cpp.o"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/core/Types.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/core/Types.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/core/Types.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/core/Types.cpp
 
 CMakeFiles/HedgeXCore.dir/src/core/Types.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/HedgeXCore.dir/src/core/Types.cpp.i"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/Types.cpp > CMakeFiles/HedgeXCore.dir/src/core/Types.cpp.i
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/core/Types.cpp > CMakeFiles/HedgeXCore.dir/src/core/Types.cpp.i
 
 CMakeFiles/HedgeXCore.dir/src/core/Types.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/HedgeXCore.dir/src/core/Types.cpp.s"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/core/Types.cpp -o CMakeFiles/HedgeXCore.dir/src/core/Types.cpp.s
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/core/Types.cpp -o CMakeFiles/HedgeXCore.dir/src/core/Types.cpp.s
 
 CMakeFiles/HedgeXCore.dir/src/events/EventDispatcher.cpp.o: CMakeFiles/HedgeXCore.dir/flags.make
-CMakeFiles/HedgeXCore.dir/src/events/EventDispatcher.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/EventDispatcher.cpp
+CMakeFiles/HedgeXCore.dir/src/events/EventDispatcher.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/events/EventDispatcher.cpp
 CMakeFiles/HedgeXCore.dir/src/events/EventDispatcher.cpp.o: CMakeFiles/HedgeXCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/HedgeXCore.dir/src/events/EventDispatcher.cpp.o"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/events/EventDispatcher.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/events/EventDispatcher.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/events/EventDispatcher.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/EventDispatcher.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/HedgeXCore.dir/src/events/EventDispatcher.cpp.o"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/events/EventDispatcher.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/events/EventDispatcher.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/events/EventDispatcher.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/events/EventDispatcher.cpp
 
 CMakeFiles/HedgeXCore.dir/src/events/EventDispatcher.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/HedgeXCore.dir/src/events/EventDispatcher.cpp.i"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/EventDispatcher.cpp > CMakeFiles/HedgeXCore.dir/src/events/EventDispatcher.cpp.i
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/events/EventDispatcher.cpp > CMakeFiles/HedgeXCore.dir/src/events/EventDispatcher.cpp.i
 
 CMakeFiles/HedgeXCore.dir/src/events/EventDispatcher.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/HedgeXCore.dir/src/events/EventDispatcher.cpp.s"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/EventDispatcher.cpp -o CMakeFiles/HedgeXCore.dir/src/events/EventDispatcher.cpp.s
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/events/EventDispatcher.cpp -o CMakeFiles/HedgeXCore.dir/src/events/EventDispatcher.cpp.s
 
 CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter.cpp.o: CMakeFiles/HedgeXCore.dir/flags.make
-CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/FeedAdapter.cpp
+CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/events/FeedAdapter.cpp
 CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter.cpp.o: CMakeFiles/HedgeXCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter.cpp.o"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/FeedAdapter.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter.cpp.o"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/events/FeedAdapter.cpp
 
 CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter.cpp.i"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/FeedAdapter.cpp > CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter.cpp.i
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/events/FeedAdapter.cpp > CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter.cpp.i
 
 CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter.cpp.s"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/FeedAdapter.cpp -o CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter.cpp.s
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/events/FeedAdapter.cpp -o CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter.cpp.s
 
 CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter_csv.cpp.o: CMakeFiles/HedgeXCore.dir/flags.make
-CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter_csv.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/FeedAdapter_csv.cpp
+CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter_csv.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/events/FeedAdapter_csv.cpp
 CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter_csv.cpp.o: CMakeFiles/HedgeXCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter_csv.cpp.o"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter_csv.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter_csv.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter_csv.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/FeedAdapter_csv.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter_csv.cpp.o"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter_csv.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter_csv.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter_csv.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/events/FeedAdapter_csv.cpp
 
 CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter_csv.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter_csv.cpp.i"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/FeedAdapter_csv.cpp > CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter_csv.cpp.i
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/events/FeedAdapter_csv.cpp > CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter_csv.cpp.i
 
 CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter_csv.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter_csv.cpp.s"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/FeedAdapter_csv.cpp -o CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter_csv.cpp.s
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/events/FeedAdapter_csv.cpp -o CMakeFiles/HedgeXCore.dir/src/events/FeedAdapter_csv.cpp.s
 
 CMakeFiles/HedgeXCore.dir/src/execution/ExecutionEngine.cpp.o: CMakeFiles/HedgeXCore.dir/flags.make
-CMakeFiles/HedgeXCore.dir/src/execution/ExecutionEngine.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/ExecutionEngine.cpp
+CMakeFiles/HedgeXCore.dir/src/execution/ExecutionEngine.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/execution/ExecutionEngine.cpp
 CMakeFiles/HedgeXCore.dir/src/execution/ExecutionEngine.cpp.o: CMakeFiles/HedgeXCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/HedgeXCore.dir/src/execution/ExecutionEngine.cpp.o"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/execution/ExecutionEngine.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/execution/ExecutionEngine.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/execution/ExecutionEngine.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/ExecutionEngine.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/HedgeXCore.dir/src/execution/ExecutionEngine.cpp.o"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/execution/ExecutionEngine.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/execution/ExecutionEngine.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/execution/ExecutionEngine.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/execution/ExecutionEngine.cpp
 
 CMakeFiles/HedgeXCore.dir/src/execution/ExecutionEngine.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/HedgeXCore.dir/src/execution/ExecutionEngine.cpp.i"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/ExecutionEngine.cpp > CMakeFiles/HedgeXCore.dir/src/execution/ExecutionEngine.cpp.i
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/execution/ExecutionEngine.cpp > CMakeFiles/HedgeXCore.dir/src/execution/ExecutionEngine.cpp.i
 
 CMakeFiles/HedgeXCore.dir/src/execution/ExecutionEngine.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/HedgeXCore.dir/src/execution/ExecutionEngine.cpp.s"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/ExecutionEngine.cpp -o CMakeFiles/HedgeXCore.dir/src/execution/ExecutionEngine.cpp.s
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/execution/ExecutionEngine.cpp -o CMakeFiles/HedgeXCore.dir/src/execution/ExecutionEngine.cpp.s
 
 CMakeFiles/HedgeXCore.dir/src/execution/MatchingEngine.cpp.o: CMakeFiles/HedgeXCore.dir/flags.make
-CMakeFiles/HedgeXCore.dir/src/execution/MatchingEngine.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/MatchingEngine.cpp
+CMakeFiles/HedgeXCore.dir/src/execution/MatchingEngine.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/execution/MatchingEngine.cpp
 CMakeFiles/HedgeXCore.dir/src/execution/MatchingEngine.cpp.o: CMakeFiles/HedgeXCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/HedgeXCore.dir/src/execution/MatchingEngine.cpp.o"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/execution/MatchingEngine.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/execution/MatchingEngine.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/execution/MatchingEngine.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/MatchingEngine.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/HedgeXCore.dir/src/execution/MatchingEngine.cpp.o"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/execution/MatchingEngine.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/execution/MatchingEngine.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/execution/MatchingEngine.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/execution/MatchingEngine.cpp
 
 CMakeFiles/HedgeXCore.dir/src/execution/MatchingEngine.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/HedgeXCore.dir/src/execution/MatchingEngine.cpp.i"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/MatchingEngine.cpp > CMakeFiles/HedgeXCore.dir/src/execution/MatchingEngine.cpp.i
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/execution/MatchingEngine.cpp > CMakeFiles/HedgeXCore.dir/src/execution/MatchingEngine.cpp.i
 
 CMakeFiles/HedgeXCore.dir/src/execution/MatchingEngine.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/HedgeXCore.dir/src/execution/MatchingEngine.cpp.s"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/MatchingEngine.cpp -o CMakeFiles/HedgeXCore.dir/src/execution/MatchingEngine.cpp.s
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/execution/MatchingEngine.cpp -o CMakeFiles/HedgeXCore.dir/src/execution/MatchingEngine.cpp.s
 
 CMakeFiles/HedgeXCore.dir/src/execution/Order.cpp.o: CMakeFiles/HedgeXCore.dir/flags.make
-CMakeFiles/HedgeXCore.dir/src/execution/Order.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/Order.cpp
+CMakeFiles/HedgeXCore.dir/src/execution/Order.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/execution/Order.cpp
 CMakeFiles/HedgeXCore.dir/src/execution/Order.cpp.o: CMakeFiles/HedgeXCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/HedgeXCore.dir/src/execution/Order.cpp.o"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/execution/Order.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/execution/Order.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/execution/Order.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/Order.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/HedgeXCore.dir/src/execution/Order.cpp.o"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/execution/Order.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/execution/Order.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/execution/Order.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/execution/Order.cpp
 
 CMakeFiles/HedgeXCore.dir/src/execution/Order.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/HedgeXCore.dir/src/execution/Order.cpp.i"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/Order.cpp > CMakeFiles/HedgeXCore.dir/src/execution/Order.cpp.i
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/execution/Order.cpp > CMakeFiles/HedgeXCore.dir/src/execution/Order.cpp.i
 
 CMakeFiles/HedgeXCore.dir/src/execution/Order.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/HedgeXCore.dir/src/execution/Order.cpp.s"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/Order.cpp -o CMakeFiles/HedgeXCore.dir/src/execution/Order.cpp.s
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/execution/Order.cpp -o CMakeFiles/HedgeXCore.dir/src/execution/Order.cpp.s
 
 CMakeFiles/HedgeXCore.dir/src/execution/TransactionCostModel.cpp.o: CMakeFiles/HedgeXCore.dir/flags.make
-CMakeFiles/HedgeXCore.dir/src/execution/TransactionCostModel.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/TransactionCostModel.cpp
+CMakeFiles/HedgeXCore.dir/src/execution/TransactionCostModel.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/execution/TransactionCostModel.cpp
 CMakeFiles/HedgeXCore.dir/src/execution/TransactionCostModel.cpp.o: CMakeFiles/HedgeXCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/HedgeXCore.dir/src/execution/TransactionCostModel.cpp.o"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/execution/TransactionCostModel.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/execution/TransactionCostModel.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/execution/TransactionCostModel.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/TransactionCostModel.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/HedgeXCore.dir/src/execution/TransactionCostModel.cpp.o"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/execution/TransactionCostModel.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/execution/TransactionCostModel.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/execution/TransactionCostModel.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/execution/TransactionCostModel.cpp
 
 CMakeFiles/HedgeXCore.dir/src/execution/TransactionCostModel.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/HedgeXCore.dir/src/execution/TransactionCostModel.cpp.i"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/TransactionCostModel.cpp > CMakeFiles/HedgeXCore.dir/src/execution/TransactionCostModel.cpp.i
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/execution/TransactionCostModel.cpp > CMakeFiles/HedgeXCore.dir/src/execution/TransactionCostModel.cpp.i
 
 CMakeFiles/HedgeXCore.dir/src/execution/TransactionCostModel.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/HedgeXCore.dir/src/execution/TransactionCostModel.cpp.s"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/execution/TransactionCostModel.cpp -o CMakeFiles/HedgeXCore.dir/src/execution/TransactionCostModel.cpp.s
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/execution/TransactionCostModel.cpp -o CMakeFiles/HedgeXCore.dir/src/execution/TransactionCostModel.cpp.s
 
 CMakeFiles/HedgeXCore.dir/src/greeks/GreeksCalculator.cpp.o: CMakeFiles/HedgeXCore.dir/flags.make
-CMakeFiles/HedgeXCore.dir/src/greeks/GreeksCalculator.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/greeks/GreeksCalculator.cpp
+CMakeFiles/HedgeXCore.dir/src/greeks/GreeksCalculator.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/greeks/GreeksCalculator.cpp
 CMakeFiles/HedgeXCore.dir/src/greeks/GreeksCalculator.cpp.o: CMakeFiles/HedgeXCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/HedgeXCore.dir/src/greeks/GreeksCalculator.cpp.o"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/greeks/GreeksCalculator.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/greeks/GreeksCalculator.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/greeks/GreeksCalculator.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/greeks/GreeksCalculator.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/HedgeXCore.dir/src/greeks/GreeksCalculator.cpp.o"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/greeks/GreeksCalculator.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/greeks/GreeksCalculator.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/greeks/GreeksCalculator.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/greeks/GreeksCalculator.cpp
 
 CMakeFiles/HedgeXCore.dir/src/greeks/GreeksCalculator.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/HedgeXCore.dir/src/greeks/GreeksCalculator.cpp.i"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/greeks/GreeksCalculator.cpp > CMakeFiles/HedgeXCore.dir/src/greeks/GreeksCalculator.cpp.i
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/greeks/GreeksCalculator.cpp > CMakeFiles/HedgeXCore.dir/src/greeks/GreeksCalculator.cpp.i
 
 CMakeFiles/HedgeXCore.dir/src/greeks/GreeksCalculator.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/HedgeXCore.dir/src/greeks/GreeksCalculator.cpp.s"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/greeks/GreeksCalculator.cpp -o CMakeFiles/HedgeXCore.dir/src/greeks/GreeksCalculator.cpp.s
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/greeks/GreeksCalculator.cpp -o CMakeFiles/HedgeXCore.dir/src/greeks/GreeksCalculator.cpp.s
 
 CMakeFiles/HedgeXCore.dir/src/hedging/DeltaHedger.cpp.o: CMakeFiles/HedgeXCore.dir/flags.make
-CMakeFiles/HedgeXCore.dir/src/hedging/DeltaHedger.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/DeltaHedger.cpp
+CMakeFiles/HedgeXCore.dir/src/hedging/DeltaHedger.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/hedging/DeltaHedger.cpp
 CMakeFiles/HedgeXCore.dir/src/hedging/DeltaHedger.cpp.o: CMakeFiles/HedgeXCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/HedgeXCore.dir/src/hedging/DeltaHedger.cpp.o"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/hedging/DeltaHedger.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/hedging/DeltaHedger.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/hedging/DeltaHedger.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/DeltaHedger.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/HedgeXCore.dir/src/hedging/DeltaHedger.cpp.o"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/hedging/DeltaHedger.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/hedging/DeltaHedger.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/hedging/DeltaHedger.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/hedging/DeltaHedger.cpp
 
 CMakeFiles/HedgeXCore.dir/src/hedging/DeltaHedger.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/HedgeXCore.dir/src/hedging/DeltaHedger.cpp.i"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/DeltaHedger.cpp > CMakeFiles/HedgeXCore.dir/src/hedging/DeltaHedger.cpp.i
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/hedging/DeltaHedger.cpp > CMakeFiles/HedgeXCore.dir/src/hedging/DeltaHedger.cpp.i
 
 CMakeFiles/HedgeXCore.dir/src/hedging/DeltaHedger.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/HedgeXCore.dir/src/hedging/DeltaHedger.cpp.s"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/DeltaHedger.cpp -o CMakeFiles/HedgeXCore.dir/src/hedging/DeltaHedger.cpp.s
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/hedging/DeltaHedger.cpp -o CMakeFiles/HedgeXCore.dir/src/hedging/DeltaHedger.cpp.s
 
 CMakeFiles/HedgeXCore.dir/src/hedging/HedgingStrategy.cpp.o: CMakeFiles/HedgeXCore.dir/flags.make
-CMakeFiles/HedgeXCore.dir/src/hedging/HedgingStrategy.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/HedgingStrategy.cpp
+CMakeFiles/HedgeXCore.dir/src/hedging/HedgingStrategy.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/hedging/HedgingStrategy.cpp
 CMakeFiles/HedgeXCore.dir/src/hedging/HedgingStrategy.cpp.o: CMakeFiles/HedgeXCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/HedgeXCore.dir/src/hedging/HedgingStrategy.cpp.o"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/hedging/HedgingStrategy.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/hedging/HedgingStrategy.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/hedging/HedgingStrategy.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/HedgingStrategy.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/HedgeXCore.dir/src/hedging/HedgingStrategy.cpp.o"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/hedging/HedgingStrategy.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/hedging/HedgingStrategy.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/hedging/HedgingStrategy.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/hedging/HedgingStrategy.cpp
 
 CMakeFiles/HedgeXCore.dir/src/hedging/HedgingStrategy.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/HedgeXCore.dir/src/hedging/HedgingStrategy.cpp.i"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/HedgingStrategy.cpp > CMakeFiles/HedgeXCore.dir/src/hedging/HedgingStrategy.cpp.i
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/hedging/HedgingStrategy.cpp > CMakeFiles/HedgeXCore.dir/src/hedging/HedgingStrategy.cpp.i
 
 CMakeFiles/HedgeXCore.dir/src/hedging/HedgingStrategy.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/HedgeXCore.dir/src/hedging/HedgingStrategy.cpp.s"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/HedgingStrategy.cpp -o CMakeFiles/HedgeXCore.dir/src/hedging/HedgingStrategy.cpp.s
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/hedging/HedgingStrategy.cpp -o CMakeFiles/HedgeXCore.dir/src/hedging/HedgingStrategy.cpp.s
 
 CMakeFiles/HedgeXCore.dir/src/hedging/ThresholdHedging.cpp.o: CMakeFiles/HedgeXCore.dir/flags.make
-CMakeFiles/HedgeXCore.dir/src/hedging/ThresholdHedging.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/ThresholdHedging.cpp
+CMakeFiles/HedgeXCore.dir/src/hedging/ThresholdHedging.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/hedging/ThresholdHedging.cpp
 CMakeFiles/HedgeXCore.dir/src/hedging/ThresholdHedging.cpp.o: CMakeFiles/HedgeXCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/HedgeXCore.dir/src/hedging/ThresholdHedging.cpp.o"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/hedging/ThresholdHedging.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/hedging/ThresholdHedging.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/hedging/ThresholdHedging.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/ThresholdHedging.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/HedgeXCore.dir/src/hedging/ThresholdHedging.cpp.o"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/hedging/ThresholdHedging.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/hedging/ThresholdHedging.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/hedging/ThresholdHedging.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/hedging/ThresholdHedging.cpp
 
 CMakeFiles/HedgeXCore.dir/src/hedging/ThresholdHedging.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/HedgeXCore.dir/src/hedging/ThresholdHedging.cpp.i"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/ThresholdHedging.cpp > CMakeFiles/HedgeXCore.dir/src/hedging/ThresholdHedging.cpp.i
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/hedging/ThresholdHedging.cpp > CMakeFiles/HedgeXCore.dir/src/hedging/ThresholdHedging.cpp.i
 
 CMakeFiles/HedgeXCore.dir/src/hedging/ThresholdHedging.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/HedgeXCore.dir/src/hedging/ThresholdHedging.cpp.s"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/hedging/ThresholdHedging.cpp -o CMakeFiles/HedgeXCore.dir/src/hedging/ThresholdHedging.cpp.s
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/hedging/ThresholdHedging.cpp -o CMakeFiles/HedgeXCore.dir/src/hedging/ThresholdHedging.cpp.s
 
 CMakeFiles/HedgeXCore.dir/src/market/BookBuilder.cpp.o: CMakeFiles/HedgeXCore.dir/flags.make
-CMakeFiles/HedgeXCore.dir/src/market/BookBuilder.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/BookBuilder.cpp
+CMakeFiles/HedgeXCore.dir/src/market/BookBuilder.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/market/BookBuilder.cpp
 CMakeFiles/HedgeXCore.dir/src/market/BookBuilder.cpp.o: CMakeFiles/HedgeXCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/HedgeXCore.dir/src/market/BookBuilder.cpp.o"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/market/BookBuilder.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/market/BookBuilder.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/market/BookBuilder.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/BookBuilder.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/HedgeXCore.dir/src/market/BookBuilder.cpp.o"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/market/BookBuilder.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/market/BookBuilder.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/market/BookBuilder.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/market/BookBuilder.cpp
 
 CMakeFiles/HedgeXCore.dir/src/market/BookBuilder.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/HedgeXCore.dir/src/market/BookBuilder.cpp.i"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/BookBuilder.cpp > CMakeFiles/HedgeXCore.dir/src/market/BookBuilder.cpp.i
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/market/BookBuilder.cpp > CMakeFiles/HedgeXCore.dir/src/market/BookBuilder.cpp.i
 
 CMakeFiles/HedgeXCore.dir/src/market/BookBuilder.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/HedgeXCore.dir/src/market/BookBuilder.cpp.s"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/BookBuilder.cpp -o CMakeFiles/HedgeXCore.dir/src/market/BookBuilder.cpp.s
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/market/BookBuilder.cpp -o CMakeFiles/HedgeXCore.dir/src/market/BookBuilder.cpp.s
 
 CMakeFiles/HedgeXCore.dir/src/market/MarketDataFeed.cpp.o: CMakeFiles/HedgeXCore.dir/flags.make
-CMakeFiles/HedgeXCore.dir/src/market/MarketDataFeed.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/MarketDataFeed.cpp
+CMakeFiles/HedgeXCore.dir/src/market/MarketDataFeed.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/market/MarketDataFeed.cpp
 CMakeFiles/HedgeXCore.dir/src/market/MarketDataFeed.cpp.o: CMakeFiles/HedgeXCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/HedgeXCore.dir/src/market/MarketDataFeed.cpp.o"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/market/MarketDataFeed.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/market/MarketDataFeed.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/market/MarketDataFeed.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/MarketDataFeed.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/HedgeXCore.dir/src/market/MarketDataFeed.cpp.o"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/market/MarketDataFeed.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/market/MarketDataFeed.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/market/MarketDataFeed.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/market/MarketDataFeed.cpp
 
 CMakeFiles/HedgeXCore.dir/src/market/MarketDataFeed.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/HedgeXCore.dir/src/market/MarketDataFeed.cpp.i"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/MarketDataFeed.cpp > CMakeFiles/HedgeXCore.dir/src/market/MarketDataFeed.cpp.i
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/market/MarketDataFeed.cpp > CMakeFiles/HedgeXCore.dir/src/market/MarketDataFeed.cpp.i
 
 CMakeFiles/HedgeXCore.dir/src/market/MarketDataFeed.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/HedgeXCore.dir/src/market/MarketDataFeed.cpp.s"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/MarketDataFeed.cpp -o CMakeFiles/HedgeXCore.dir/src/market/MarketDataFeed.cpp.s
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/market/MarketDataFeed.cpp -o CMakeFiles/HedgeXCore.dir/src/market/MarketDataFeed.cpp.s
 
 CMakeFiles/HedgeXCore.dir/src/market/PricePath.cpp.o: CMakeFiles/HedgeXCore.dir/flags.make
-CMakeFiles/HedgeXCore.dir/src/market/PricePath.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/PricePath.cpp
+CMakeFiles/HedgeXCore.dir/src/market/PricePath.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/market/PricePath.cpp
 CMakeFiles/HedgeXCore.dir/src/market/PricePath.cpp.o: CMakeFiles/HedgeXCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/HedgeXCore.dir/src/market/PricePath.cpp.o"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/market/PricePath.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/market/PricePath.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/market/PricePath.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/PricePath.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/HedgeXCore.dir/src/market/PricePath.cpp.o"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/market/PricePath.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/market/PricePath.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/market/PricePath.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/market/PricePath.cpp
 
 CMakeFiles/HedgeXCore.dir/src/market/PricePath.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/HedgeXCore.dir/src/market/PricePath.cpp.i"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/PricePath.cpp > CMakeFiles/HedgeXCore.dir/src/market/PricePath.cpp.i
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/market/PricePath.cpp > CMakeFiles/HedgeXCore.dir/src/market/PricePath.cpp.i
 
 CMakeFiles/HedgeXCore.dir/src/market/PricePath.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/HedgeXCore.dir/src/market/PricePath.cpp.s"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/PricePath.cpp -o CMakeFiles/HedgeXCore.dir/src/market/PricePath.cpp.s
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/market/PricePath.cpp -o CMakeFiles/HedgeXCore.dir/src/market/PricePath.cpp.s
 
 CMakeFiles/HedgeXCore.dir/src/market/UnderlyingSimulator.cpp.o: CMakeFiles/HedgeXCore.dir/flags.make
-CMakeFiles/HedgeXCore.dir/src/market/UnderlyingSimulator.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/UnderlyingSimulator.cpp
+CMakeFiles/HedgeXCore.dir/src/market/UnderlyingSimulator.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/market/UnderlyingSimulator.cpp
 CMakeFiles/HedgeXCore.dir/src/market/UnderlyingSimulator.cpp.o: CMakeFiles/HedgeXCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/HedgeXCore.dir/src/market/UnderlyingSimulator.cpp.o"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/market/UnderlyingSimulator.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/market/UnderlyingSimulator.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/market/UnderlyingSimulator.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/UnderlyingSimulator.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/HedgeXCore.dir/src/market/UnderlyingSimulator.cpp.o"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/market/UnderlyingSimulator.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/market/UnderlyingSimulator.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/market/UnderlyingSimulator.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/market/UnderlyingSimulator.cpp
 
 CMakeFiles/HedgeXCore.dir/src/market/UnderlyingSimulator.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/HedgeXCore.dir/src/market/UnderlyingSimulator.cpp.i"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/UnderlyingSimulator.cpp > CMakeFiles/HedgeXCore.dir/src/market/UnderlyingSimulator.cpp.i
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/market/UnderlyingSimulator.cpp > CMakeFiles/HedgeXCore.dir/src/market/UnderlyingSimulator.cpp.i
 
 CMakeFiles/HedgeXCore.dir/src/market/UnderlyingSimulator.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/HedgeXCore.dir/src/market/UnderlyingSimulator.cpp.s"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/UnderlyingSimulator.cpp -o CMakeFiles/HedgeXCore.dir/src/market/UnderlyingSimulator.cpp.s
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/market/UnderlyingSimulator.cpp -o CMakeFiles/HedgeXCore.dir/src/market/UnderlyingSimulator.cpp.s
 
 CMakeFiles/HedgeXCore.dir/src/mm/InventoryManager.cpp.o: CMakeFiles/HedgeXCore.dir/flags.make
-CMakeFiles/HedgeXCore.dir/src/mm/InventoryManager.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/InventoryManager.cpp
+CMakeFiles/HedgeXCore.dir/src/mm/InventoryManager.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/mm/InventoryManager.cpp
 CMakeFiles/HedgeXCore.dir/src/mm/InventoryManager.cpp.o: CMakeFiles/HedgeXCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/HedgeXCore.dir/src/mm/InventoryManager.cpp.o"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/mm/InventoryManager.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/mm/InventoryManager.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/mm/InventoryManager.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/InventoryManager.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/HedgeXCore.dir/src/mm/InventoryManager.cpp.o"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/mm/InventoryManager.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/mm/InventoryManager.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/mm/InventoryManager.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/mm/InventoryManager.cpp
 
 CMakeFiles/HedgeXCore.dir/src/mm/InventoryManager.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/HedgeXCore.dir/src/mm/InventoryManager.cpp.i"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/InventoryManager.cpp > CMakeFiles/HedgeXCore.dir/src/mm/InventoryManager.cpp.i
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/mm/InventoryManager.cpp > CMakeFiles/HedgeXCore.dir/src/mm/InventoryManager.cpp.i
 
 CMakeFiles/HedgeXCore.dir/src/mm/InventoryManager.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/HedgeXCore.dir/src/mm/InventoryManager.cpp.s"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/InventoryManager.cpp -o CMakeFiles/HedgeXCore.dir/src/mm/InventoryManager.cpp.s
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/mm/InventoryManager.cpp -o CMakeFiles/HedgeXCore.dir/src/mm/InventoryManager.cpp.s
 
 CMakeFiles/HedgeXCore.dir/src/mm/MarketMaker.cpp.o: CMakeFiles/HedgeXCore.dir/flags.make
-CMakeFiles/HedgeXCore.dir/src/mm/MarketMaker.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/MarketMaker.cpp
+CMakeFiles/HedgeXCore.dir/src/mm/MarketMaker.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/mm/MarketMaker.cpp
 CMakeFiles/HedgeXCore.dir/src/mm/MarketMaker.cpp.o: CMakeFiles/HedgeXCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/HedgeXCore.dir/src/mm/MarketMaker.cpp.o"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/mm/MarketMaker.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/mm/MarketMaker.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/mm/MarketMaker.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/MarketMaker.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/HedgeXCore.dir/src/mm/MarketMaker.cpp.o"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/mm/MarketMaker.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/mm/MarketMaker.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/mm/MarketMaker.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/mm/MarketMaker.cpp
 
 CMakeFiles/HedgeXCore.dir/src/mm/MarketMaker.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/HedgeXCore.dir/src/mm/MarketMaker.cpp.i"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/MarketMaker.cpp > CMakeFiles/HedgeXCore.dir/src/mm/MarketMaker.cpp.i
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/mm/MarketMaker.cpp > CMakeFiles/HedgeXCore.dir/src/mm/MarketMaker.cpp.i
 
 CMakeFiles/HedgeXCore.dir/src/mm/MarketMaker.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/HedgeXCore.dir/src/mm/MarketMaker.cpp.s"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/MarketMaker.cpp -o CMakeFiles/HedgeXCore.dir/src/mm/MarketMaker.cpp.s
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/mm/MarketMaker.cpp -o CMakeFiles/HedgeXCore.dir/src/mm/MarketMaker.cpp.s
 
 CMakeFiles/HedgeXCore.dir/src/mm/QuoteGenerator.cpp.o: CMakeFiles/HedgeXCore.dir/flags.make
-CMakeFiles/HedgeXCore.dir/src/mm/QuoteGenerator.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/QuoteGenerator.cpp
+CMakeFiles/HedgeXCore.dir/src/mm/QuoteGenerator.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/mm/QuoteGenerator.cpp
 CMakeFiles/HedgeXCore.dir/src/mm/QuoteGenerator.cpp.o: CMakeFiles/HedgeXCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/HedgeXCore.dir/src/mm/QuoteGenerator.cpp.o"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/mm/QuoteGenerator.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/mm/QuoteGenerator.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/mm/QuoteGenerator.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/QuoteGenerator.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/HedgeXCore.dir/src/mm/QuoteGenerator.cpp.o"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/mm/QuoteGenerator.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/mm/QuoteGenerator.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/mm/QuoteGenerator.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/mm/QuoteGenerator.cpp
 
 CMakeFiles/HedgeXCore.dir/src/mm/QuoteGenerator.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/HedgeXCore.dir/src/mm/QuoteGenerator.cpp.i"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/QuoteGenerator.cpp > CMakeFiles/HedgeXCore.dir/src/mm/QuoteGenerator.cpp.i
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/mm/QuoteGenerator.cpp > CMakeFiles/HedgeXCore.dir/src/mm/QuoteGenerator.cpp.i
 
 CMakeFiles/HedgeXCore.dir/src/mm/QuoteGenerator.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/HedgeXCore.dir/src/mm/QuoteGenerator.cpp.s"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/QuoteGenerator.cpp -o CMakeFiles/HedgeXCore.dir/src/mm/QuoteGenerator.cpp.s
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/mm/QuoteGenerator.cpp -o CMakeFiles/HedgeXCore.dir/src/mm/QuoteGenerator.cpp.s
 
 CMakeFiles/HedgeXCore.dir/src/portfolio/Portfolio.cpp.o: CMakeFiles/HedgeXCore.dir/flags.make
-CMakeFiles/HedgeXCore.dir/src/portfolio/Portfolio.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/portfolio/Portfolio.cpp
+CMakeFiles/HedgeXCore.dir/src/portfolio/Portfolio.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/portfolio/Portfolio.cpp
 CMakeFiles/HedgeXCore.dir/src/portfolio/Portfolio.cpp.o: CMakeFiles/HedgeXCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object CMakeFiles/HedgeXCore.dir/src/portfolio/Portfolio.cpp.o"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/portfolio/Portfolio.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/portfolio/Portfolio.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/portfolio/Portfolio.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/portfolio/Portfolio.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object CMakeFiles/HedgeXCore.dir/src/portfolio/Portfolio.cpp.o"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/portfolio/Portfolio.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/portfolio/Portfolio.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/portfolio/Portfolio.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/portfolio/Portfolio.cpp
 
 CMakeFiles/HedgeXCore.dir/src/portfolio/Portfolio.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/HedgeXCore.dir/src/portfolio/Portfolio.cpp.i"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/portfolio/Portfolio.cpp > CMakeFiles/HedgeXCore.dir/src/portfolio/Portfolio.cpp.i
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/portfolio/Portfolio.cpp > CMakeFiles/HedgeXCore.dir/src/portfolio/Portfolio.cpp.i
 
 CMakeFiles/HedgeXCore.dir/src/portfolio/Portfolio.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/HedgeXCore.dir/src/portfolio/Portfolio.cpp.s"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/portfolio/Portfolio.cpp -o CMakeFiles/HedgeXCore.dir/src/portfolio/Portfolio.cpp.s
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/portfolio/Portfolio.cpp -o CMakeFiles/HedgeXCore.dir/src/portfolio/Portfolio.cpp.s
 
 CMakeFiles/HedgeXCore.dir/src/pricing/BinomialTree.cpp.o: CMakeFiles/HedgeXCore.dir/flags.make
-CMakeFiles/HedgeXCore.dir/src/pricing/BinomialTree.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/BinomialTree.cpp
+CMakeFiles/HedgeXCore.dir/src/pricing/BinomialTree.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/pricing/BinomialTree.cpp
 CMakeFiles/HedgeXCore.dir/src/pricing/BinomialTree.cpp.o: CMakeFiles/HedgeXCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object CMakeFiles/HedgeXCore.dir/src/pricing/BinomialTree.cpp.o"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/pricing/BinomialTree.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/pricing/BinomialTree.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/pricing/BinomialTree.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/BinomialTree.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object CMakeFiles/HedgeXCore.dir/src/pricing/BinomialTree.cpp.o"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/pricing/BinomialTree.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/pricing/BinomialTree.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/pricing/BinomialTree.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/pricing/BinomialTree.cpp
 
 CMakeFiles/HedgeXCore.dir/src/pricing/BinomialTree.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/HedgeXCore.dir/src/pricing/BinomialTree.cpp.i"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/BinomialTree.cpp > CMakeFiles/HedgeXCore.dir/src/pricing/BinomialTree.cpp.i
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/pricing/BinomialTree.cpp > CMakeFiles/HedgeXCore.dir/src/pricing/BinomialTree.cpp.i
 
 CMakeFiles/HedgeXCore.dir/src/pricing/BinomialTree.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/HedgeXCore.dir/src/pricing/BinomialTree.cpp.s"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/BinomialTree.cpp -o CMakeFiles/HedgeXCore.dir/src/pricing/BinomialTree.cpp.s
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/pricing/BinomialTree.cpp -o CMakeFiles/HedgeXCore.dir/src/pricing/BinomialTree.cpp.s
 
 CMakeFiles/HedgeXCore.dir/src/pricing/BlackScholes.cpp.o: CMakeFiles/HedgeXCore.dir/flags.make
-CMakeFiles/HedgeXCore.dir/src/pricing/BlackScholes.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/BlackScholes.cpp
+CMakeFiles/HedgeXCore.dir/src/pricing/BlackScholes.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/pricing/BlackScholes.cpp
 CMakeFiles/HedgeXCore.dir/src/pricing/BlackScholes.cpp.o: CMakeFiles/HedgeXCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building CXX object CMakeFiles/HedgeXCore.dir/src/pricing/BlackScholes.cpp.o"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/pricing/BlackScholes.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/pricing/BlackScholes.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/pricing/BlackScholes.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/BlackScholes.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building CXX object CMakeFiles/HedgeXCore.dir/src/pricing/BlackScholes.cpp.o"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/pricing/BlackScholes.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/pricing/BlackScholes.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/pricing/BlackScholes.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/pricing/BlackScholes.cpp
 
 CMakeFiles/HedgeXCore.dir/src/pricing/BlackScholes.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/HedgeXCore.dir/src/pricing/BlackScholes.cpp.i"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/BlackScholes.cpp > CMakeFiles/HedgeXCore.dir/src/pricing/BlackScholes.cpp.i
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/pricing/BlackScholes.cpp > CMakeFiles/HedgeXCore.dir/src/pricing/BlackScholes.cpp.i
 
 CMakeFiles/HedgeXCore.dir/src/pricing/BlackScholes.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/HedgeXCore.dir/src/pricing/BlackScholes.cpp.s"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/BlackScholes.cpp -o CMakeFiles/HedgeXCore.dir/src/pricing/BlackScholes.cpp.s
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/pricing/BlackScholes.cpp -o CMakeFiles/HedgeXCore.dir/src/pricing/BlackScholes.cpp.s
 
 CMakeFiles/HedgeXCore.dir/src/pricing/OptionSpecification.cpp.o: CMakeFiles/HedgeXCore.dir/flags.make
-CMakeFiles/HedgeXCore.dir/src/pricing/OptionSpecification.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/OptionSpecification.cpp
+CMakeFiles/HedgeXCore.dir/src/pricing/OptionSpecification.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/pricing/OptionSpecification.cpp
 CMakeFiles/HedgeXCore.dir/src/pricing/OptionSpecification.cpp.o: CMakeFiles/HedgeXCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building CXX object CMakeFiles/HedgeXCore.dir/src/pricing/OptionSpecification.cpp.o"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/pricing/OptionSpecification.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/pricing/OptionSpecification.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/pricing/OptionSpecification.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/OptionSpecification.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building CXX object CMakeFiles/HedgeXCore.dir/src/pricing/OptionSpecification.cpp.o"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/pricing/OptionSpecification.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/pricing/OptionSpecification.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/pricing/OptionSpecification.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/pricing/OptionSpecification.cpp
 
 CMakeFiles/HedgeXCore.dir/src/pricing/OptionSpecification.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/HedgeXCore.dir/src/pricing/OptionSpecification.cpp.i"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/OptionSpecification.cpp > CMakeFiles/HedgeXCore.dir/src/pricing/OptionSpecification.cpp.i
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/pricing/OptionSpecification.cpp > CMakeFiles/HedgeXCore.dir/src/pricing/OptionSpecification.cpp.i
 
 CMakeFiles/HedgeXCore.dir/src/pricing/OptionSpecification.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/HedgeXCore.dir/src/pricing/OptionSpecification.cpp.s"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/OptionSpecification.cpp -o CMakeFiles/HedgeXCore.dir/src/pricing/OptionSpecification.cpp.s
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/pricing/OptionSpecification.cpp -o CMakeFiles/HedgeXCore.dir/src/pricing/OptionSpecification.cpp.s
 
 CMakeFiles/HedgeXCore.dir/src/sim/SimulationConfig.cpp.o: CMakeFiles/HedgeXCore.dir/flags.make
-CMakeFiles/HedgeXCore.dir/src/sim/SimulationConfig.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/sim/SimulationConfig.cpp
+CMakeFiles/HedgeXCore.dir/src/sim/SimulationConfig.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/sim/SimulationConfig.cpp
 CMakeFiles/HedgeXCore.dir/src/sim/SimulationConfig.cpp.o: CMakeFiles/HedgeXCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building CXX object CMakeFiles/HedgeXCore.dir/src/sim/SimulationConfig.cpp.o"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/sim/SimulationConfig.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/sim/SimulationConfig.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/sim/SimulationConfig.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/sim/SimulationConfig.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building CXX object CMakeFiles/HedgeXCore.dir/src/sim/SimulationConfig.cpp.o"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/sim/SimulationConfig.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/sim/SimulationConfig.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/sim/SimulationConfig.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/sim/SimulationConfig.cpp
 
 CMakeFiles/HedgeXCore.dir/src/sim/SimulationConfig.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/HedgeXCore.dir/src/sim/SimulationConfig.cpp.i"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/sim/SimulationConfig.cpp > CMakeFiles/HedgeXCore.dir/src/sim/SimulationConfig.cpp.i
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/sim/SimulationConfig.cpp > CMakeFiles/HedgeXCore.dir/src/sim/SimulationConfig.cpp.i
 
 CMakeFiles/HedgeXCore.dir/src/sim/SimulationConfig.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/HedgeXCore.dir/src/sim/SimulationConfig.cpp.s"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/sim/SimulationConfig.cpp -o CMakeFiles/HedgeXCore.dir/src/sim/SimulationConfig.cpp.s
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/sim/SimulationConfig.cpp -o CMakeFiles/HedgeXCore.dir/src/sim/SimulationConfig.cpp.s
 
 CMakeFiles/HedgeXCore.dir/src/sim/Simulator.cpp.o: CMakeFiles/HedgeXCore.dir/flags.make
-CMakeFiles/HedgeXCore.dir/src/sim/Simulator.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/sim/Simulator.cpp
+CMakeFiles/HedgeXCore.dir/src/sim/Simulator.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/sim/Simulator.cpp
 CMakeFiles/HedgeXCore.dir/src/sim/Simulator.cpp.o: CMakeFiles/HedgeXCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building CXX object CMakeFiles/HedgeXCore.dir/src/sim/Simulator.cpp.o"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/sim/Simulator.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/sim/Simulator.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/sim/Simulator.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/sim/Simulator.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building CXX object CMakeFiles/HedgeXCore.dir/src/sim/Simulator.cpp.o"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/sim/Simulator.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/sim/Simulator.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/sim/Simulator.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/sim/Simulator.cpp
 
 CMakeFiles/HedgeXCore.dir/src/sim/Simulator.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/HedgeXCore.dir/src/sim/Simulator.cpp.i"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/sim/Simulator.cpp > CMakeFiles/HedgeXCore.dir/src/sim/Simulator.cpp.i
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/sim/Simulator.cpp > CMakeFiles/HedgeXCore.dir/src/sim/Simulator.cpp.i
 
 CMakeFiles/HedgeXCore.dir/src/sim/Simulator.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/HedgeXCore.dir/src/sim/Simulator.cpp.s"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/sim/Simulator.cpp -o CMakeFiles/HedgeXCore.dir/src/sim/Simulator.cpp.s
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/sim/Simulator.cpp -o CMakeFiles/HedgeXCore.dir/src/sim/Simulator.cpp.s
 
 CMakeFiles/HedgeXCore.dir/src/util/CSVWriter.cpp.o: CMakeFiles/HedgeXCore.dir/flags.make
-CMakeFiles/HedgeXCore.dir/src/util/CSVWriter.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/CSVWriter.cpp
+CMakeFiles/HedgeXCore.dir/src/util/CSVWriter.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/util/CSVWriter.cpp
 CMakeFiles/HedgeXCore.dir/src/util/CSVWriter.cpp.o: CMakeFiles/HedgeXCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building CXX object CMakeFiles/HedgeXCore.dir/src/util/CSVWriter.cpp.o"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/util/CSVWriter.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/util/CSVWriter.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/util/CSVWriter.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/CSVWriter.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building CXX object CMakeFiles/HedgeXCore.dir/src/util/CSVWriter.cpp.o"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/util/CSVWriter.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/util/CSVWriter.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/util/CSVWriter.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/util/CSVWriter.cpp
 
 CMakeFiles/HedgeXCore.dir/src/util/CSVWriter.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/HedgeXCore.dir/src/util/CSVWriter.cpp.i"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/CSVWriter.cpp > CMakeFiles/HedgeXCore.dir/src/util/CSVWriter.cpp.i
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/util/CSVWriter.cpp > CMakeFiles/HedgeXCore.dir/src/util/CSVWriter.cpp.i
 
 CMakeFiles/HedgeXCore.dir/src/util/CSVWriter.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/HedgeXCore.dir/src/util/CSVWriter.cpp.s"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/CSVWriter.cpp -o CMakeFiles/HedgeXCore.dir/src/util/CSVWriter.cpp.s
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/util/CSVWriter.cpp -o CMakeFiles/HedgeXCore.dir/src/util/CSVWriter.cpp.s
 
 CMakeFiles/HedgeXCore.dir/src/util/Logger.cpp.o: CMakeFiles/HedgeXCore.dir/flags.make
-CMakeFiles/HedgeXCore.dir/src/util/Logger.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/Logger.cpp
+CMakeFiles/HedgeXCore.dir/src/util/Logger.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/util/Logger.cpp
 CMakeFiles/HedgeXCore.dir/src/util/Logger.cpp.o: CMakeFiles/HedgeXCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building CXX object CMakeFiles/HedgeXCore.dir/src/util/Logger.cpp.o"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/util/Logger.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/util/Logger.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/util/Logger.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/Logger.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building CXX object CMakeFiles/HedgeXCore.dir/src/util/Logger.cpp.o"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/util/Logger.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/util/Logger.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/util/Logger.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/util/Logger.cpp
 
 CMakeFiles/HedgeXCore.dir/src/util/Logger.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/HedgeXCore.dir/src/util/Logger.cpp.i"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/Logger.cpp > CMakeFiles/HedgeXCore.dir/src/util/Logger.cpp.i
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/util/Logger.cpp > CMakeFiles/HedgeXCore.dir/src/util/Logger.cpp.i
 
 CMakeFiles/HedgeXCore.dir/src/util/Logger.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/HedgeXCore.dir/src/util/Logger.cpp.s"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/Logger.cpp -o CMakeFiles/HedgeXCore.dir/src/util/Logger.cpp.s
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/util/Logger.cpp -o CMakeFiles/HedgeXCore.dir/src/util/Logger.cpp.s
 
 CMakeFiles/HedgeXCore.dir/src/util/Random.cpp.o: CMakeFiles/HedgeXCore.dir/flags.make
-CMakeFiles/HedgeXCore.dir/src/util/Random.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/Random.cpp
+CMakeFiles/HedgeXCore.dir/src/util/Random.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/util/Random.cpp
 CMakeFiles/HedgeXCore.dir/src/util/Random.cpp.o: CMakeFiles/HedgeXCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building CXX object CMakeFiles/HedgeXCore.dir/src/util/Random.cpp.o"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/util/Random.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/util/Random.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/util/Random.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/Random.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building CXX object CMakeFiles/HedgeXCore.dir/src/util/Random.cpp.o"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/util/Random.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/util/Random.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/util/Random.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/util/Random.cpp
 
 CMakeFiles/HedgeXCore.dir/src/util/Random.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/HedgeXCore.dir/src/util/Random.cpp.i"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/Random.cpp > CMakeFiles/HedgeXCore.dir/src/util/Random.cpp.i
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/util/Random.cpp > CMakeFiles/HedgeXCore.dir/src/util/Random.cpp.i
 
 CMakeFiles/HedgeXCore.dir/src/util/Random.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/HedgeXCore.dir/src/util/Random.cpp.s"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/Random.cpp -o CMakeFiles/HedgeXCore.dir/src/util/Random.cpp.s
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/util/Random.cpp -o CMakeFiles/HedgeXCore.dir/src/util/Random.cpp.s
 
 CMakeFiles/HedgeXCore.dir/src/util/SystemLogger.cpp.o: CMakeFiles/HedgeXCore.dir/flags.make
-CMakeFiles/HedgeXCore.dir/src/util/SystemLogger.cpp.o: /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/SystemLogger.cpp
+CMakeFiles/HedgeXCore.dir/src/util/SystemLogger.cpp.o: /Users/alex/Desktop/OMM/HedgeX/src/util/SystemLogger.cpp
 CMakeFiles/HedgeXCore.dir/src/util/SystemLogger.cpp.o: CMakeFiles/HedgeXCore.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building CXX object CMakeFiles/HedgeXCore.dir/src/util/SystemLogger.cpp.o"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/util/SystemLogger.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/util/SystemLogger.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/util/SystemLogger.cpp.o -c /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/SystemLogger.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building CXX object CMakeFiles/HedgeXCore.dir/src/util/SystemLogger.cpp.o"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/HedgeXCore.dir/src/util/SystemLogger.cpp.o -MF CMakeFiles/HedgeXCore.dir/src/util/SystemLogger.cpp.o.d -o CMakeFiles/HedgeXCore.dir/src/util/SystemLogger.cpp.o -c /Users/alex/Desktop/OMM/HedgeX/src/util/SystemLogger.cpp
 
 CMakeFiles/HedgeXCore.dir/src/util/SystemLogger.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/HedgeXCore.dir/src/util/SystemLogger.cpp.i"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/SystemLogger.cpp > CMakeFiles/HedgeXCore.dir/src/util/SystemLogger.cpp.i
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alex/Desktop/OMM/HedgeX/src/util/SystemLogger.cpp > CMakeFiles/HedgeXCore.dir/src/util/SystemLogger.cpp.i
 
 CMakeFiles/HedgeXCore.dir/src/util/SystemLogger.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/HedgeXCore.dir/src/util/SystemLogger.cpp.s"
-	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/SystemLogger.cpp -o CMakeFiles/HedgeXCore.dir/src/util/SystemLogger.cpp.s
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alex/Desktop/OMM/HedgeX/src/util/SystemLogger.cpp -o CMakeFiles/HedgeXCore.dir/src/util/SystemLogger.cpp.s
 
 # Object files for target HedgeXCore
 HedgeXCore_OBJECTS = \
@@ -573,7 +573,7 @@ libHedgeXCore.dylib: CMakeFiles/HedgeXCore.dir/src/util/Random.cpp.o
 libHedgeXCore.dylib: CMakeFiles/HedgeXCore.dir/src/util/SystemLogger.cpp.o
 libHedgeXCore.dylib: CMakeFiles/HedgeXCore.dir/build.make
 libHedgeXCore.dylib: CMakeFiles/HedgeXCore.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Linking CXX shared library libHedgeXCore.dylib"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Linking CXX shared library libHedgeXCore.dylib"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/HedgeXCore.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -585,6 +585,6 @@ CMakeFiles/HedgeXCore.dir/clean:
 .PHONY : CMakeFiles/HedgeXCore.dir/clean
 
 CMakeFiles/HedgeXCore.dir/depend:
-	cd /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/CMakeFiles/HedgeXCore.dir/DependInfo.cmake --color=$(COLOR)
+	cd /Users/alex/Desktop/OMM/HedgeX/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /Users/alex/Desktop/OMM/HedgeX /Users/alex/Desktop/OMM/HedgeX /Users/alex/Desktop/OMM/HedgeX/build /Users/alex/Desktop/OMM/HedgeX/build /Users/alex/Desktop/OMM/HedgeX/build/CMakeFiles/HedgeXCore.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/HedgeXCore.dir/depend
 

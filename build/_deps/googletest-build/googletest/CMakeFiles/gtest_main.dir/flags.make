@@ -4,7 +4,7 @@
 # compile CXX with /Library/Developer/CommandLineTools/usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest
+CXX_INCLUDES = -I/Users/alex/Desktop/OMM/HedgeX/include -isystem /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googletest/include -isystem /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googletest
 
 CXX_FLAGS = -std=c++20 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk  -DGTEST_HAS_PTHREAD=1   -Wall -Wextra -Wpedantic -Werror
 

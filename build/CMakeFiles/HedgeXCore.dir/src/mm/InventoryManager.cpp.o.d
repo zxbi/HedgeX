@@ -1,6 +1,6 @@
 CMakeFiles/HedgeXCore.dir/src/mm/InventoryManager.cpp.o: \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/mm/InventoryManager.cpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/mm/InventoryManager.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/src/mm/InventoryManager.cpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/mm/InventoryManager.hpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/mutex \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__chrono/steady_clock.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__chrono/duration.h \

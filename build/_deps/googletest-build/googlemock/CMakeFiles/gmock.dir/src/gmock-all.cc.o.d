@@ -1,7 +1,7 @@
 _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o: \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googlemock/src/gmock-all.cc \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googlemock/include/gmock/gmock.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googlemock/include/gmock/gmock-actions.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googlemock/src/gmock-all.cc \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googlemock/include/gmock/gmock.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googlemock/include/gmock/gmock-actions.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/errno.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__config \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__config_site \
@@ -898,7 +898,7 @@ _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o: \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__functional/perfect_forward.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__functional/bind_back.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__functional/bind_front.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googlemock/include/gmock/internal/gmock-internal-utils.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googlemock/include/gmock/internal/gmock-internal-utils.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/ostream \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__ostream/basic_ostream.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/bitset \
@@ -932,21 +932,21 @@ _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o: \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/stack \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/print \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/unistd.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googlemock/include/gmock/internal/gmock-port.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googlemock/include/gmock/internal/gmock-port.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/assert.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/_assert.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/_static_assert.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/iostream \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/istream \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googlemock/include/gmock/internal/custom/gmock-port.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include/gtest/internal/gtest-port.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googlemock/include/gmock/internal/custom/gmock-port.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googletest/include/gtest/internal/gtest-port.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/sys/stat.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/sys/_types/_s_ifmt.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/sys/_types/_filesec_t.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/AvailabilityMacros.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/TargetConditionals.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include/gtest/internal/custom/gtest-port.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include/gtest/internal/gtest-port-arch.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googletest/include/gtest/internal/custom/gtest-port.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googletest/include/gtest/internal/gtest-port-arch.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/strings.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/sys/unistd.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/sys/_types/_posix_vdisable.h \
@@ -965,48 +965,48 @@ _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o: \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__stop_token/intrusive_list_view.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__stop_token/stop_token.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/span \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include/gtest/gtest.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googletest/include/gtest/gtest.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/set \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__tree \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/sstream \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include/gtest/gtest-assertion-result.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include/gtest/gtest-message.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include/gtest/gtest-death-test.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include/gtest/internal/gtest-death-test-internal.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include/gtest/gtest-matchers.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include/gtest/gtest-printers.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googletest/include/gtest/gtest-assertion-result.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googletest/include/gtest/gtest-message.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googletest/include/gtest/gtest-death-test.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googletest/include/gtest/internal/gtest-death-test-internal.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googletest/include/gtest/gtest-matchers.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googletest/include/gtest/gtest-printers.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/any \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include/gtest/internal/gtest-internal.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googletest/include/gtest/internal/gtest-internal.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/float.h \
   /Library/Developer/CommandLineTools/usr/lib/clang/17/include/float.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/float.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/map \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include/gtest/internal/gtest-filepath.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include/gtest/internal/gtest-string.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include/gtest/internal/gtest-type-util.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googletest/include/gtest/internal/gtest-filepath.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googletest/include/gtest/internal/gtest-string.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googletest/include/gtest/internal/gtest-type-util.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/cxxabi.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__cxxabi_config.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__fwd/span.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include/gtest/internal/custom/gtest-printers.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include/gtest/gtest-param-test.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include/gtest/internal/gtest-param-util.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googletest/include/gtest/internal/custom/gtest-printers.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googletest/include/gtest/gtest-param-test.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googletest/include/gtest/internal/gtest-param-util.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/cassert \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include/gtest/gtest-test-part.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include/gtest/gtest-typed-test.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include/gtest/gtest_pred_impl.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googletest/include/gtest/gtest_prod.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googlemock/include/gmock/internal/gmock-pp.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googlemock/include/gmock/gmock-cardinalities.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googlemock/include/gmock/gmock-function-mocker.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googlemock/include/gmock/gmock-spec-builders.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googlemock/include/gmock/gmock-matchers.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googlemock/include/gmock/internal/custom/gmock-matchers.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googlemock/include/gmock/gmock-more-actions.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googlemock/include/gmock/internal/custom/gmock-generated-actions.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googlemock/include/gmock/gmock-more-matchers.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googlemock/include/gmock/gmock-nice-strict.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googlemock/src/gmock-cardinalities.cc \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googlemock/src/gmock-internal-utils.cc \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googlemock/src/gmock-matchers.cc \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googlemock/src/gmock-spec-builders.cc \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/build/_deps/googletest-src/googlemock/src/gmock.cc
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googletest/include/gtest/gtest-test-part.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googletest/include/gtest/gtest-typed-test.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googletest/include/gtest/gtest_pred_impl.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googletest/include/gtest/gtest_prod.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googlemock/include/gmock/internal/gmock-pp.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googlemock/include/gmock/gmock-cardinalities.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googlemock/include/gmock/gmock-function-mocker.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googlemock/include/gmock/gmock-spec-builders.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googlemock/include/gmock/gmock-matchers.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googlemock/include/gmock/internal/custom/gmock-matchers.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googlemock/include/gmock/gmock-more-actions.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googlemock/include/gmock/internal/custom/gmock-generated-actions.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googlemock/include/gmock/gmock-more-matchers.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googlemock/include/gmock/gmock-nice-strict.h \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googlemock/src/gmock-cardinalities.cc \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googlemock/src/gmock-internal-utils.cc \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googlemock/src/gmock-matchers.cc \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googlemock/src/gmock-spec-builders.cc \
+  /Users/alex/Desktop/OMM/HedgeX/build/_deps/googletest-src/googlemock/src/gmock.cc

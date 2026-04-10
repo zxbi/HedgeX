@@ -1,7 +1,7 @@
 CMakeFiles/HedgeXCore.dir/src/market/MarketDataFeed.cpp.o: \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/market/MarketDataFeed.cpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/market/MarketDataFeed.hpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/market/PricePath.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/src/market/MarketDataFeed.cpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/market/MarketDataFeed.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/market/PricePath.hpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/vector \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__algorithm/copy.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__algorithm/copy_move_common.h \

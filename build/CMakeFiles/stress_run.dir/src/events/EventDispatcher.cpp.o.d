@@ -1,6 +1,6 @@
 CMakeFiles/stress_run.dir/src/events/EventDispatcher.cpp.o: \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/events/EventDispatcher.cpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/events/EventDispatcher.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/src/events/EventDispatcher.cpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/events/EventDispatcher.hpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/vector \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__algorithm/copy.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__algorithm/copy_move_common.h \
@@ -901,7 +901,7 @@ CMakeFiles/stress_run.dir/src/events/EventDispatcher.cpp.o: \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__functional/perfect_forward.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__functional/bind_back.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__functional/bind_front.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/events/EventListener.hpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/events/Event.hpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/pricing/MarketData.hpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/execution/Order.hpp
+  /Users/alex/Desktop/OMM/HedgeX/include/events/EventListener.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/events/Event.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/pricing/MarketData.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/execution/Order.hpp

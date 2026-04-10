@@ -1,6 +1,6 @@
 CMakeFiles/HedgeXCore.dir/src/util/Logger.cpp.o: \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/util/Logger.cpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/util/Logger.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/src/util/Logger.cpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/util/Logger.hpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/iostream \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__config \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__config_site \

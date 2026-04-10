@@ -1,6 +1,6 @@
 tests/CMakeFiles/unit_tests.dir/__/src/greeks/GreeksCalculator.cpp.o: \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/greeks/GreeksCalculator.cpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/greeks/GreeksCalculator.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/src/greeks/GreeksCalculator.cpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/greeks/GreeksCalculator.hpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/functional \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__config \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__config_site \
@@ -897,5 +897,5 @@ tests/CMakeFiles/unit_tests.dir/__/src/greeks/GreeksCalculator.cpp.o: \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__functional/perfect_forward.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__functional/bind_back.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__functional/bind_front.h \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/pricing/OptionSpecification.hpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/core/Types.hpp
+  /Users/alex/Desktop/OMM/HedgeX/include/pricing/OptionSpecification.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/core/Types.hpp

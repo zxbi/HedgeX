@@ -44,20 +44,14 @@ void DeltaHedger::evaluate_hedge(double spot_price, double timestamp) {
     // Calculate the target delta we want to neutralize
     double portfolio_delta = portfolio_.net_delta();
     
-    // For OKX BTC-USD-SWAP inverse contract, 1 contract = $100 USD.
-    // The delta is typically in BTC. 
-    // If we have a delta of +1 BTC, we need to short 1 BTC worth of contracts.
-    // How many contracts is 1 BTC? 
-    // Contract Value in BTC = 100 / Price
-    // Number of contracts = Target BTC / (100 / Price) = (Target BTC * Price) / 100
-    // So if target is -portfolio_delta BTC:
-    // Target position (in contracts) = (-portfolio_delta * spot_price) / 100.0
-    
     double target_underlying_pos = 0.0;
     if (underlying_instrument_.find("SWAP") != std::string::npos || 
         underlying_instrument_.find("USD-") != std::string::npos) {
-        // Inverse contract logic (assuming $100 contract multiplier for BTC)
-        // TODO: This could be configurable or fetched from instrument spec.
+        // OKX Coin-Margined Futures and Swaps (BTC-USD) are inverse contracts
+        // 1 contract = $100 USD.
+        // The delta is typically in BTC. 
+        // If we have a delta of +1 BTC, we need to short 1 BTC worth of contracts.
+        // Number of contracts = Target BTC / (100 / Price) = (Target BTC * Price) / 100
         double contract_multiplier = 100.0; 
         target_underlying_pos = (-portfolio_delta * spot_price) / contract_multiplier;
     } else {

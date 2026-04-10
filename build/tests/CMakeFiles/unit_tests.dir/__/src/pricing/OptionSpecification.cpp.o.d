@@ -1,7 +1,7 @@
 tests/CMakeFiles/unit_tests.dir/__/src/pricing/OptionSpecification.cpp.o: \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/pricing/OptionSpecification.cpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/pricing/OptionSpecification.hpp \
-  /Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/include/core/Types.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/src/pricing/OptionSpecification.cpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/pricing/OptionSpecification.hpp \
+  /Users/alex/Desktop/OMM/HedgeX/include/core/Types.hpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/string \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__algorithm/max.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__algorithm/comp.h \

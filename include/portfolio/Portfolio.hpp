@@ -25,7 +25,7 @@ namespace portfolio {
 
         // Position management
         void update_position(const std::string& instrument_name, const pricing::OptionSpecification& spec, double qty_change, double fill_price);
-        std::optional<OptionPosition> get_position(const std::string& instrument_name) const;
+        std::optional<portfolio::OptionPosition> get_position(const std::string& instrument_name) const;
 
         // Market data cache management
         void update_market_data(const std::string& instrument_name, const pricing::MarketData& data);

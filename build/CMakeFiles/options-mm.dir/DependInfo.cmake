@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/Users/alex/Desktop/quant_dev/Crypto/OMM_test/HedgeX/src/main.cpp" "CMakeFiles/options-mm.dir/src/main.cpp.o" "gcc" "CMakeFiles/options-mm.dir/src/main.cpp.o.d"
+  "/Users/alex/Desktop/OMM/HedgeX/src/main.cpp" "CMakeFiles/options-mm.dir/src/main.cpp.o" "gcc" "CMakeFiles/options-mm.dir/src/main.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.
